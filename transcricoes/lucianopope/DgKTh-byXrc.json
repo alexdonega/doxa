@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgKTh-byXrc.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5,
+      "text": "Se eu tenho todos os processos rasiados, se eu tenho todas as telas de todos os funcionários,"
+    },
+    {
+      "start": 6.5,
+      "end": 12.04,
+      "text": "de todos os critórios, de toda a empresa, nós fizemos uma coisa que está salvando muita"
+    },
+    {
+      "start": 12.04,
+      "end": 13.04,
+      "text": "gente."
+    },
+    {
+      "start": 13.04,
+      "end": 16.48,
+      "text": "O controle do certificado digital."
+    },
+    {
+      "start": 16.48,
+      "end": 18.68,
+      "text": "Quem usou o certificado digital?"
+    },
+    {
+      "start": 18.68,
+      "end": 20.96,
+      "text": "Quem usou o meu certificado digital?"
+    },
+    {
+      "start": 20.96,
+      "end": 23.44,
+      "text": "Quando usava o meu certificado digital?"
+    },
+    {
+      "start": 23.44,
+      "end": 26.68,
+      "text": "Em que site usou o meu certificado digital?"
+    },
+    {
+      "start": 26.68,
+      "end": 32.84,
+      "text": "É o funcionário que usou o meu certificado digital de qual cliente em que site?"
+    },
+    {
+      "start": 32.84,
+      "end": 38.8,
+      "text": "O time scenario, como ele grava as telas dos funcionários, ele consegue identificar o certificado"
+    },
+    {
+      "start": 38.8,
+      "end": 40.84,
+      "text": "digital e guarda por dois anos."
+    },
+    {
+      "start": 40.84,
+      "end": 42.32,
+      "text": "Daqui a dois anos."
+    },
+    {
+      "start": 42.32,
+      "end": 49.24,
+      "text": "Se você quiser saber quem usou o meu certificado digital, quem usou o certificado do meu cliente"
+    },
+    {
+      "start": 49.24,
+      "end": 53.64,
+      "text": "e o que ele fez e qual site que ele usou, você vai ter guardado no time scenario e"
+    },
+    {
+      "start": 53.64,
+      "end": 57.72,
+      "text": "também dentro do sistema para você consultar e proteger."
+    }
+  ]
+}

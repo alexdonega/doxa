@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,420
+Como o produto se sustenta dentro da lei LGPD?
+
+2
+00:00:03,420 --> 00:00:06,080
+Então o Time's Money é para atender o LGPD.
+
+3
+00:00:06,080 --> 00:00:11,560
+Sem Time's Money, sem o software que monitora tudo o que acontece numa empresa, você não
+
+4
+00:00:11,560 --> 00:00:13,060
+atende o LGPD.
+
+5
+00:00:13,060 --> 00:00:17,960
+Porque se tiver um vazamento de dados da sua empresa, você tem que dizer quem vazou
+
+6
+00:00:17,960 --> 00:00:23,200
+o dado, quando vazou o dado, para onde vazou o dado, de que máquina, qual funcionário,
+
+7
+00:00:23,200 --> 00:00:24,760
+de que forma que foi vazado.
+
+8
+00:00:24,760 --> 00:00:27,600
+Se você não tem a filmagem das telas dos funcionários, você não tem essa
+
+9
+00:00:27,600 --> 00:00:28,600
+informação.
+
+10
+00:00:28,600 --> 00:00:32,040
+O que se sente a Mismanem é sem atender o LGPD.

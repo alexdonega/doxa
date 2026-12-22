@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Df0HpBkyugc.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Eu vejo que a Planeta chegou onde chegou por várias razões, mas uma delas, dessas 68 entregas,"
+    },
+    {
+      "start": 5.5,
+      "end": 10.52,
+      "text": "todas entregas forreiro dentro do prazo, cabamentos, nós temos um acabamento primordial,"
+    },
+    {
+      "start": 10.52,
+      "end": 14.84,
+      "text": "todos os empreendimentos, áreas de lazer completas, digo que é um clube dentro de"
+    },
+    {
+      "start": 14.84,
+      "end": 19.16,
+      "text": "um empreendimento e entregamos também todas as áreas de lazer completas também com"
+    },
+    {
+      "start": 19.16,
+      "end": 23.56,
+      "text": "toda a mobília, toda a pamento, uns e meia-meia da Planeta são de verdade, assim, de"
+    },
+    {
+      "start": 23.56,
+      "end": 24.68,
+      "text": "qualidade excepcional."
+    }
+  ]
+}

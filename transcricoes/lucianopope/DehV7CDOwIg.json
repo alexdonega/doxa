@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DehV7CDOwIg.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "Seu concorrente trabalha do celular. Você nem sabe disso."
+    },
+    {
+      "start": 2.56,
+      "end": 8.28,
+      "text": "Em 2023, a Hubcount com a Lynx mostrou que quase 64% dos escritórios contáveis já atendem"
+    },
+    {
+      "start": 8.28,
+      "end": 11.6,
+      "text": "cliente fora da própria cidade. Isso não acontece com um computador fixo."
+    },
+    {
+      "start": 11.6,
+      "end": 14.92,
+      "text": "Acontece com o sistema na nuvem. Acesso de qualquer lugar. Resposta na hora."
+    },
+    {
+      "start": 14.92,
+      "end": 17.96,
+      "text": "Enquanto você espera o funcionário chegar no escritório para abrir um relatório,"
+    },
+    {
+      "start": 17.96,
+      "end": 20.92,
+      "text": "o concorrente já mandou o relatório. Fechou o cliente e está almoçando."
+    },
+    {
+      "start": 20.92,
+      "end": 23.24,
+      "text": "Quem depende de endereço físico para trabalhar vende por hora."
+    },
+    {
+      "start": 23.24,
+      "end": 24.24,
+      "text": "Quem está na nuvem vende o tempo todo."
+    }
+  ]
+}

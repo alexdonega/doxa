@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgchqDjuziZ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Em 2018, Elon Musk deu uma ordem dentro da Tesla."
+    },
+    {
+      "start": 4.0,
+      "end": 8.52,
+      "text": "Era para qualquer funcionário sair de reunião no momento em que percebesse que não estava"
+    },
+    {
+      "start": 8.52,
+      "end": 11.52,
+      "text": "agregando nada, levantar e ir embora."
+    },
+    {
+      "start": 11.52,
+      "end": 16.92,
+      "text": "Enquanto isso, o seu time fica 3 horas numa reunião que podia ser um e-mail, porque ninguém"
+    },
+    {
+      "start": 16.92,
+      "end": 18.44,
+      "text": "tem coragem de levantar."
+    },
+    {
+      "start": 18.44,
+      "end": 22.08,
+      "text": "Educação no Brasil custa caro, e quem paga é o dono."
+    }
+  ]
+}

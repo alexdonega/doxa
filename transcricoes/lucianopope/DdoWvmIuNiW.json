@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdoWvmIuNiW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.52,
+      "text": "Todo mundo acha que produtividade se resolve com mais treinamento e sistema novo."
+    },
+    {
+      "start": 3.52,
+      "end": 8.32,
+      "text": "Não resolve. Cursos, consultoria, troca de RP, tudo isso é ótimo, mas some no mesmo buraco."
+    },
+    {
+      "start": 8.32,
+      "end": 10.62,
+      "text": "Ninguém mediu onde o tempo da equipe realmente vaza."
+    },
+    {
+      "start": 10.62,
+      "end": 14.46,
+      "text": "Você melhora o processo no papel enquanto na prática 3 horas do dia continuam sumindo"
+    },
+    {
+      "start": 14.46,
+      "end": 17.28,
+      "text": "em aba aberta, retrabalho e tarefa que ninguém precisava fazer."
+    },
+    {
+      "start": 17.28,
+      "end": 19.38,
+      "text": "Sem medir, você está decidindo no axismo."
+    },
+    {
+      "start": 19.38,
+      "end": 22.52,
+      "text": "O time's money troca o axismo pelo dado. É por isso que ele existe."
+    }
+  ]
+}

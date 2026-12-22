@@ -1,0 +1,6 @@
+[00:00:00.000 – 00:00:03.620] A Amazon já demitiu mais gente por algoritmo do que por gerente.
+[00:00:03.620 – 00:00:08.080] Um sistema mede cada segundo que o funcionário fica sem escanear pacote.
+[00:00:08.080 – 00:00:13.560] Passou de 30 minutos parado no dia, o próprio software manda embora sem RH, sem reunião.
+[00:00:13.560 – 00:00:18.000] Enquanto isso, o dono aqui não sabe nem se o funcionário abriu o sistema hoje.
+[00:00:18.000 – 00:00:20.240] Você não precisa ser Amazon para ter esse dado.
+[00:00:20.240 – 00:00:25.240] Você precisa querer enxergar. A maioria prefere não saber e paga caro por isso todo mês.

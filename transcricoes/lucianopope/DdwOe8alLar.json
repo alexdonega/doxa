@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdwOe8alLar.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.42,
+      "text": "Google demitiu 12 mil funcionários de uma vez só em 2023."
+    },
+    {
+      "start": 3.42,
+      "end": 5.66,
+      "text": "E o motivo não foi crise, não foi corte de custo."
+    },
+    {
+      "start": 5.66,
+      "end": 9.6,
+      "text": "Foi uma análise interna que mostrou que metade do time produzia menos de três horas por dia."
+    },
+    {
+      "start": 9.6,
+      "end": 13.0,
+      "text": "O resto era teatro, reunião para aparecer ocupado, e-mail para aparecer engajado,"
+    },
+    {
+      "start": 13.0,
+      "end": 14.34,
+      "text": "e ela aberta para aparecer trabalhando."
+    },
+    {
+      "start": 14.34,
+      "end": 17.64,
+      "text": "Se o Google, com todo o dinheiro do mundo, tinha metade da empresa fingindo trabalhar,"
+    },
+    {
+      "start": 17.64,
+      "end": 19.34,
+      "text": "imagina o que está acontecendo dentro da sua."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdmP5FRODy3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.96,
+      "text": "49% dos funcionários pediriam demissão amanhã."
+    },
+    {
+      "start": 2.96,
+      "end": 5.24,
+      "text": "Uma pesquisa de 2026 descobriu isso."
+    },
+    {
+      "start": 5.24,
+      "end": 10.4,
+      "text": "Metade do seu time home office iria embora se soubesse que a empresa grava a tela e as teclas que eles digitam."
+    },
+    {
+      "start": 10.4,
+      "end": 11.84,
+      "text": "E aqui está o detalhe que ninguém fala."
+    },
+    {
+      "start": 11.84,
+      "end": 14.2,
+      "text": "78% das empresas já monitoram."
+    },
+    {
+      "start": 14.2,
+      "end": 15.64,
+      "text": "Ou seja, quase todo mundo faz."
+    },
+    {
+      "start": 15.64,
+      "end": 16.44,
+      "text": "Quase ninguém conta."
+    },
+    {
+      "start": 16.44,
+      "end": 20.56,
+      "text": "Se o seu funcionário surtaria em saber que você monitora, talvez o problema não seja o monitoramento."
+    },
+    {
+      "start": 20.56,
+      "end": 22.4,
+      "text": "Seja o que ele está fazendo enquanto você não olha."
+    }
+  ]
+}

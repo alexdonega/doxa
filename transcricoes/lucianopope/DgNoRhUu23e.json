@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgNoRhUu23e.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.56,
+      "text": "A Rockstar adiou o GTA 6 duas vezes, virou piada na internet, aguentou a pressão por mais de um ano."
+    },
+    {
+      "start": 7.56,
+      "end": 15.52,
+      "text": "No dia 19 de novembro de 2026, vendeu 32,5 milhões de cópias em 24 horas,"
+    },
+    {
+      "start": 15.52,
+      "end": 20.36,
+      "text": "fatorou 3,79 bilhões de dólares em um único dia."
+    },
+    {
+      "start": 20.36,
+      "end": 24.76,
+      "text": "E na sua empresa? É mais importante entregar no prazo do que entregar bem?"
+    }
+  ]
+}

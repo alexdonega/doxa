@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfmpfOXuSbU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.64,
+      "text": "Tem dono perdendo o melhor funcionário essa semana e não sabe."
+    },
+    {
+      "start": 3.64,
+      "end": 6.62,
+      "text": "A pesquisa da Robert Heff de 2025 mostrou."
+    },
+    {
+      "start": 6.62,
+      "end": 12.24,
+      "text": "81% das mulheres e 66% dos homens saem se tirarem o remoto."
+    },
+    {
+      "start": 12.24,
+      "end": 15.88,
+      "text": "O dono obriga a voltar porque desconfia que em casa ninguém trabalha."
+    },
+    {
+      "start": 15.88,
+      "end": 17.92,
+      "text": "O problema não é onde a pessoa senta."
+    },
+    {
+      "start": 17.92,
+      "end": 19.96,
+      "text": "É que ele nunca mediu o que ela entrega."
+    },
+    {
+      "start": 19.96,
+      "end": 21.96,
+      "text": "Sem dado, a decisão vira achismo."
+    },
+    {
+      "start": 21.96,
+      "end": 23.6,
+      "text": "E o achismo custa os melhores."
+    },
+    {
+      "start": 23.6,
+      "end": 28.8,
+      "text": "Quem decide equipe no feeling perde dinheiro todo mês e só descobre quando o concorrente contrata."
+    }
+  ]
+}

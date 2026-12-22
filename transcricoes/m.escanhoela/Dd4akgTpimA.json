@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Dd4akgTpimA.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "Olha onde eu estou aqui hoje, nesse lugar sensacional."
+    },
+    {
+      "start": 4.08,
+      "end": 11.4,
+      "text": "Aqui no condomínio Chacarão de Ina, uma casa totalmente térrea, com três suítes, totalmente"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "plana."
+    },
+    {
+      "start": 12.4,
+      "end": 18.16,
+      "text": "Eu encontrei aquela casa ideal para quem gostaria de uma casa prática, térrea, com energia"
+    },
+    {
+      "start": 18.16,
+      "end": 22.68,
+      "text": "fotovoltaica e ar-condicionado em todos os ambientes e com modulados."
+    }
+  ]
+}

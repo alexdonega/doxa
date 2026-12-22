@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DeH79RmPvW3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "O mundo está movendo, nós nunca tínhamos de ficar, mas eu estava trabalhando no mundo"
+    },
+    {
+      "start": 6.0,
+      "end": 12.0,
+      "text": "Eu acho que eu pensava que se eu me deixasse, eu acho que eu pensava que iria funcionar"
+    },
+    {
+      "start": 12.0,
+      "end": 32.09,
+      "text": "Eu nunca sabia, eu acho que eu nunca sabia"
+    },
+    {
+      "start": 32.09,
+      "end": 42.27,
+      "text": "Eu acho que eu estou tentando me sentir, e esses produtores se desmaginando com meus salinhos"
+    },
+    {
+      "start": 42.27,
+      "end": 45.27,
+      "text": "King of everything, 5 stacks coming in this week"
+    },
+    {
+      "start": 45.27,
+      "end": 49.27,
+      "text": "Eu botei tudo dispacho com todos os G's, pulando com os seams"
+    },
+    {
+      "start": 49.27,
+      "end": 52.27,
+      "text": "White keys, porque ela é muito maior do que o..."
+    }
+  ]
+}

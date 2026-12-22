@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgvR55KvcNU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Porque hoje no mercado imobiliário qual a maior dificuldade, o que é o melhor produto?"
+    },
+    {
+      "start": 4.0,
+      "end": 7.3,
+      "text": "O meu melhor produto é o meu pior produto, gente."
+    },
+    {
+      "start": 7.3,
+      "end": 11.5,
+      "text": "Porque gente é fomentadora de falsas verdades."
+    },
+    {
+      "start": 11.5,
+      "end": 16.7,
+      "text": "Então, daí hoje o advento da IA faz com que conforme você pergunte, ela vai responder."
+    },
+    {
+      "start": 16.7,
+      "end": 21.5,
+      "text": "Então eu tenho juristas, arquitetos, engenheiros, todos do outro lado da mesa."
+    },
+    {
+      "start": 21.5,
+      "end": 23.6,
+      "text": "Só que eles não têm o conhecimento que deveriam ter."
+    },
+    {
+      "start": 23.6,
+      "end": 26.7,
+      "text": "Então eu já tive discussões com o Inquilino, a Caloradas,"
+    },
+    {
+      "start": 26.7,
+      "end": 29.6,
+      "text": "porque a pessoa estava muito desequilibrada em que ele estava conversando comigo,"
+    },
+    {
+      "start": 29.6,
+      "end": 30.6,
+      "text": "porque ele abaixava a cabeça."
+    },
+    {
+      "start": 30.6,
+      "end": 33.3,
+      "text": "Eu sei, não conversa comigo, eu estou aqui para explicar no Choso da Menina."
+    }
+  ]
+}

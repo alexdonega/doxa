@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdjfrmQyyFu.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Hoje na cidade de Sorocaba, ela está na região metropolitana, então dentro do Minha Casa Minha"
+    },
+    {
+      "start": 4.5,
+      "end": 8.4,
+      "text": "Vida você tem alguns índices aí de possibilidade de financiamento, já que você falou que o banco"
+    },
+    {
+      "start": 8.4,
+      "end": 12.22,
+      "text": "Itaú está se interessando por Minha Casa Minha Vida e vai ser um diferencial, que ele como"
+    },
+    {
+      "start": 12.22,
+      "end": 16.58,
+      "text": "banco privado a gente sabe que vai ser mais ágil, mais agressivo do que os bancos públicos,"
+    },
+    {
+      "start": 16.58,
+      "end": 20.1,
+      "text": "embora esses são extremamente relevantes, caixa econômica federal, banco do Brasil,"
+    },
+    {
+      "start": 20.1,
+      "end": 24.84,
+      "text": "são extremamente relevantes para o nosso crescimento populacional, de qualidade, com"
+    },
+    {
+      "start": 24.84,
+      "end": 29.06,
+      "text": "produtos bacanas aí que vem, aí acho que as consultoras estão explodindo no Minha Casa"
+    },
+    {
+      "start": 29.06,
+      "end": 31.5,
+      "text": "Minha Vida na Salsuracá, pessoal, olhar para a cidade e inserir."
+    }
+  ]
+}

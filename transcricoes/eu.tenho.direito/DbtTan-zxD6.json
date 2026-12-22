@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DbtTan-zxD6.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.66,
+      "text": "A loja te enganou quando disse que a garantia era de 1 ano, isso é a garantia do fabricante."
+    },
+    {
+      "start": 5.76,
+      "end": 8.48,
+      "text": "A garantia da lei é outra e vale 5 anos."
+    },
+    {
+      "start": 8.74,
+      "end": 14.16,
+      "text": "Se sua geladeira parou de gelar com 3 anos, se seu celular travou com 2, se sua TV apagou"
+    },
+    {
+      "start": 14.16,
+      "end": 18.6,
+      "text": "com 4, o juiz obriga a loja a trocar ou devolver o dinheiro corrigido."
+    },
+    {
+      "start": 18.7,
+      "end": 22.78,
+      "text": "Isso se chama vício oculto e está no código de defesa do consumidor."
+    },
+    {
+      "start": 22.86,
+      "end": 25.72,
+      "text": "Quem não sabe disso paga duas vezes pelo mesmo produto."
+    },
+    {
+      "start": 26.0,
+      "end": 27.18,
+      "text": "E a loja agradece."
+    }
+  ]
+}

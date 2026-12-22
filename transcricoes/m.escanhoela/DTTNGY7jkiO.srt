@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,160
+O proprietário pode visitar o imóvel a qualquer momento?
+
+2
+00:00:02,500 --> 00:00:03,460
+É claro que não.
+
+3
+00:00:03,740 --> 00:00:06,400
+Embora o locador seja o proprietário desse imóvel,
+
+4
+00:00:06,520 --> 00:00:11,100
+a posse dele foi transferida para o locatário por força do contrato de locação.
+
+5
+00:00:11,220 --> 00:00:14,980
+Não pode cometer esse equívoco de achar que tem uma chave reserva,
+
+6
+00:00:15,020 --> 00:00:16,820
+que pode apertar campainha, não pode.
+
+7
+00:00:17,040 --> 00:00:19,360
+E se esse locatário for invadido nesse imóvel,
+
+8
+00:00:19,400 --> 00:00:21,140
+sim, ele pode fazer um boletim de ocorrência,
+
+9
+00:00:21,320 --> 00:00:22,580
+ele pode chamar a polícia,
+
+10
+00:00:22,680 --> 00:00:24,640
+o locador tem que ter autorização do locatário.

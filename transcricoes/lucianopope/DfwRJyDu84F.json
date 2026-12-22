@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfwRJyDu84F.mp4",
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 11.44,
+      "text": "Porque eu sei que é amor Eu não peço nada em troca"
+    },
+    {
+      "start": 11.44,
+      "end": 22.81,
+      "text": "Porque eu sei que é amor Eu não peço nenhuma prova"
+    },
+    {
+      "start": 22.81,
+      "end": 30.81,
+      "text": "Mesmo que você não esteja aqui O amor está aqui"
+    },
+    {
+      "start": 30.81,
+      "end": 43.24,
+      "text": "Agora, no que você tem aqui partir O amor não há de ir embora"
+    },
+    {
+      "start": 43.24,
+      "end": 50.88,
+      "text": "Eu sei que é pra sempre Enquanto tu te assustome"
+    },
+    {
+      "start": 50.88,
+      "end": 58.34,
+      "text": "Eu sei que é pra sempre Enquanto tu te assustome"
+    }
+  ]
+}

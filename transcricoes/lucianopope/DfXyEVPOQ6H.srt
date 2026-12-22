@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:04,240
+O Itaú demitiu cerca de mil funcionários em setembro de 2025.
+
+2
+00:00:04,240 --> 00:00:05,820
+Não foi por corte de custos.
+
+3
+00:00:05,820 --> 00:00:10,900
+Foi porque um software monitorou o que cada um fazia no computador durante 4 meses.
+
+4
+00:00:10,900 --> 00:00:17,000
+O banco encontrou gente com 20% de atividade digital por dia, de forma sistemática, enquanto
+
+5
+00:00:17,000 --> 00:00:18,260
+registrava a hora extra.
+
+6
+00:00:18,260 --> 00:00:21,640
+Quase 2 mil funcionários apareceram com baixa atividade.
+
+7
+00:00:21,640 --> 00:00:22,800
+Mil foram embora.
+
+8
+00:00:22,800 --> 00:00:26,680
+Se o maior banco do país precisou de um software para enxergar isso, imagina o
+
+9
+00:00:26,680 --> 00:00:30,360
+que está acontecendo na sua empresa agora enquanto você acha que está tudo bem.

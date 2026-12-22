@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeDDnhejaBK.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.62,
+      "text": "A Amazon já demitiu mais gente por algoritmo do que por gerente."
+    },
+    {
+      "start": 3.62,
+      "end": 8.08,
+      "text": "Um sistema mede cada segundo que o funcionário fica sem escanear pacote."
+    },
+    {
+      "start": 8.08,
+      "end": 13.56,
+      "text": "Passou de 30 minutos parado no dia, o próprio software manda embora sem RH, sem reunião."
+    },
+    {
+      "start": 13.56,
+      "end": 18.0,
+      "text": "Enquanto isso, o dono aqui não sabe nem se o funcionário abriu o sistema hoje."
+    },
+    {
+      "start": 18.0,
+      "end": 20.24,
+      "text": "Você não precisa ser Amazon para ter esse dado."
+    },
+    {
+      "start": 20.24,
+      "end": 25.24,
+      "text": "Você precisa querer enxergar. A maioria prefere não saber e paga caro por isso todo mês."
+    }
+  ]
+}

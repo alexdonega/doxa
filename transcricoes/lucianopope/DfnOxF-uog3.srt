@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:05,340
+Tem um software que mostra exatamente quantas horas cada funcionário seu produziu hoje.
+
+2
+00:00:05,340 --> 00:00:06,540
+Chama Bossware.
+
+3
+00:00:06,540 --> 00:00:11,020
+Grava a tela, registra o que foi digitado e manda um relatório no seu WhatsApp com o
+
+4
+00:00:11,020 --> 00:00:15,980
+valor em reais que você perdeu pagando 8 horas para quem entregou 2.
+
+5
+00:00:15,980 --> 00:00:18,980
+Mostra qual setor está sobrando gente e qual está faltando.
+
+6
+00:00:18,980 --> 00:00:20,460
+Seus concorrentes já usam.
+
+7
+00:00:20,460 --> 00:00:22,700
+Você ainda acha que confiança basta.
+
+8
+00:00:22,700 --> 00:00:26,780
+Enquanto você paga salário no escuro, tem dono tomando decisão com um dado na
+
+9
+00:00:26,780 --> 00:00:27,060
+mão.

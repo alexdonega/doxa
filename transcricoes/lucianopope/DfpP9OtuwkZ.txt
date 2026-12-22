@@ -1,0 +1,6 @@
+[00:00:00.000 – 00:00:07.580] Você acha que seu funcionário é lento? Ele não é. Tem escritório onde 10 pessoas trabalham numa boa no sistema.
+[00:00:07.580 – 00:00:12.700] Aí chega o fim do mês, 25 entram juntas para rodar o espede. Tudo congela.
+[00:00:12.700 – 00:00:15.900] O dono olha para o time e pensa, esse pessoal não rende.
+[00:00:15.900 – 00:00:21.000] Mas o problema nunca foi o time. É o servidor local que trava quando a demanda sobe.
+[00:00:21.000 – 00:00:25.360] Você está brigando com a pessoa errada. Enquanto você acha que contratou gente ruim,
+[00:00:25.360 – 00:00:28.300] está na verdade pagando por tecnologia ruim.

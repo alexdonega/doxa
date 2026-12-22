@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeaDmOpJyeA.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.04,
+      "text": "Pessoal, esse aqui é o Acápia Tapolo 11, a própria que foi a lua e voltou ao original."
+    },
+    {
+      "start": 9.04,
+      "end": 15.72,
+      "text": "Extremamente compactado com isso."
+    },
+    {
+      "start": 15.72,
+      "end": 23.92,
+      "text": "Para aqueles colegas que não aprevedo como uma boa lua, não foi a lua?"
+    },
+    {
+      "start": 23.92,
+      "end": 25.92,
+      "text": "Convido a vir aqui, ok?"
+    },
+    {
+      "start": 25.92,
+      "end": 29.92,
+      "text": "No museu da aviação aqui no Washington City."
+    },
+    {
+      "start": 29.92,
+      "end": 35.92,
+      "text": "Inclusive tem também o traje original de Neil Armstrong, que pisou na lua."
+    }
+  ]
+}

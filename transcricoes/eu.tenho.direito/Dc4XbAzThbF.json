@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/Dc4XbAzThbF.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.16,
+      "text": "Renegociar dívida pelo app do banco pode custar caro."
+    },
+    {
+      "start": 3.16,
+      "end": 8.7,
+      "text": "Quando você aceita aquela proposta de renegociação em 3 cliques, o banco embute os juros abusivos"
+    },
+    {
+      "start": 8.7,
+      "end": 10.92,
+      "text": "do contrato antigo dentro do novo."
+    },
+    {
+      "start": 10.92,
+      "end": 15.7,
+      "text": "Você assina uma confissão de dívida, e confissão de dívida derruba qualquer chance de discutir"
+    },
+    {
+      "start": 15.7,
+      "end": 17.92,
+      "text": "os juros abusivos na justiça depois."
+    },
+    {
+      "start": 17.92,
+      "end": 22.36,
+      "text": "O banco não te oferece renegociação fácil por bondade, ele oferece porque sabe"
+    },
+    {
+      "start": 22.36,
+      "end": 25.2,
+      "text": "exatamente o que você tá perdendo ao clicar em aceitar."
+    }
+  ]
+}

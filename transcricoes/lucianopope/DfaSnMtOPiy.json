@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfaSnMtOPiy.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Uma senha fraca derrubou uma empresa de 158 anos."
+    },
+    {
+      "start": 4.0,
+      "end": 7.6,
+      "text": "A KNP Logistics existia desde o século passado."
+    },
+    {
+      "start": 7.6,
+      "end": 12.84,
+      "text": "Em 2025, hackers do grupo Akira adivinharam a senha de um único funcionário numa conta"
+    },
+    {
+      "start": 12.84,
+      "end": 14.8,
+      "text": "sem a autenticação de dois fatores."
+    },
+    {
+      "start": 14.8,
+      "end": 16.4,
+      "text": "Entraram, cavaram tudo."
+    },
+    {
+      "start": 16.4,
+      "end": 18.56,
+      "text": "Semanas depois, a empresa pediu falência."
+    },
+    {
+      "start": 18.56,
+      "end": 23.36,
+      "text": "Mais de 700 pessoas perderam o emprego por causa de uma conta que ninguém olhava."
+    },
+    {
+      "start": 23.36,
+      "end": 26.88,
+      "text": "Enquanto você se preocupa com o imposto, o buraco da sua empresa está numa senha"
+    },
+    {
+      "start": 26.88,
+      "end": 28.72,
+      "text": "que seu funcionário repete em tudo."
+    }
+  ]
+}

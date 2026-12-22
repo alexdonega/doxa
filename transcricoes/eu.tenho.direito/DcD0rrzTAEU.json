@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DcD0rrzTAEU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.46,
+      "text": "1 em cada 3 aposentados tem desconto que nunca autorizou."
+    },
+    {
+      "start": 3.46,
+      "end": 8.92,
+      "text": "O banco tira o valor do empréstimo direto do benefício do INSS, mesmo sem o idoso ter assinado"
+    },
+    {
+      "start": 8.92,
+      "end": 9.92,
+      "text": "nada."
+    },
+    {
+      "start": 9.92,
+      "end": 10.92,
+      "text": "Isso é golpe e a lei é clara."
+    },
+    {
+      "start": 10.92,
+      "end": 14.78,
+      "text": "Tudo que foi descontado sem autorização volta em dobro pro seu bolso."
+    },
+    {
+      "start": 14.78,
+      "end": 18.12,
+      "text": "Se o seu pai ou sua mãe recebe do INSS, olha o extrato hoje."
+    },
+    {
+      "start": 18.12,
+      "end": 21.76,
+      "text": "Tem milhares de famílias perdendo dinheiro todo mês e achando que é normal."
+    }
+  ]
+}

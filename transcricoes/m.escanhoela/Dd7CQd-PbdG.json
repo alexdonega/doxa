@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Dd7CQd-PbdG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.4,
+      "text": "oportunidade do momento. Nesse um ano que eu tenho atendido a muitos clientes assim, eu tenho percebido isso demais, demais."
+    },
+    {
+      "start": 7.4,
+      "end": 15.2,
+      "text": "A pessoa vê um imóvel, ela se apaixona, logicamente que tem as duas etapas, além do imóvel que ela se apaixona, ela tem que analisar a vida financeira dela, né?"
+    },
+    {
+      "start": 15.2,
+      "end": 20.9,
+      "text": "Pra ver se está dentro daquela possibilidade. E analisando, às vezes, a gente pega alguns casos, né?"
+    },
+    {
+      "start": 20.9,
+      "end": 24.8,
+      "text": "Porque hoje, vamos analisar que o Brasil está com uma nadimplência de 50%, né?"
+    },
+    {
+      "start": 24.8,
+      "end": 30.3,
+      "text": "Só que não é descartado essas pessoas. As pessoas acham que, ah, eu não tenho possibilidade porque eu estou devendo."
+    },
+    {
+      "start": 30.3,
+      "end": 38.6,
+      "text": "Eu pego algumas situações que as pessoas acham que a aprovação de crédito é simplesmente só questão de renda, de scorr, né?"
+    },
+    {
+      "start": 38.6,
+      "end": 44.8,
+      "text": "E não, pelo contrário, tem situações que nós estruturamos dentro do banco e damos a possibilidade para a pessoa aprovar."
+    }
+  ]
+}

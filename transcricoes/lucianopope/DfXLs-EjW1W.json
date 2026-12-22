@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfXLs-EjW1W.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Fala pessoal, tudo bem? Meu nome é Eduardo, sou contador."
+    },
+    {
+      "start": 2.7,
+      "end": 6.8,
+      "text": "O ano passado eu vim na feira adquirir o produto TimeSman e isso me ajudou muito."
+    },
+    {
+      "start": 6.8,
+      "end": 9.64,
+      "text": "Na parte de produtividade dos meus colaboradores,"
+    },
+    {
+      "start": 9.64,
+      "end": 12.14,
+      "text": "nas minhas tomadas decisões, tinha um gargalo muito grande"
+    },
+    {
+      "start": 12.14,
+      "end": 14.78,
+      "text": "com relação à produtividade de cada um,"
+    },
+    {
+      "start": 14.78,
+      "end": 18.18,
+      "text": "até para mensurar um aumento, um desligamento, uma promoção."
+    },
+    {
+      "start": 18.18,
+      "end": 22.52,
+      "text": "E a ferramenta só veio agregar muito valor para minhas tomadas decisões,"
+    },
+    {
+      "start": 22.52,
+      "end": 25.96,
+      "text": "até porque eu não fico em cima e monitorando a minha equipe."
+    },
+    {
+      "start": 25.96,
+      "end": 28.92,
+      "text": "Durante o trabalho eu foco mais na parte comercial,"
+    },
+    {
+      "start": 28.92,
+      "end": 30.68,
+      "text": "na parte de marketing do escritório,"
+    },
+    {
+      "start": 30.68,
+      "end": 33.12,
+      "text": "e essa ferramenta veio para suprir essas minhas necessidades."
+    },
+    {
+      "start": 33.12,
+      "end": 34.62,
+      "text": "Pode contar com a TimeSman."
+    }
+  ]
+}

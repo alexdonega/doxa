@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdhFWjGuIRr.mp4",
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 4.58,
+      "text": "É preciso amor pra poder pulsar"
+    },
+    {
+      "start": 4.58,
+      "end": 8.3,
+      "text": "É preciso paz pra poder sorrir"
+    },
+    {
+      "start": 8.3,
+      "end": 12.82,
+      "text": "É preciso a chuva para florir"
+    },
+    {
+      "start": 13.54,
+      "end": 32.66,
+      "text": "Todo o reagente onde ser capa"
+    },
+    {
+      "start": 32.66,
+      "end": 46.78,
+      "text": "Todas massas e das maçãs"
+    },
+    {
+      "start": 46.78,
+      "end": 57.82,
+      "text": "Preciso paz pra poder sorrir"
+    },
+    {
+      "start": 57.82,
+      "end": 65.58,
+      "text": "É preciso a chuva e ser as manhãs"
+    }
+  ]
+}

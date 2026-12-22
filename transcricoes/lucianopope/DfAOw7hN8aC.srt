@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:04,320
+Lá na seconte nós já usamos o servidor na nuvem desde 2020.
+
+2
+00:00:04,320 --> 00:00:10,680
+Então naquela virada ali da pandemia eu precisava de mais flexibilidade, eu diria.
+
+3
+00:00:10,680 --> 00:00:17,800
+E a turma migrou muito rápido, a implantação foi ultra rápida, me surpreendeu muito até
+
+4
+00:00:17,800 --> 00:00:20,080
+e funciona 200%.
+
+5
+00:00:20,080 --> 00:00:24,760
+A gente tem uma mobilidade muito grande, tem uma flexibilidade muito grande.
+
+6
+00:00:24,760 --> 00:00:29,960
+Muita segurança, que é um ponto que me preocupa muito sempre, preocupa muito a equipe, né?
+
+7
+00:00:29,960 --> 00:00:36,760
+Cada usuário tem o seu usuário, tem o seu espaço ali dentro, então tem uma segurança nesse sentido.
+
+8
+00:00:36,760 --> 00:00:42,960
+Nós tivemos uma ocorrência recente, chamou muita atenção porque vinha com uma lentidão muito grande,
+
+9
+00:00:42,960 --> 00:00:44,960
+travamento do sistema.
+
+10
+00:00:44,960 --> 00:00:52,520
+E aí o sistema falava que era da internet, a internet dizia que era do servidor e ficava um batebola.
+
+11
+00:00:52,520 --> 00:01:01,160
+E o suporte do servidor na nuvem foi fantástico, me deram toda assistência, conseguiram mostrar que não era a internet.
+
+12
+00:01:01,160 --> 00:01:07,120
+E com isso a software house precisou descobrir que o problema estava com eles e resolver o nosso problema.
+
+13
+00:01:07,120 --> 00:01:11,720
+Então assim é sucesso realmente, a gente tem muita tranquilidade.
+
+14
+00:01:11,720 --> 00:01:19,040
+Hoje minha turma continua em homeos, tem muita tranquilidade e realmente o sucesso com essa experiência.

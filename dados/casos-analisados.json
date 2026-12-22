@@ -1,0 +1,340 @@
+[
+  {
+    "code": "DekJc7IO3Mn",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Notícia + ponte de nicho",
+    "gancho": "Figura global e cifra bilionária em 0–4 s",
+    "tensao": "Curiosidade sobre decisão incomum de quem comanda uma empresa.",
+    "mecanismo": "Contexto da compra; reação de mercado; interpretação do movimento do fundador.",
+    "payoff": "Conecta a decisão ao problema de falta de visibilidade operacional do empresário.",
+    "cta": "Pergunta de identificação na legenda; sem oferta explícita na fala.",
+    "edicao": "Tela bipartida, apresentador em podcast e b-roll da personalidade; legenda amarela.",
+    "aprendizado": "Assunto massivo entra pela atenção e sai pelo problema do SaaS. Collab com @timeismoney.tec; não atribuir causalidade à edição isolada.",
+    "prova": "Transcrição + observação individual + contagem de grade",
+    "timing": [
+      [
+        "0–4s",
+        "Gancho: acontecimento e magnitude"
+      ],
+      [
+        "4–10s",
+        "Contexto histórico e aposta do fundador"
+      ],
+      [
+        "10–14s",
+        "Consequência percebida"
+      ],
+      [
+        "14–17s",
+        "Interpretação do gesto"
+      ],
+      [
+        "17–21s",
+        "Ponte para a dor de gestão"
+      ]
+    ]
+  },
+  {
+    "code": "Dgph2DpOno8",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Notícia + ponte de nicho",
+    "gancho": "Apple, milhares de funcionários e IA",
+    "tensao": "Recuo da decisão e risco de demitir por achismo.",
+    "mecanismo": "Transforma notícia em questão sobre mensuração da entrega individual da equipe.",
+    "payoff": "Medir produtividade evita decidir às cegas.",
+    "cta": "Pergunta direta ao empresário; legenda em forma de curiosidade.",
+    "aprendizado": "Mesma família de narrativa do campeão, alcance muito menor. Marca grande e cifra não são suficientes."
+  },
+  {
+    "code": "DgfRv1MOd0m",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Notícia + transferência de risco",
+    "gancho": "Ataque supostamente ocorrido em hospital conhecido",
+    "tensao": "Risco de exposição de dados e prejuízo reputacional.",
+    "mecanismo": "Do incidente amplo para infraestrutura precária de pequenas empresas.",
+    "payoff": "Mostra a consequência de descobrir o problema tarde demais.",
+    "cta": "Pergunta hipotética na legenda.",
+    "aprendizado": "Utilidade comercial por analogia; alcance intermediário, sem provar conversão."
+  },
+  {
+    "code": "DbtTan-zxD6",
+    "perfil": "Alexandre Pereira",
+    "arquetipo": "Direito desconhecido + perda evitável",
+    "gancho": "Confronta uma crença sobre garantia que a loja teria induzido.",
+    "tensao": "Consumidor pode perder dinheiro por ignorar um direito.",
+    "mecanismo": "Apresenta exemplos cotidianos de eletrodomésticos e celulares e nomeia o conceito jurídico.",
+    "payoff": "Fecha com a perda financeira de desconhecer a regra.",
+    "cta": "Comentário de experiência na legenda.",
+    "aprendizado": "Alcance histórico excepcional e tema universal. Não repetir as afirmações jurídicas sem validação especializada; a transcrição é evidência de copy, não orientação jurídica.",
+    "timing": [
+      [
+        "0–6s",
+        "Confronto com crença"
+      ],
+      [
+        "6–9s",
+        "Revelação"
+      ],
+      [
+        "9–19s",
+        "Exemplos cotidianos"
+      ],
+      [
+        "19–23s",
+        "Nome do mecanismo"
+      ],
+      [
+        "23–27s",
+        "Custo da ignorância"
+      ]
+    ]
+  },
+  {
+    "code": "Deuf6rZTXhW",
+    "perfil": "Alexandre Pereira",
+    "arquetipo": "Direito desconhecido + notícia",
+    "gancho": "Proposta de mudança que prejudicaria passageiros em atrasos.",
+    "tensao": "Pessoa presa no aeroporto sem assistência.",
+    "mecanismo": "Organiza consequências e regra por tempo de atraso segundo a fala.",
+    "payoff": "Conhecimento para reconhecer o problema na vida real.",
+    "cta": "Pergunta de experiência + palavra-chave falada “voo” para avaliação do caso; a legenda não contém essa chamada.",
+    "aprendizado": "Mais visto do perfil na janela medida; exemplos cotidianos e conflito concreto.",
+    "timing": [
+      [
+        "0–6 s",
+        "Conflito de alto interesse"
+      ],
+      [
+        "6–12 s",
+        "Explicação da proposta"
+      ],
+      [
+        "12–21 s",
+        "Consequência prática organizada por prazo"
+      ],
+      [
+        "21–24 s",
+        "Pergunta + palavra-chave de qualificação"
+      ]
+    ]
+  },
+  {
+    "code": "DesdHuoTJcj",
+    "perfil": "Alexandre Pereira",
+    "arquetipo": "Segredo + procedimento",
+    "gancho": "Informação que a concessionária supostamente não quer revelar.",
+    "tensao": "Cobrança e assimetria de informação.",
+    "mecanismo": "Cita decisões e mecanismo de prova técnica e pedido de perícia.",
+    "payoff": "Valor de agir em vez de aceitar a cobrança sem examinar.",
+    "cta": "Salvar e enviar a quem enfrenta o problema.",
+    "aprendizado": "Maior especificidade pode aumentar relevância para potenciais clientes, sem garantir volume."
+  },
+  {
+    "code": "DdE2e7NpmCl",
+    "perfil": "Gusttavo Leal",
+    "arquetipo": "Curiosidade econômica + inversão de valor",
+    "gancho": "Objeto descartado que valeria dezenas de milhares de euros.",
+    "tensao": "Contraste entre percepção comum e valor oculto.",
+    "mecanismo": "Exemplo de móvel descartado versus mercado de antiguidades internacional.",
+    "payoff": "Reenquadra a decisão de jogar fora como perda de oportunidade.",
+    "cta": "Pergunta de opinião na legenda.",
+    "aprendizado": "Referência histórica: combina novidade, dinheiro e objeto visualmente familiar; não comprova que o valor mencionado seja real."
+  },
+  {
+    "code": "DayMEJXJpIN",
+    "perfil": "Gusttavo Leal",
+    "arquetipo": "Inversão de crença + identidade",
+    "gancho": "Contrasta móveis antigos em casas de pessoas ricas com troca frequente.",
+    "tensao": "Compras descartáveis versus patrimônio de longo prazo.",
+    "mecanismo": "Contraste de hábitos de consumo, com exemplo de restauração versus financiamento.",
+    "payoff": "Enquadra qualidade e durabilidade como investimento.",
+    "cta": "Pergunta de concordância na legenda.",
+    "aprendizado": "Histórico: um debate sobre consumo disfarça um tema comercial de móveis. Evitar estereótipos simplistas."
+  },
+  {
+    "code": "DdzvuDAuxYA",
+    "perfil": "Gusttavo Leal",
+    "arquetipo": "Corte de opinião + tema social",
+    "gancho": "Afirmação de faturamento muito alto em casas de aposta.",
+    "tensao": "Debate popular sobre o impacto das apostas.",
+    "mecanismo": "Relato e opinião expressos em corte de fala.",
+    "payoff": "Crítica ao modelo de negócio das apostas.",
+    "cta": "Legenda com ironia.",
+    "aprendizado": "Melhor recente do perfil; não é prova de geração por IA, e pode ser corte de outro falante."
+  },
+  {
+    "code": "DTTNGY7jkiO",
+    "perfil": "Marcio Escanhoela",
+    "arquetipo": "Pergunta binária + resposta de autoridade",
+    "gancho": "O proprietário pode entrar no imóvel alugado quando quiser?",
+    "tensao": "Conflito entre privacidade do inquilino e poder percebido do proprietário.",
+    "mecanismo": "Resposta direta, explica transferência de posse e exemplos de invasão.",
+    "payoff": "Define necessidade de autorização na perspectiva do vídeo.",
+    "cta": "Pergunta na legenda sobre experiência/opinião.",
+    "aprendizado": "Referência histórica muito forte; uma dúvida juridicamente específica afeta amplo público. Validar norma antes de usar em novo roteiro.",
+    "timing": [
+      [
+        "0–3s",
+        "Pergunta binária + resposta"
+      ],
+      [
+        "3–11s",
+        "Explicação"
+      ],
+      [
+        "11–17s",
+        "Exemplo de situação"
+      ],
+      [
+        "17–25s",
+        "Consequência e regra"
+      ]
+    ]
+  },
+  {
+    "code": "DTdvaqvErM2",
+    "perfil": "Marcio Escanhoela",
+    "arquetipo": "Prazo + risco real",
+    "gancho": "Mudança de dono do imóvel pode implicar prazo para desocupação.",
+    "tensao": "Inquilino teme perder a moradia.",
+    "mecanismo": "Explica sequência de aquisição, registro, notificação e prazos conforme falado.",
+    "payoff": "Torna o procedimento compreensível.",
+    "cta": "Curiosidade na legenda.",
+    "aprendizado": "Histórico: número e consequência de alto interesse ampliam relevância."
+  },
+  {
+    "code": "Df5NSf9Plnk",
+    "perfil": "Marcio Escanhoela",
+    "arquetipo": "Corte de especialista + prevenção de perda",
+    "gancho": "Recomendação direta ao comprador de imóvel.",
+    "tensao": "Risco de comprar sem análise jurídica/documental.",
+    "mecanismo": "Depoimento do especialista sobre corretor, financiamento e checagem do imóvel.",
+    "payoff": "Segurança na negociação.",
+    "cta": "A legenda direciona à equipe da GAT.",
+    "aprendizado": "Campeão recente é corte de podcast, não formato de clone comprovado."
+  },
+  {
+    "code": "DgQT45tP_Fd",
+    "perfil": "Marcio Escanhoela",
+    "arquetipo": "Tendência local + evidência concreta",
+    "gancho": "Sorocaba em destaque como cidade de oportunidade.",
+    "tensao": "Quem investe quer entender se a valorização tem fundamento.",
+    "mecanismo": "Lista expansão industrial, investimentos e infraestrutura.",
+    "payoff": "Ponte para potencial imobiliário local.",
+    "cta": "Contato com a equipe na legenda.",
+    "aprendizado": "Mostra que temas amplos podem se relacionar diretamente com a área de atuação, ainda que a audiência local seja menor."
+  },
+  {
+    "code": "DgIEOg_Ae4A",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Demonstração de produto / conversão",
+    "gancho": "Capacidade de servidor que acompanha a demanda.",
+    "tensao": "Operação contábil em picos de fechamento.",
+    "mecanismo": "Escalabilidade do serviço e exemplos operacionais descritos na legenda.",
+    "payoff": "Eficiência e performance.",
+    "cta": "Convite a conhecer o serviço.",
+    "aprendizado": "181 views na grade. Exemplo de contraste entre produto explícito e temas de curiosidade; não há prova de que venda menos."
+  },
+  {
+    "code": "Dd1BmX3zy7k",
+    "perfil": "Alexandre Pereira",
+    "arquetipo": "Alerta + critério para decidir",
+    "gancho": "Alerta antes de negociar dívida antiga.",
+    "tensao": "Risco de agir por pressão sem saber a situação do contrato.",
+    "mecanismo": "Cita autoridade jurídica, qualifica condições e orienta documentação de situações abusivas.",
+    "payoff": "A pessoa aprende que precisa verificar condições antes de negociar.",
+    "cta": "Encerramento com consequência, sem pedido direto audível; pergunta na legenda.",
+    "aprendizado": "Metodologia editorial de alerta + nuance, sem prometer vitória jurídica. A fala não deve ser tratada como orientação legal.",
+    "timing": [
+      [
+        "0–4 s",
+        "Alerta"
+      ],
+      [
+        "4–13 s",
+        "Regra e ressalva"
+      ],
+      [
+        "13–18 s",
+        "Condições"
+      ],
+      [
+        "18–27 s",
+        "Ação e consequência"
+      ]
+    ]
+  },
+  {
+    "code": "DdqsYL0RMoJ",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Estatística + contraste + solução",
+    "gancho": "Afirmação numérica elevada sobre monitoramento de funcionários.",
+    "tensao": "Decidir salários e produtividade por percepção.",
+    "mecanismo": "Contrasta a situação com ferramentas de mensuração e relatório, quantificando a consequência que o dono pode investigar.",
+    "payoff": "Reenquadra gestão por percepção como custo evitável.",
+    "cta": "Pergunta na legenda; fechamento argumentativo na fala.",
+    "aprendizado": "Alcance de poucos milhares mesmo com estrutura completa. Estatísticas e implicações de privacidade exigem checagem; não replicar monitoramento invasivo."
+  },
+  {
+    "code": "Dd4JUPHuRK1",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Curiosidade tecnológica + tensão social",
+    "gancho": "Grande número de softwares de monitoramento, com linguagem provocativa.",
+    "tensao": "Conflito de interesses entre gestão e privacidade.",
+    "mecanismo": "Lista funcionalidades e introduz o termo Bossware; usa outra alegação estatística para expandir o argumento.",
+    "payoff": "Comparação competitiva no fechamento.",
+    "cta": "Pergunta se o público acha que está sendo monitorado.",
+    "aprendizado": "O tema permite alcançar empregados e empresários, mas precisa tratar privacidade e consentimento com responsabilidade."
+  },
+  {
+    "code": "DdjUa97u8w9",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Conflito de perspectivas",
+    "gancho": "Contrapõe como empregado e proprietário chamam a mesma prática.",
+    "tensao": "Debate sobre produtividade e privacidade.",
+    "mecanismo": "Alegação de pesquisa, contraponto e exemplo numérico de horas.",
+    "payoff": "Fechamento controverso sobre entrega.",
+    "cta": "Pergunta de opinião na legenda.",
+    "aprendizado": "A discussão tende a oferecer pontos de debate; não tomar a conclusão como fato. Não equiparar preocupações legítimas de privacidade à falta de produtividade."
+  },
+  {
+    "code": "Ddri8OduWfd",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Diagnóstico de dor + solução nominal",
+    "gancho": "Receita fixa e custo variável invisível por cliente.",
+    "tensao": "Carteira aparentemente lucrativa pode conter contratos que consomem margem.",
+    "mecanismo": "Compara clientes pequenos e grandes e consequências de reajuste sem dados.",
+    "payoff": "Apresenta Client Balance como solução e explicita a decisão que ajuda a tomar.",
+    "cta": "Frase de benefício final; pergunta na legenda.",
+    "aprendizado": "3.532 views observadas: exemplo de peça com ponte comercial explícita; conversão não mensurável aqui.",
+    "timing": [
+      [
+        "0–5 s",
+        "Diagnóstico"
+      ],
+      [
+        "5–12 s",
+        "Exemplo"
+      ],
+      [
+        "12–18 s",
+        "Consequência"
+      ],
+      [
+        "18–21 s",
+        "Produto e benefício"
+      ]
+    ]
+  },
+  {
+    "code": "DdtzA0qOxZf",
+    "perfil": "Luciano Pope",
+    "arquetipo": "Inversão de crença + contraste de mecanismo",
+    "gancho": "Pergunta se monitoramento equivale a controle.",
+    "tensao": "Exposição de informação da operação, segundo o relato.",
+    "mecanismo": "Alegação de pesquisa sobre compartilhamento de dados; contrasta com o mecanismo do produto anunciado.",
+    "payoff": "Valor de entender custo e margem da carteira com dados próprios.",
+    "cta": "Pergunta sobre experiência na legenda.",
+    "aprendizado": "3.211 views; exemplo de posicionamento por mecanismo, não demonstração de consequência comercial nem verificação do estudo citado."
+  }
+]

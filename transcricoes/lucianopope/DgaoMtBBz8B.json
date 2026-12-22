@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgaoMtBBz8B.mp4",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 5.91,
+      "text": "Férias de verdade pedem segurança, mas quem cuida de tudo não consegue desligar, a não"
+    },
+    {
+      "start": 5.91,
+      "end": 8.21,
+      "text": "ser que o escritório esteja nas nuvens."
+    },
+    {
+      "start": 8.21,
+      "end": 13.21,
+      "text": "BKP Automático, dados protegidos, tudo funcionando enquanto você descansa."
+    },
+    {
+      "start": 13.21,
+      "end": 16.23,
+      "text": "E se precisar, você acessa de qualquer lugar."
+    },
+    {
+      "start": 16.23,
+      "end": 18.39,
+      "text": "Segurança é o que te faz relaxar."
+    },
+    {
+      "start": 18.39,
+      "end": 19.73,
+      "text": "Servidor na nuvem."
+    },
+    {
+      "start": 19.73,
+      "end": 20.79,
+      "text": "Férias nas nuvens."
+    }
+  ]
+}

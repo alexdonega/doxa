@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DcBTk38zk86.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "text": "Banco te ligou oferecendo empréstimo que você não pediu? Cuidado!"
+    },
+    {
+      "start": 3.9,
+      "end": 8.64,
+      "text": "E a lei é clara, tudo o que foi descontado da sua conta, do seu benefício, do seu salário"
+    },
+    {
+      "start": 8.64,
+      "end": 13.24,
+      "text": "tem que voltar em dobro, mesmo que você tenha assinado no impulso, mesmo que já tenha pago"
+    },
+    {
+      "start": 13.24,
+      "end": 18.84,
+      "text": "parcelas. A justiça entende que oferta agressiva de crédito sem pedido é venda casada"
+    },
+    {
+      "start": 18.84,
+      "end": 23.04,
+      "text": "e você tem direito à devolução dobrada mais emdenização por dano moral."
+    },
+    {
+      "start": 23.04,
+      "end": 26.88,
+      "text": "Quem aceita empréstimo para não perder a oferta está literalmente financiando"
+    },
+    {
+      "start": 26.88,
+      "end": 28.32,
+      "text": "o banco com o próprio dinheiro."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:04,000
+Uma senha fraca derrubou uma empresa de 158 anos.
+
+2
+00:00:04,000 --> 00:00:07,600
+A KNP Logistics existia desde o século passado.
+
+3
+00:00:07,600 --> 00:00:12,840
+Em 2025, hackers do grupo Akira adivinharam a senha de um único funcionário numa conta
+
+4
+00:00:12,840 --> 00:00:14,800
+sem a autenticação de dois fatores.
+
+5
+00:00:14,800 --> 00:00:16,400
+Entraram, cavaram tudo.
+
+6
+00:00:16,400 --> 00:00:18,560
+Semanas depois, a empresa pediu falência.
+
+7
+00:00:18,560 --> 00:00:23,360
+Mais de 700 pessoas perderam o emprego por causa de uma conta que ninguém olhava.
+
+8
+00:00:23,360 --> 00:00:26,880
+Enquanto você se preocupa com o imposto, o buraco da sua empresa está numa senha
+
+9
+00:00:26,880 --> 00:00:28,720
+que seu funcionário repete em tudo.

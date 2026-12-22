@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,560
+Seu concorrente trabalha do celular. Você nem sabe disso.
+
+2
+00:00:02,560 --> 00:00:08,280
+Em 2023, a Hubcount com a Lynx mostrou que quase 64% dos escritórios contáveis já atendem
+
+3
+00:00:08,280 --> 00:00:11,600
+cliente fora da própria cidade. Isso não acontece com um computador fixo.
+
+4
+00:00:11,600 --> 00:00:14,920
+Acontece com o sistema na nuvem. Acesso de qualquer lugar. Resposta na hora.
+
+5
+00:00:14,920 --> 00:00:17,960
+Enquanto você espera o funcionário chegar no escritório para abrir um relatório,
+
+6
+00:00:17,960 --> 00:00:20,920
+o concorrente já mandou o relatório. Fechou o cliente e está almoçando.
+
+7
+00:00:20,920 --> 00:00:23,240
+Quem depende de endereço físico para trabalhar vende por hora.
+
+8
+00:00:23,240 --> 00:00:24,240
+Quem está na nuvem vende o tempo todo.

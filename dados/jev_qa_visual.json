@@ -1,0 +1,24 @@
+{
+ "data": "2026-12-22",
+ "o_que": "Conferência visual entre os storyboards do rea-video e o tipo de plano atribuído pelo Jev, em vídeos comuns (menos de 100 mil views) fora da amostra de calibração.",
+ "videos": 9,
+ "planos": 87,
+ "ok": 85,
+ "acerto": 0.977,
+ "amostra": [
+  "lucianopope/DdjUa97u8w9",
+  "lucianopope/Ddoo-qVucXV",
+  "lucianopope/DdqsYL0RMoJ",
+  "lucianopope/Ddri8OduWfd",
+  "_gusttavoleal/DdzvuDAuxYA",
+  "eu.tenho.direito/Dd1BmX3zy7k",
+  "eu.tenho.direito/Deuf6rZTXhW",
+  "m.escanhoela/Df5NSf9Plnk",
+  "m.escanhoela/DgQT45tP_Fd"
+ ],
+ "discordancias": [
+  "m.escanhoela/Df5NSf9Plnk plano 8: contrato sobreposto ao rosto do apresentador (mescla); Jev = illustrative p=0,50; leitura manual = documento",
+  "eu.tenho.direito/Dd1BmX3zy7k plano 7: assinatura de contrato em close; Jev = illustrative p=0,56; leitura manual = documento"
+ ],
+ "nota": "As duas divergências são sobreposições de documento e ilustração em cima do apresentador, caso sem classe própria no vocabulário; as duas vieram com confiança baixa (0,50 e 0,56)."
+}

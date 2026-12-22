@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,680
+Se você mora de Luguel e o dono vender seu imóvel, você receberá uma notificação
+
+2
+00:00:04,680 --> 00:00:07,220
+para que desocupe esse imóvel em 90 dias.
+
+3
+00:00:07,540 --> 00:00:13,220
+O proprietário novo locador tem 90 dias para denunciar esse contrato e você terá
+
+4
+00:00:13,220 --> 00:00:15,120
+mais 90 dias para desocupar.
+
+5
+00:00:15,240 --> 00:00:20,080
+Ou seja, se ele adquiriu o imóvel, registrou e notificou no dia seguinte, os seus 90
+
+6
+00:00:20,080 --> 00:00:22,740
+dias estão previamente notificado.

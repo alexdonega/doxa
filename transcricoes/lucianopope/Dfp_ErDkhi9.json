@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dfp_ErDkhi9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "Você confiaria o concerto do celular numa padaria, numa farmácia?"
+    },
+    {
+      "start": 4.56,
+      "end": 6.56,
+      "text": "Software House e faz software."
+    },
+    {
+      "start": 6.56,
+      "end": 10.0,
+      "text": "Confia os seus dados a quem realmente entende o moving."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Vem pro servidor da moving."
+    }
+  ]
+}

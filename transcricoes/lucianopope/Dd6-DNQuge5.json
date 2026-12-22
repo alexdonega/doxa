@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd6-DNQuge5.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.64,
+      "text": "Você acha que puxar a orelha do fraco é sinal de liderança forte, é sinal de que você"
+    },
+    {
+      "start": 3.64,
+      "end": 6.28,
+      "text": "não tem ideia de quem produce o que dentro da sua empresa."
+    },
+    {
+      "start": 6.28,
+      "end": 10.0,
+      "text": "Você decide no axismo, distribui atenção no axismo, demite no axismo."
+    },
+    {
+      "start": 10.0,
+      "end": 13.48,
+      "text": "Enquanto isso, o cara que entrega quatro vezes mais está recebendo o mesmo salário do"
+    },
+    {
+      "start": 13.48,
+      "end": 14.88,
+      "text": "que entrega duas horas em oito."
+    },
+    {
+      "start": 14.88,
+      "end": 16.52,
+      "text": "Empresa que lidera no axismo não lidera."
+    },
+    {
+      "start": 16.52,
+      "end": 17.84,
+      "text": "Só assiste os melhores e irem embora."
+    }
+  ]
+}

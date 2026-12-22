@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfwPhWHunse.mp4",
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 35.09,
+      "text": "Melhor quando achou"
+    },
+    {
+      "start": 35.09,
+      "end": 54.79,
+      "text": "Esque as coisas pésam mais"
+    },
+    {
+      "start": 54.79,
+      "end": 58.79,
+      "text": "do que a gente acha que pode aguentar"
+    }
+  ]
+}

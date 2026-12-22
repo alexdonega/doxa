@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,120
+Em 2022, hackers roubaram 1 terabyte da NVIDIA, a maior fabricante de chips do mundo,
+
+2
+00:00:07,120 --> 00:00:10,000
+e mesmo assim um grupo de hackers invadiu.
+
+3
+00:00:10,000 --> 00:00:15,800
+Arquivos de engenharia e cenas de mais de 71 mil funcionários foram expostas.
+
+4
+00:00:15,800 --> 00:00:21,080
+Se isso aconteceu com quem fatura bilhões, imagina a sua empresa, com o servidor embaixo
+
+5
+00:00:21,080 --> 00:00:22,760
+da mesa do financeiro.
+
+6
+00:00:22,760 --> 00:00:27,200
+Quem acha que isso só acontece com os outros é exatamente quem vai ser o próximo.

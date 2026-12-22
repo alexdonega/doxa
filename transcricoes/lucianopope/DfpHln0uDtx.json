@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfpHln0uDtx.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.36,
+      "text": "Jensen Huang da NVIDIA foi direto em 2025. Ele disse que 30 milhões de pessoas no mundo"
+    },
+    {
+      "start": 6.36,
+      "end": 12.52,
+      "text": "já sabem usar IA de verdade e 7,5 bilhões ainda não sabem. Enquanto você decide se"
+    },
+    {
+      "start": 12.52,
+      "end": 17.28,
+      "text": "vai aprender, o cara do lado já está entregando em 2 horas o que você entregue em 8. E"
+    },
+    {
+      "start": 17.28,
+      "end": 22.2,
+      "text": "seu chefe tem como ver isso na tela dele em tempo real hoje. Quem ainda acha que"
+    },
+    {
+      "start": 22.2,
+      "end": 24.88,
+      "text": "IA é moda vai descobrir que virou estatística."
+    }
+  ]
+}

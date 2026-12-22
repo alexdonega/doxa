@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdhxPNBki_H.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "O Japão tem uma palavra oficial para a morte no trabalho."
+    },
+    {
+      "start": 2.4,
+      "end": 3.32,
+      "text": "Se chama Karoshi."
+    },
+    {
+      "start": 3.32,
+      "end": 6.38,
+      "text": "O funcionário literalmente morre na mesa do escritório de tanto trabalhar"
+    },
+    {
+      "start": 6.38,
+      "end": 8.64,
+      "text": "e o governo japonês paga a indenização para a família."
+    },
+    {
+      "start": 8.64,
+      "end": 10.12,
+      "text": "Só que o mais assustador não é isso."
+    },
+    {
+      "start": 10.12,
+      "end": 13.88,
+      "text": "É que o estudo mostrou que esse mesmo funcionário produzia de verdade só três horas por dia."
+    },
+    {
+      "start": 13.88,
+      "end": 15.88,
+      "text": "Ele morreu exausto fingindo trabalhar 12."
+    },
+    {
+      "start": 15.88,
+      "end": 17.72,
+      "text": "Presença no escritório não é produtividade."
+    },
+    {
+      "start": 17.72,
+      "end": 19.48,
+      "text": "E quem ainda mede time por hora batida"
+    },
+    {
+      "start": 19.48,
+      "end": 21.76,
+      "text": "está pagando caro por gente cansada que não entrega nada."
+    }
+  ]
+}

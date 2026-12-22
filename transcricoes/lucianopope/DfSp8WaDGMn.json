@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfSp8WaDGMn.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.78,
+      "text": "Contador, qual foi a última vez que você tirou férias?"
+    },
+    {
+      "start": 2.78,
+      "end": 4.72,
+      "text": "Qual foi a última vez que você foi pra praia?"
+    },
+    {
+      "start": 4.72,
+      "end": 7.62,
+      "text": "Aposto que você evita viajar porque fica pensando"
+    },
+    {
+      "start": 7.62,
+      "end": 9.96,
+      "text": "meu Deus, aquele meu colaborador precisa de mim,"
+    },
+    {
+      "start": 9.96,
+      "end": 13.42,
+      "text": "eu preciso passar alguma informação pra algum cliente"
+    },
+    {
+      "start": 13.42,
+      "end": 17.46,
+      "text": "e se você pudesse acessar todos os seus dados de um celular,"
+    },
+    {
+      "start": 17.46,
+      "end": 19.5,
+      "text": "se você pudesse ter acesso a Windows"
+    },
+    {
+      "start": 19.5,
+      "end": 21.86,
+      "text": "com todas as suas aplicações de um celular,"
+    },
+    {
+      "start": 21.86,
+      "end": 24.22,
+      "text": "você pode tirar férias, sentar na praia,"
+    },
+    {
+      "start": 24.22,
+      "end": 27.82,
+      "text": "tomar a sua cervejinha e ainda assim ter acesso a seu ambiente,"
+    },
+    {
+      "start": 27.82,
+      "end": 30.94,
+      "text": "vem me servir do Dona Move, vem viajar, vem curtir."
+    }
+  ]
+}

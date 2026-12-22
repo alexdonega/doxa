@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DbhaPFNMt-J.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "DANGEROS!"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DhBTjjuPZIh.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.18,
+      "text": "O histórico de financiamento imobiliário sempre foi da caixa, né?"
+    },
+    {
+      "start": 3.18,
+      "end": 4.28,
+      "text": "Cacha de economia federal."
+    },
+    {
+      "start": 4.28,
+      "end": 7.58,
+      "text": "Porém, os bancos privados estão entrando fortes nesse ramo aí."
+    },
+    {
+      "start": 7.58,
+      "end": 8.28,
+      "text": "E por quê?"
+    },
+    {
+      "start": 8.28,
+      "end": 10.78,
+      "text": "Porque o cliente imobiliário pro banco,"
+    },
+    {
+      "start": 10.78,
+      "end": 13.54,
+      "text": "além de ser uma nada de imprensa baixíssima,"
+    },
+    {
+      "start": 13.54,
+      "end": 16.0,
+      "text": "ele fica um mínimo 10 anos dentro da agência."
+    },
+    {
+      "start": 16.0,
+      "end": 18.48,
+      "text": "Então, pro banco, eles estão enxergando os bancos privados,"
+    },
+    {
+      "start": 18.48,
+      "end": 20.64,
+      "text": "tanto é que agora você está começando a liberar, né?"
+    },
+    {
+      "start": 20.64,
+      "end": 22.34,
+      "text": "Pra esse ano aí vai liberar o Itaú,"
+    },
+    {
+      "start": 22.34,
+      "end": 23.94,
+      "text": "vai liberar com a minha casa e minha vida, né?"
+    },
+    {
+      "start": 23.94,
+      "end": 25.74,
+      "text": "Que é o primeiro que já deu esse passo."
+    },
+    {
+      "start": 25.74,
+      "end": 29.04,
+      "text": "Já viu o Santander fazendo financiamento 90%, né?"
+    },
+    {
+      "start": 29.04,
+      "end": 32.04,
+      "text": "Um 10% de entrada, então você vê que os bancos já começaram a brigar."
+    }
+  ]
+}

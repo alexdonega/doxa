@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/De-3VvGO9UZ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Quem espera que a vida seja feita de ilusão"
+    },
+    {
+      "start": 5.0,
+      "end": 11.0,
+      "text": "Pode até ficar maluco ou morrer na solidão"
+    },
+    {
+      "start": 11.0,
+      "end": 17.0,
+      "text": "É preciso ter cuidado pra mais tarde não sofrer"
+    },
+    {
+      "start": 17.0,
+      "end": 22.0,
+      "text": "É preciso saber viver"
+    },
+    {
+      "start": 22.0,
+      "end": 28.0,
+      "text": "Toda pedra no caminho você pode retirar"
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "text": "Não aflou que tem espinhos você pode..."
+    }
+  ]
+}

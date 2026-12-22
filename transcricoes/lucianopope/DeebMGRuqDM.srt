@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,340
+Cada hora de sistema fora do ar custa quase 5 milhões de reais.
+
+2
+00:00:03,340 --> 00:00:05,620
+Esse número é da Black Friday de 2023.
+
+3
+00:00:05,620 --> 00:00:10,160
+35 lojas ficaram 20 horas travadas e perderam 98,3 milhões.
+
+4
+00:00:10,160 --> 00:00:12,520
+Dobrou em 1 ano e ninguém te avisa antes de cair.
+
+5
+00:00:12,520 --> 00:00:14,460
+Você descobre quando o cliente liga reclamando.
+
+6
+00:00:14,460 --> 00:00:16,720
+A essa altura, o dinheiro já foi por concorrente que estava no ar.
+
+7
+00:00:16,720 --> 00:00:19,020
+A empresa que confia a operação inteira num servidor local
+
+8
+00:00:19,020 --> 00:00:20,620
+está rezando todo dia para a luz não piscar.

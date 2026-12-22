@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgXkqzmSoJX.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.76,
+      "text": "70% ou 80% da decisão da compra é feminina. Isso é índice."
+    },
+    {
+      "start": 5.76,
+      "end": 11.0,
+      "text": "Embora ainda o nosso mercado seja machista e a renda seja do homem,"
+    },
+    {
+      "start": 11.0,
+      "end": 13.32,
+      "text": "a decisão da compra é da mulher."
+    },
+    {
+      "start": 13.32,
+      "end": 18.0,
+      "text": "Então eu preciso numa visita que o imóvel seja limpo, que a mulher tem essa perceição."
+    },
+    {
+      "start": 18.0,
+      "end": 19.7,
+      "text": "Isso. Claro que chego."
+    },
+    {
+      "start": 19.7,
+      "end": 23.5,
+      "text": "Imóveis com essas três características estão na frente para vender o imóvel."
+    },
+    {
+      "start": 23.5,
+      "end": 26.6,
+      "text": "E é a mulher que toma decisão final da compra."
+    },
+    {
+      "start": 26.6,
+      "end": 30.2,
+      "text": "Quando a gente tem o homem na operação é comercial."
+    },
+    {
+      "start": 30.2,
+      "end": 31.2,
+      "text": "Isso aí tá por certo."
+    }
+  ]
+}

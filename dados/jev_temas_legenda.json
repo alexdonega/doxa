@@ -1,0 +1,4728 @@
+{
+ "modelo": "jev-1.16.0",
+ "fonte": "legenda publicada (até 600 caracteres), sem transcrição",
+ "temas": {
+  "DbtTan-zxD6": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 1.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "C4Oc51pOZZf": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.95,
+    "money": 0.0,
+    "real_estate": 0.01,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.02
+   }
+  },
+  "C1Zk0NtLWii": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.96,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.02,
+    "other": 0.01
+   }
+  },
+  "Dgvy7Cjzohu": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.49,
+   "probabilities": {
+    "consumer_rights": 0.06,
+    "money": 0.25,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.55,
+    "promo": 0.0,
+    "other": 0.14
+   }
+  },
+  "Deuf6rZTXhW": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.01,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DesdHuoTJcj": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "Dd1BmX3zy7k": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.03,
+    "money": 0.95,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdbYe4BAvX9": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.96,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.04,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdXMWQ7za7b": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.97,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdW-CzGz4Ws": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 1.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdKUCcQT5rl": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "Dc4XbAzThbF": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.98,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DcwR-byTv-T": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 1.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DcTUsO_TCj0": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DcRAU-kzL-T": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 1.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DcO48pNzJbw": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.68,
+   "probabilities": {
+    "consumer_rights": 0.72,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.23,
+    "promo": 0.0,
+    "other": 0.05
+   }
+  },
+  "DcD0rrzTAEU": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.94,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.01,
+    "other": 0.02
+   }
+  },
+  "DcBTk38zk86": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.51,
+    "money": 0.49,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Db9BqCnTxzo": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 1.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Db8vSPWTCxt": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.54,
+   "probabilities": {
+    "consumer_rights": 0.21,
+    "money": 0.11,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.03,
+    "news_opinion": 0.05,
+    "promo": 0.0,
+    "other": 0.6
+   }
+  },
+  "Db8KRqkTiSg": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.55,
+   "probabilities": {
+    "consumer_rights": 0.28,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.04,
+    "promo": 0.05,
+    "other": 0.61
+   }
+  },
+  "Db3AvU6zipP": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.27,
+   "probabilities": {
+    "consumer_rights": 0.17,
+    "money": 0.21,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.13,
+    "promo": 0.13,
+    "other": 0.36
+   }
+  },
+  "DbvBjfAB4sB": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.97,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DbhaPFNMt-J": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.99,
+    "other": 0.01
+   }
+  },
+  "Dbfow4YTnEt": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Dbc0hQMgDzt": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.86,
+   "probabilities": {
+    "consumer_rights": 0.88,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.1,
+    "other": 0.0
+   }
+  },
+  "DbWk9rDTGB4": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.71,
+   "probabilities": {
+    "consumer_rights": 0.75,
+    "money": 0.25,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DbM1IBwMuKl": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DbJbLAnTUVY": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.89,
+   "probabilities": {
+    "consumer_rights": 0.9,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.08,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DbHB2MmyW0C": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.37,
+   "probabilities": {
+    "consumer_rights": 0.45,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.12,
+    "other": 0.38
+   }
+  },
+  "Da6dlsOz5Co": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.65,
+   "probabilities": {
+    "consumer_rights": 0.69,
+    "money": 0.23,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.01,
+    "news_opinion": 0.0,
+    "promo": 0.04,
+    "other": 0.03
+   }
+  },
+  "DT8_jSYDLH_": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.98,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DRA6oLKkjqb": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.66,
+   "probabilities": {
+    "consumer_rights": 0.7,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.02,
+    "news_opinion": 0.06,
+    "promo": 0.0,
+    "other": 0.22
+   }
+  },
+  "DMAwhB5MiG-": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.95,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.02
+   }
+  },
+  "DKA6WOfyBYy": {
+   "sem_legenda": true
+  },
+  "DJ65WGUOe5O": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.94,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DJsWWFAytjP": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.94,
+    "money": 0.05,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DJpyPEqy6ED": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 1.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DGf65AJO07i": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.89,
+   "probabilities": {
+    "consumer_rights": 0.05,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.9,
+    "promo": 0.0,
+    "other": 0.05
+   }
+  },
+  "DGMJ80ERj6F": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.79,
+   "probabilities": {
+    "consumer_rights": 0.82,
+    "money": 0.13,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DFLXeESRLxW": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.5,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.0,
+    "real_estate": 0.56,
+    "saas_tech": 0.0,
+    "personal": 0.29,
+    "news_opinion": 0.01,
+    "promo": 0.01,
+    "other": 0.12
+   }
+  },
+  "DE99WACu2TH": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.97,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DE3AjlmRrNI": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.91,
+   "probabilities": {
+    "consumer_rights": 0.92,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.07,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DEs112KR9GK": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DElPNuUuL04": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.45,
+   "probabilities": {
+    "consumer_rights": 0.52,
+    "money": 0.46,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "DEQLvTXOCgt": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.99,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DEH-8x-uaVx": {
+   "type": "choice",
+   "choice": "consumer_rights",
+   "confidence": 0.63,
+   "probabilities": {
+    "consumer_rights": 0.68,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.31,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DEDYAJGR2pd": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.65,
+   "probabilities": {
+    "consumer_rights": 0.06,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.21,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.69
+   }
+  },
+  "DTXqLf5jkK2": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.47,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.54,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.01,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.41
+   }
+  },
+  "DRo-uh1DvwL": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.66,
+   "probabilities": {
+    "consumer_rights": 0.03,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.7,
+    "news_opinion": 0.01,
+    "promo": 0.03,
+    "other": 0.22
+   }
+  },
+  "DEN6bOwJc7Y": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.41,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.37,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.11,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.48
+   }
+  },
+  "Dg7UCxMRRVM": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.49,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.51
+   }
+  },
+  "Dgm8JvYRpEv": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.62,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.33,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.67
+   }
+  },
+  "DglzL3NR98t": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.01,
+    "saas_tech": 0.0,
+    "personal": 0.98,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Dglv0r8RHpv": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.85,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.87,
+    "real_estate": 0.13,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DgVMRP1xYog": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.96,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.04
+   }
+  },
+  "Df-z9t5BBa9": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.67,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.17,
+    "real_estate": 0.0,
+    "saas_tech": 0.06,
+    "personal": 0.03,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.71
+   }
+  },
+  "Df3VQ8thE1r": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 1.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfuaP6HRosy": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.42,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.44,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.06,
+    "news_opinion": 0.0,
+    "promo": 0.49,
+    "other": 0.01
+   }
+  },
+  "DenivB_uFKo": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 1.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DencCBtuvU5": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.84,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.86,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.14
+   }
+  },
+  "DenbL-NRban": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 1.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdHo5wrNXdI": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.41,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.04,
+    "news_opinion": 0.0,
+    "promo": 0.48,
+    "other": 0.48
+   }
+  },
+  "DdzvuDAuxYA": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.65,
+   "probabilities": {
+    "consumer_rights": 0.03,
+    "money": 0.69,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.24,
+    "promo": 0.0,
+    "other": 0.04
+   }
+  },
+  "DdB2v-0RMF2": {
+   "sem_legenda": true
+  },
+  "DdE2e7NpmCl": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.89,
+    "real_estate": 0.01,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.05,
+    "other": 0.05
+   }
+  },
+  "DZAyMBYpthQ": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.79,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.16,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.82
+   }
+  },
+  "DcPXwnYOapX": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.98,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "Db8gPfqOwD7": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.93,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.05
+   }
+  },
+  "DbvnkAzuJ_A": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.65,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.69,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.04,
+    "news_opinion": 0.0,
+    "promo": 0.18,
+    "other": 0.09
+   }
+  },
+  "DblAqLHOxvR": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.53,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.14,
+    "real_estate": 0.0,
+    "saas_tech": 0.04,
+    "personal": 0.0,
+    "news_opinion": 0.12,
+    "promo": 0.11,
+    "other": 0.59
+   }
+  },
+  "DbbFLPfO0Uz": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.86,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.88,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.01,
+    "news_opinion": 0.06,
+    "promo": 0.02,
+    "other": 0.03
+   }
+  },
+  "DbarOwZOkGU": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.7,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.11,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.01,
+    "news_opinion": 0.0,
+    "promo": 0.74,
+    "other": 0.13
+   }
+  },
+  "DbYMyCDuYJn": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.81,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.83,
+    "personal": 0.01,
+    "news_opinion": 0.14,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "DbWO6yXp0Mz": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.59,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.64,
+    "personal": 0.01,
+    "news_opinion": 0.01,
+    "promo": 0.25,
+    "other": 0.07
+   }
+  },
+  "DbLccBMO3WG": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.41,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.15,
+    "personal": 0.04,
+    "news_opinion": 0.48,
+    "promo": 0.07,
+    "other": 0.24
+   }
+  },
+  "DbJVuJSJVIb": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.5,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.09,
+    "real_estate": 0.56,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.35,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Da9aUwIOy-6": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.82,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.84,
+    "news_opinion": 0.13,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "Da9LOHVuXzl": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.81,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.83,
+    "news_opinion": 0.04,
+    "promo": 0.0,
+    "other": 0.13
+   }
+  },
+  "Da76RgVOVkJ": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.91,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.03,
+    "news_opinion": 0.04,
+    "promo": 0.0,
+    "other": 0.92
+   }
+  },
+  "DbEMEcYJOwc": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.05,
+    "real_estate": 0.94,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Da9Wp8pOgxh": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.0,
+    "news_opinion": 0.94,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "DbBPnVxOqsW": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.77,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.8,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.19,
+    "other": 0.01
+   }
+  },
+  "Da8sKoxp0R_": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.18,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.27,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.26,
+    "news_opinion": 0.19,
+    "promo": 0.0,
+    "other": 0.28
+   }
+  },
+  "Da3FM-huz-k": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.94,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.05,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DayMEJXJpIN": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.22,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.32,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.26,
+    "news_opinion": 0.3,
+    "promo": 0.0,
+    "other": 0.12
+   }
+  },
+  "DavTxz5uMdF": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.94,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.01,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.03
+   }
+  },
+  "DalF9HxRVBI": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.89,
+    "real_estate": 0.02,
+    "saas_tech": 0.0,
+    "personal": 0.03,
+    "news_opinion": 0.05,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DanXZb0OmHY": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.93,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.04,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DZvz1gOuTH1": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.83,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.85,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.15
+   }
+  },
+  "DaiNWwiOR86": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.69,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.73,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.25,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DagAvOvRciN": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.84,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.86,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.12,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "DaQpXlMpqLL": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.37,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.45,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.0,
+    "news_opinion": 0.13,
+    "promo": 0.19,
+    "other": 0.22
+   }
+  },
+  "DTTNGY7jkiO": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.91,
+   "probabilities": {
+    "consumer_rights": 0.08,
+    "money": 0.0,
+    "real_estate": 0.92,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DTdvaqvErM2": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.05,
+    "money": 0.0,
+    "real_estate": 0.95,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DTiwADXkrgL": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.0,
+    "real_estate": 0.99,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DhBTjjuPZIh": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.7,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.09,
+    "real_estate": 0.74,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.17,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Dg8J5NIPa9f": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.98,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.0
+   }
+  },
+  "Dg0bjlEPedw": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.63,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.68,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.24,
+    "other": 0.06
+   }
+  },
+  "DgvS233BnQx": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.99,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DgvR55KvcNU": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.95,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.04,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DgqIZC3vrfl": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.69,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.27,
+    "real_estate": 0.73,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DgiaB14PvFO": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.78,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.81,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.19,
+    "other": 0.0
+   }
+  },
+  "DgdQXPZvKdC": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.96,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DgXkqzmSoJX": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.99,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DgQT45tP_Fd": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.7,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.11,
+    "real_estate": 0.74,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.13,
+    "promo": 0.02,
+    "other": 0.0
+   }
+  },
+  "DgLK3Ifv0ik": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.05,
+    "real_estate": 0.93,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DgGAqq5voro": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.61,
+   "probabilities": {
+    "consumer_rights": 0.31,
+    "money": 0.0,
+    "real_estate": 0.03,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.66,
+    "other": 0.0
+   }
+  },
+  "Df7yFBopxB9": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Df5NSf9Plnk": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.63,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.68,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.32,
+    "other": 0.0
+   }
+  },
+  "Df5NTToJ6R-": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Df0HpBkyugc": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.9,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.91,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.09,
+    "other": 0.0
+   }
+  },
+  "DfsVPauvK-T": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.96,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.03,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DfpwfeNJcVU": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfnLpC6vKeZ": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.51,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.49,
+    "other": 0.0
+   }
+  },
+  "Dfke8urCFoE": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfiCILFvbUL": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.06,
+    "real_estate": 0.93,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfiCKEkJqC-": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfaTxuAPeL9": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfVB92xyJVB": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.06,
+    "real_estate": 0.94,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfISHAnvBgp": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.96,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfFtUaCpnQN": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DfCzeOsSevi": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.37,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.26,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.45,
+    "news_opinion": 0.22,
+    "promo": 0.05,
+    "other": 0.02
+   }
+  },
+  "De_8TLVCoTR": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "De9qMq1STBX": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.71,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.19,
+    "saas_tech": 0.0,
+    "personal": 0.75,
+    "news_opinion": 0.0,
+    "promo": 0.06,
+    "other": 0.0
+   }
+  },
+  "De2QkIcPWFN": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.95,
+    "saas_tech": 0.0,
+    "personal": 0.02,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "De2QoRoJ0bS": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "De19GMGCMke": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DezXfSJivKE": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DexgTJ8ilc7": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DexHCifPkK4": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.98,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeuAnechgap": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Der9doIvJu1": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.9,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.91,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.02,
+    "news_opinion": 0.03,
+    "promo": 0.0,
+    "other": 0.04
+   }
+  },
+  "DekPDvMPJvM": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.82,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.0,
+    "news_opinion": 0.06,
+    "promo": 0.05,
+    "other": 0.84
+   }
+  },
+  "DehqOqVJRAG": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DefFbZdPih9": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.97,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.02,
+    "other": 0.0
+   }
+  },
+  "Deb6GScR5n4": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeSNcfcvSIK": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.98,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DePzji4BuJB": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeILfdTT92_": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.7,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.21,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.74,
+    "other": 0.02
+   }
+  },
+  "DeND16zP4h5": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.73,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.16,
+    "news_opinion": 0.05,
+    "promo": 0.02,
+    "other": 0.76
+   }
+  },
+  "DeKcydPhnFi": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeH79RmPvW3": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DekPEbiPuSB": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.71,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.75,
+    "saas_tech": 0.01,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.24,
+    "other": 0.0
+   }
+  },
+  "DeAL8EnvYtK": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.94,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.04,
+    "other": 0.0
+   }
+  },
+  "Dd_aeCjBOZg": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.99,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "Dd7CQd-PbdG": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.55,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.16,
+    "real_estate": 0.61,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.23,
+    "other": 0.0
+   }
+  },
+  "Dd4akgTpimA": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Dd14wcXv7ZH": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.46,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.13,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.16,
+    "promo": 0.18,
+    "other": 0.53
+   }
+  },
+  "DduKSXihsfD": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.62,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.08,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.67,
+    "promo": 0.18,
+    "other": 0.06
+   }
+  },
+  "DdrZ0GGpeSC": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdpECniPekk": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdpAu_VBfe5": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.29,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.35,
+    "real_estate": 0.03,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.19,
+    "promo": 0.05,
+    "other": 0.38
+   }
+  },
+  "Ddo6S6IhX8u": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdmO4b3Rb_h": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.5,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.56,
+    "real_estate": 0.17,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.24,
+    "other": 0.02
+   }
+  },
+  "DdkH3LPvReo": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdjfrmQyyFu": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.76,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.08,
+    "real_estate": 0.79,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.12,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DdePKnnx4mC": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.99,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DdcIwo1vqkg": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.73,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.76,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.21,
+    "other": 0.0
+   }
+  },
+  "DdbtWz0RFz6": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdZj_YDPfza": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.97,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.0
+   }
+  },
+  "DdZXNwexWcA": {
+   "type": "choice",
+   "choice": "real_estate",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 1.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DhGEYENuVCe": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.05,
+    "news_opinion": 0.93,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "Dgss7ekgKoj": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.71,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.75,
+    "personal": 0.0,
+    "news_opinion": 0.24,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "Dgph2DpOno8": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.46,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.47,
+    "personal": 0.0,
+    "news_opinion": 0.53,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DgfRv1MOd0m": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.81,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.83,
+    "personal": 0.0,
+    "news_opinion": 0.14,
+    "promo": 0.02,
+    "other": 0.01
+   }
+  },
+  "DgfLga4u_B7": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.74,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.77,
+    "personal": 0.0,
+    "news_opinion": 0.08,
+    "promo": 0.01,
+    "other": 0.1
+   }
+  },
+  "DgdhSrEp4Yu": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.94,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.06
+   }
+  },
+  "DgdPVkdO9To": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.37,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.39,
+    "personal": 0.0,
+    "news_opinion": 0.45,
+    "promo": 0.11,
+    "other": 0.02
+   }
+  },
+  "DgcyBAYOOFH": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.52,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.58,
+    "personal": 0.0,
+    "news_opinion": 0.41,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DgchqDjuziZ": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.77,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.06,
+    "personal": 0.0,
+    "news_opinion": 0.8,
+    "promo": 0.0,
+    "other": 0.11
+   }
+  },
+  "DgaoMtBBz8B": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.75,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.22,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.78,
+    "other": 0.0
+   }
+  },
+  "Dgakv4JOOjj": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.98,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.0
+   }
+  },
+  "DgaK5g7uEMB": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.63,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.31,
+    "personal": 0.0,
+    "news_opinion": 0.68,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DgQbzXXhgz3": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.82,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.84,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.16,
+    "other": 0.0
+   }
+  },
+  "DgNoRhUu23e": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.51,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.36,
+    "promo": 0.0,
+    "other": 0.13
+   }
+  },
+  "DgNhGh7ilzH": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.75,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.78,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.22,
+    "other": 0.0
+   }
+  },
+  "DgNRtoauAyh": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.5,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.42,
+    "personal": 0.0,
+    "news_opinion": 0.56,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DgNGI64uELB": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.51,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.07,
+    "real_estate": 0.0,
+    "saas_tech": 0.57,
+    "personal": 0.0,
+    "news_opinion": 0.13,
+    "promo": 0.0,
+    "other": 0.23
+   }
+  },
+  "DgLcExXulX2": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.7,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.74,
+    "personal": 0.0,
+    "news_opinion": 0.08,
+    "promo": 0.01,
+    "other": 0.17
+   }
+  },
+  "DgLNICPur1Y": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.04,
+    "personal": 0.0,
+    "news_opinion": 0.93,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DgKid9ou2RR": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.84,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.86,
+    "personal": 0.0,
+    "news_opinion": 0.08,
+    "promo": 0.0,
+    "other": 0.06
+   }
+  },
+  "DgKTh-byXrc": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.53,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.59,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.41,
+    "other": 0.0
+   }
+  },
+  "DgIqucBupzT": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.37,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.45,
+    "personal": 0.0,
+    "news_opinion": 0.28,
+    "promo": 0.0,
+    "other": 0.26
+   }
+  },
+  "DgIKNxQkXfu": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.49,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.51,
+    "other": 0.0
+   }
+  },
+  "DgIEOg_Ae4A": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.49,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.51,
+    "other": 0.0
+   }
+  },
+  "DgICj2JOX-N": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.89,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.08,
+    "other": 0.02
+   }
+  },
+  "Df46h3QOuHk": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.58,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.63,
+    "personal": 0.0,
+    "news_opinion": 0.21,
+    "promo": 0.05,
+    "other": 0.08
+   }
+  },
+  "Df4WKIVuF9f": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.95,
+    "news_opinion": 0.0,
+    "promo": 0.02,
+    "other": 0.03
+   }
+  },
+  "Df2pKC0uEQj": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.68,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.05,
+    "real_estate": 0.0,
+    "saas_tech": 0.72,
+    "personal": 0.0,
+    "news_opinion": 0.22,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "Df2D4vaOXng": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.76,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.79,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.19,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "Dfz_1CPO2Dr": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.49,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.04,
+    "news_opinion": 0.37,
+    "promo": 0.01,
+    "other": 0.55
+   }
+  },
+  "DfwRJyDu84F": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.98,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.02
+   }
+  },
+  "DfwPhWHunse": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.63,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.68,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.32
+   }
+  },
+  "DfumN5JuKXz": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.82,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.84,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.16
+   }
+  },
+  "DfshGO1JTsC": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.94,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.06
+   }
+  },
+  "DfrdKHFAgoI": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.69,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.73,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.27,
+    "other": 0.0
+   }
+  },
+  "DfqBy6nklep": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.43,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.5,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.49,
+    "other": 0.0
+   }
+  },
+  "Dfp_ErDkhi9": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.6,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.35,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.65,
+    "other": 0.0
+   }
+  },
+  "DfpP9OtuwkZ": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.98,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "DfpHln0uDtx": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.47,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.54,
+    "personal": 0.0,
+    "news_opinion": 0.45,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DfnP0TtHAJB": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.77,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.8,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.2,
+    "other": 0.0
+   }
+  },
+  "DfnOxF-uog3": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.97,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.0
+   }
+  },
+  "DfmpfOXuSbU": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.86,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.03,
+    "personal": 0.01,
+    "news_opinion": 0.88,
+    "promo": 0.01,
+    "other": 0.05
+   }
+  },
+  "DfkYHV9ks20": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.68,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.72,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.28,
+    "other": 0.0
+   }
+  },
+  "DfkCckjuo24": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.77,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.8,
+    "personal": 0.0,
+    "news_opinion": 0.11,
+    "promo": 0.03,
+    "other": 0.06
+   }
+  },
+  "DfiG9_8lKWp": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.59,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.64,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.36,
+    "other": 0.0
+   }
+  },
+  "DfheQBiuBD3": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.67,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.07,
+    "real_estate": 0.0,
+    "saas_tech": 0.04,
+    "personal": 0.0,
+    "news_opinion": 0.71,
+    "promo": 0.02,
+    "other": 0.16
+   }
+  },
+  "Dfaa_WsmQVK": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.89,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.11,
+    "other": 0.0
+   }
+  },
+  "DfaXctBnRPv": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.78,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.81,
+    "personal": 0.0,
+    "news_opinion": 0.07,
+    "promo": 0.01,
+    "other": 0.1
+   }
+  },
+  "DfaSnMtOPiy": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.9,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.91,
+    "personal": 0.0,
+    "news_opinion": 0.08,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "DfZr5XOHBHh": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.95,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.04,
+    "other": 0.01
+   }
+  },
+  "DfZiO-Vk2ex": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.57,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.38,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.62,
+    "other": 0.0
+   }
+  },
+  "DfX85OoCMMw": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.51,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.49,
+    "other": 0.0
+   }
+  },
+  "DfXyEVPOQ6H": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.74,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.2,
+    "personal": 0.0,
+    "news_opinion": 0.77,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "DfXLs-EjW1W": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.43,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.5,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.5,
+    "other": 0.0
+   }
+  },
+  "DfXDiVWjN7c": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.49,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.51,
+    "other": 0.0
+   }
+  },
+  "DfSuqoBifna": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.73,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.76,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.24,
+    "other": 0.0
+   }
+  },
+  "DfSp8WaDGMn": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.55,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.61,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.39,
+    "other": 0.0
+   }
+  },
+  "DfSA1zhOy-3": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.78,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.02,
+    "personal": 0.14,
+    "news_opinion": 0.81,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DfLUe4sN_jI": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.7,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.74,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.25,
+    "other": 0.01
+   }
+  },
+  "DfK853Tirvm": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.9,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.08,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.91,
+    "other": 0.01
+   }
+  },
+  "DfKW_53iah-": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.6,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.65,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.35,
+    "other": 0.0
+   }
+  },
+  "DfJD8zrhEo6": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.27,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.17,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.11,
+    "news_opinion": 0.01,
+    "promo": 0.36,
+    "other": 0.34
+   }
+  },
+  "DfF38ocjaUj": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.49,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.45,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.55,
+    "other": 0.0
+   }
+  },
+  "DfFv9pdNUWi": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.52,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.58,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.42,
+    "other": 0.0
+   }
+  },
+  "DfE9YfnEbEq": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.76,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.18,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.79,
+    "other": 0.01
+   }
+  },
+  "DfE0BRtu4Ru": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.35,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.43,
+    "real_estate": 0.0,
+    "saas_tech": 0.02,
+    "personal": 0.06,
+    "news_opinion": 0.1,
+    "promo": 0.03,
+    "other": 0.36
+   }
+  },
+  "DfCxDyzN84R": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.59,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.64,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.36,
+    "other": 0.0
+   }
+  },
+  "DfCjFXDxOS8": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.89,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.11,
+    "other": 0.0
+   }
+  },
+  "DfAtO7St_kA": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.54,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.4,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.6,
+    "other": 0.0
+   }
+  },
+  "DfAOw7hN8aC": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.49,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.45,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.55,
+    "other": 0.0
+   }
+  },
+  "De-4qBvO5xS": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.78,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.81,
+    "news_opinion": 0.01,
+    "promo": 0.01,
+    "other": 0.17
+   }
+  },
+  "De-3VvGO9UZ": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.96,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.04
+   }
+  },
+  "De-28CROpTt": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.99,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "De6vWfdESVg": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.33,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.41,
+    "personal": 0.0,
+    "news_opinion": 0.38,
+    "promo": 0.02,
+    "other": 0.17
+   }
+  },
+  "De1T-FXuZDP": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.68,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.72,
+    "news_opinion": 0.0,
+    "promo": 0.27,
+    "other": 0.0
+   }
+  },
+  "DewpkImu9_V": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.96,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "Det-RLGuCVH": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.59,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.64,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.0,
+    "news_opinion": 0.05,
+    "promo": 0.02,
+    "other": 0.28
+   }
+  },
+  "Det6odoOLwY": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.47,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.15,
+    "personal": 0.0,
+    "news_opinion": 0.54,
+    "promo": 0.01,
+    "other": 0.26
+   }
+  },
+  "DekJc7IO3Mn": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.99,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.99,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DejxhJTOTay": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.26,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.34,
+    "real_estate": 0.0,
+    "saas_tech": 0.35,
+    "personal": 0.0,
+    "news_opinion": 0.03,
+    "promo": 0.05,
+    "other": 0.23
+   }
+  },
+  "DejYa1YO8Vv": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.61,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.02,
+    "personal": 0.0,
+    "news_opinion": 0.31,
+    "promo": 0.0,
+    "other": 0.66
+   }
+  },
+  "DehV7CDOwIg": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.92,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.93,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.04,
+    "other": 0.01
+   }
+  },
+  "DehRSXlRT6u": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.63,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.31,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.68,
+    "other": 0.0
+   }
+  },
+  "Deg94UeOF0C": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.31,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.06,
+    "real_estate": 0.0,
+    "saas_tech": 0.32,
+    "personal": 0.0,
+    "news_opinion": 0.18,
+    "promo": 0.04,
+    "other": 0.4
+   }
+  },
+  "DeebMGRuqDM": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.71,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.23,
+    "real_estate": 0.0,
+    "saas_tech": 0.75,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.0
+   }
+  },
+  "DecfhaSuCAD": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.44,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.34,
+    "personal": 0.0,
+    "news_opinion": 0.51,
+    "promo": 0.0,
+    "other": 0.12
+   }
+  },
+  "DecLhf4u-hA": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.25,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.12,
+    "news_opinion": 0.31,
+    "promo": 0.34,
+    "other": 0.23
+   }
+  },
+  "DecHtzhuuzE": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.98,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "Deb1PcdOArU": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.53,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.59,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.09,
+    "other": 0.27
+   }
+  },
+  "DeaDmOpJyeA": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.01,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.98
+   }
+  },
+  "DeZpi55Oy7w": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.94,
+    "news_opinion": 0.06,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeSo_XYE5Km": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.57,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.62,
+    "personal": 0.0,
+    "news_opinion": 0.12,
+    "promo": 0.03,
+    "other": 0.2
+   }
+  },
+  "DeSUTbYDzoz": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.79,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.82,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.01,
+    "news_opinion": 0.12,
+    "promo": 0.0,
+    "other": 0.05
+   }
+  },
+  "DeRs0H-gNYW": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.81,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.83,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.15,
+    "other": 0.0
+   }
+  },
+  "DeRRWOmABkY": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.79,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.07,
+    "personal": 0.0,
+    "news_opinion": 0.82,
+    "promo": 0.06,
+    "other": 0.01
+   }
+  },
+  "DeQd7LcgLre": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.91,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.92,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.04
+   }
+  },
+  "DePf--aEQIN": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.47,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.46,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.54,
+    "other": 0.0
+   }
+  },
+  "DePOEkcjuwt": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.84,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.14,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.86,
+    "other": 0.0
+   }
+  },
+  "DeNW3ngxKRg": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.96,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.04,
+    "other": 0.0
+   }
+  },
+  "DeKYYonuaqh": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.95,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.04,
+    "other": 0.0
+   }
+  },
+  "DeIlGWcsgrP": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.71,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.24,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.75
+   }
+  },
+  "DeIHFU6Cde0": {
+   "sem_legenda": true
+  },
+  "DeIBVA_iTtc": {
+   "sem_legenda": true
+  },
+  "DeHZozSiS6s": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.86,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.88,
+    "real_estate": 0.0,
+    "saas_tech": 0.04,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.04,
+    "other": 0.04
+   }
+  },
+  "DeHMnjbuNzt": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.43,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.07,
+    "personal": 0.0,
+    "news_opinion": 0.5,
+    "promo": 0.06,
+    "other": 0.34
+   }
+  },
+  "DeHBmikDAXi": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.89,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.06,
+    "real_estate": 0.0,
+    "saas_tech": 0.9,
+    "personal": 0.02,
+    "news_opinion": 0.0,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "DeFw7Qjj5oy": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.9,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.91,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.09,
+    "other": 0.0
+   }
+  },
+  "DeFcdNDEppG": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.05,
+    "real_estate": 0.0,
+    "saas_tech": 0.95,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeE011fFCYv": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.98,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.98,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DeEZYKiDytv": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.65,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.21,
+    "real_estate": 0.0,
+    "saas_tech": 0.69,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.1,
+    "other": 0.0
+   }
+  },
+  "DeDMIaNAXtv": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.77,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.07,
+    "real_estate": 0.0,
+    "saas_tech": 0.8,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.12,
+    "other": 0.01
+   }
+  },
+  "DeDDnhejaBK": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.67,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.71,
+    "personal": 0.0,
+    "news_opinion": 0.13,
+    "promo": 0.16,
+    "other": 0.0
+   }
+  },
+  "DeC-Zy8jv1W": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.95,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DeCvDSSEn8y": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.84,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.1,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.0,
+    "news_opinion": 0.86,
+    "promo": 0.02,
+    "other": 0.02
+   }
+  },
+  "DeCD3uzx0jo": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.73,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.2,
+    "news_opinion": 0.03,
+    "promo": 0.01,
+    "other": 0.76
+   }
+  },
+  "DeAHBG5iQet": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.03,
+    "personal": 0.0,
+    "news_opinion": 0.89,
+    "promo": 0.0,
+    "other": 0.08
+   }
+  },
+  "Dd9daz1pONJ": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.45,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.48,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.52
+   }
+  },
+  "Dd9c7pOpBap": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.01,
+    "saas_tech": 0.0,
+    "personal": 0.95,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.01
+   }
+  },
+  "Dd9WZQ1u-hp": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.87,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.89,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.11,
+    "other": 0.0
+   }
+  },
+  "Dd9Ep6duW_i": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.6,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.05,
+    "real_estate": 0.0,
+    "saas_tech": 0.65,
+    "personal": 0.0,
+    "news_opinion": 0.18,
+    "promo": 0.0,
+    "other": 0.12
+   }
+  },
+  "Dd87cfAupbP": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.97,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.97,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.0
+   }
+  },
+  "Dd6-DNQuge5": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.45,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.01,
+    "news_opinion": 0.52,
+    "promo": 0.0,
+    "other": 0.45
+   }
+  },
+  "Dd6YJuguJAi": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.76,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.79,
+    "personal": 0.01,
+    "news_opinion": 0.02,
+    "promo": 0.03,
+    "other": 0.13
+   }
+  },
+  "Dd4JUPHuRK1": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.47,
+   "probabilities": {
+    "consumer_rights": 0.02,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.54,
+    "personal": 0.0,
+    "news_opinion": 0.41,
+    "promo": 0.01,
+    "other": 0.02
+   }
+  },
+  "Dd3ftK_gFtH": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.89,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.9,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.04,
+    "other": 0.01
+   }
+  },
+  "Dd2jo1kMsjk": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.82,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.84,
+    "personal": 0.0,
+    "news_opinion": 0.15,
+    "promo": 0.0,
+    "other": 0.01
+   }
+  },
+  "Dd1fixJOs5P": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.85,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.87,
+    "real_estate": 0.0,
+    "saas_tech": 0.03,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.08,
+    "other": 0.02
+   }
+  },
+  "Dd09sQgO5Hm": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.39,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.11,
+    "news_opinion": 0.01,
+    "promo": 0.47,
+    "other": 0.41
+   }
+  },
+  "DdwOe8alLar": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.9,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.06,
+    "personal": 0.0,
+    "news_opinion": 0.91,
+    "promo": 0.01,
+    "other": 0.01
+   }
+  },
+  "DdtzA0qOxZf": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.89,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.9,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.08,
+    "other": 0.01
+   }
+  },
+  "Ddta9jfNFr9": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 1.0,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 1.0,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.0
+   }
+  },
+  "DdrsX0mlXJs": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.79,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.82,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.15,
+    "other": 0.01
+   }
+  },
+  "Ddri8OduWfd": {
+   "type": "choice",
+   "choice": "money",
+   "confidence": 0.95,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.96,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DdrRU11xQYG": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.77,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.03,
+    "real_estate": 0.0,
+    "saas_tech": 0.8,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.16,
+    "other": 0.01
+   }
+  },
+  "DdrOG1ixIUG": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.94,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.95,
+    "personal": 0.0,
+    "news_opinion": 0.02,
+    "promo": 0.02,
+    "other": 0.01
+   }
+  },
+  "Ddq_wDtm0OL": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.66,
+   "probabilities": {
+    "consumer_rights": 0.01,
+    "money": 0.23,
+    "real_estate": 0.0,
+    "saas_tech": 0.7,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.06,
+    "other": 0.0
+   }
+  },
+  "DdqsYL0RMoJ": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.76,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.13,
+    "real_estate": 0.0,
+    "saas_tech": 0.79,
+    "personal": 0.0,
+    "news_opinion": 0.01,
+    "promo": 0.04,
+    "other": 0.03
+   }
+  },
+  "DdqnzTqiTSp": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.35,
+   "probabilities": {
+    "consumer_rights": 0.11,
+    "money": 0.32,
+    "real_estate": 0.0,
+    "saas_tech": 0.43,
+    "personal": 0.0,
+    "news_opinion": 0.03,
+    "promo": 0.1,
+    "other": 0.01
+   }
+  },
+  "DdpHrKNla7k": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.58,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.63,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.37,
+    "other": 0.0
+   }
+  },
+  "Ddo83l2gVwv": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.55,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.61,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.39,
+    "other": 0.0
+   }
+  },
+  "DdoqnQ6AVvi": {
+   "type": "choice",
+   "choice": "promo",
+   "confidence": 0.53,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.41,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.59,
+    "other": 0.0
+   }
+  },
+  "Ddoo-qVucXV": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.73,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.01,
+    "personal": 0.01,
+    "news_opinion": 0.14,
+    "promo": 0.04,
+    "other": 0.76
+   }
+  },
+  "DdoWvmIuNiW": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.41,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.12,
+    "real_estate": 0.0,
+    "saas_tech": 0.15,
+    "personal": 0.0,
+    "news_opinion": 0.19,
+    "promo": 0.06,
+    "other": 0.48
+   }
+  },
+  "Ddmiyjoikie": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.52,
+   "probabilities": {
+    "consumer_rights": 0.07,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.58,
+    "personal": 0.0,
+    "news_opinion": 0.07,
+    "promo": 0.26,
+    "other": 0.02
+   }
+  },
+  "DdmexvIiClZ": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.53,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.59,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.4,
+    "other": 0.0
+   }
+  },
+  "DdmP5FRODy3": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.41,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.05,
+    "real_estate": 0.0,
+    "saas_tech": 0.03,
+    "personal": 0.0,
+    "news_opinion": 0.48,
+    "promo": 0.02,
+    "other": 0.42
+   }
+  },
+  "DdmA_EHuYdJ": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.35,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.02,
+    "real_estate": 0.0,
+    "saas_tech": 0.43,
+    "personal": 0.0,
+    "news_opinion": 0.23,
+    "promo": 0.02,
+    "other": 0.3
+   }
+  },
+  "Ddjj9wZOo8c": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.37,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.45,
+    "personal": 0.0,
+    "news_opinion": 0.43,
+    "promo": 0.01,
+    "other": 0.11
+   }
+  },
+  "DdjUa97u8w9": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.52,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.58,
+    "personal": 0.0,
+    "news_opinion": 0.38,
+    "promo": 0.0,
+    "other": 0.04
+   }
+  },
+  "DdhxPNBki_H": {
+   "type": "choice",
+   "choice": "news_opinion",
+   "confidence": 0.89,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.07,
+    "personal": 0.0,
+    "news_opinion": 0.9,
+    "promo": 0.0,
+    "other": 0.03
+   }
+  },
+  "DdhFWjGuIRr": {
+   "type": "choice",
+   "choice": "personal",
+   "confidence": 0.85,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.87,
+    "news_opinion": 0.0,
+    "promo": 0.05,
+    "other": 0.08
+   }
+  },
+  "DdffsULsnDk": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.55,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.0,
+    "personal": 0.32,
+    "news_opinion": 0.02,
+    "promo": 0.05,
+    "other": 0.61
+   }
+  },
+  "DdbsAlnO3DN": {
+   "type": "choice",
+   "choice": "other",
+   "confidence": 0.75,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.04,
+    "real_estate": 0.0,
+    "saas_tech": 0.08,
+    "personal": 0.0,
+    "news_opinion": 0.1,
+    "promo": 0.0,
+    "other": 0.78
+   }
+  },
+  "DdblONyulmW": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.61,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.66,
+    "personal": 0.0,
+    "news_opinion": 0.3,
+    "promo": 0.0,
+    "other": 0.04
+   }
+  },
+  "DdZZdiauhEl": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.81,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.0,
+    "real_estate": 0.0,
+    "saas_tech": 0.83,
+    "personal": 0.0,
+    "news_opinion": 0.04,
+    "promo": 0.06,
+    "other": 0.07
+   }
+  },
+  "DdZApK9OWeU": {
+   "type": "choice",
+   "choice": "saas_tech",
+   "confidence": 0.93,
+   "probabilities": {
+    "consumer_rights": 0.0,
+    "money": 0.01,
+    "real_estate": 0.0,
+    "saas_tech": 0.94,
+    "personal": 0.0,
+    "news_opinion": 0.0,
+    "promo": 0.03,
+    "other": 0.02
+   }
+  }
+ }
+}

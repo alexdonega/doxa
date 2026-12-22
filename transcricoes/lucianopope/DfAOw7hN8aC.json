@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfAOw7hN8aC.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": "Lá na seconte nós já usamos o servidor na nuvem desde 2020."
+    },
+    {
+      "start": 4.32,
+      "end": 10.68,
+      "text": "Então naquela virada ali da pandemia eu precisava de mais flexibilidade, eu diria."
+    },
+    {
+      "start": 10.68,
+      "end": 17.8,
+      "text": "E a turma migrou muito rápido, a implantação foi ultra rápida, me surpreendeu muito até"
+    },
+    {
+      "start": 17.8,
+      "end": 20.08,
+      "text": "e funciona 200%."
+    },
+    {
+      "start": 20.08,
+      "end": 24.76,
+      "text": "A gente tem uma mobilidade muito grande, tem uma flexibilidade muito grande."
+    },
+    {
+      "start": 24.76,
+      "end": 29.96,
+      "text": "Muita segurança, que é um ponto que me preocupa muito sempre, preocupa muito a equipe, né?"
+    },
+    {
+      "start": 29.96,
+      "end": 36.76,
+      "text": "Cada usuário tem o seu usuário, tem o seu espaço ali dentro, então tem uma segurança nesse sentido."
+    },
+    {
+      "start": 36.76,
+      "end": 42.96,
+      "text": "Nós tivemos uma ocorrência recente, chamou muita atenção porque vinha com uma lentidão muito grande,"
+    },
+    {
+      "start": 42.96,
+      "end": 44.96,
+      "text": "travamento do sistema."
+    },
+    {
+      "start": 44.96,
+      "end": 52.52,
+      "text": "E aí o sistema falava que era da internet, a internet dizia que era do servidor e ficava um batebola."
+    },
+    {
+      "start": 52.52,
+      "end": 61.16,
+      "text": "E o suporte do servidor na nuvem foi fantástico, me deram toda assistência, conseguiram mostrar que não era a internet."
+    },
+    {
+      "start": 61.16,
+      "end": 67.12,
+      "text": "E com isso a software house precisou descobrir que o problema estava com eles e resolver o nosso problema."
+    },
+    {
+      "start": 67.12,
+      "end": 71.72,
+      "text": "Então assim é sucesso realmente, a gente tem muita tranquilidade."
+    },
+    {
+      "start": 71.72,
+      "end": 79.04,
+      "text": "Hoje minha turma continua em homeos, tem muita tranquilidade e realmente o sucesso com essa experiência."
+    }
+  ]
+}

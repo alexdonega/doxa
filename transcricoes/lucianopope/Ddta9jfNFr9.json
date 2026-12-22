@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Ddta9jfNFr9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "A IBM já foi dona do mercado de servidores corporativos do mundo inteiro."
+    },
+    {
+      "start": 3.18,
+      "end": 5.46,
+      "text": "E olha onde a lógica de servidor físico foi parar."
+    },
+    {
+      "start": 5.64,
+      "end": 10.72,
+      "text": "Você compra a máquina nova achando que resolve, seis meses depois, trava do mesmo jeito no fechamento."
+    },
+    {
+      "start": 10.88,
+      "end": 15.82,
+      "text": "O técnico culpa a rede, a rede culpa o software e a equipe fica parada olhando para a tela congelada no dia 30."
+    },
+    {
+      "start": 15.96,
+      "end": 17.68,
+      "text": "Não é a máquina fraca. É o modelo velho."
+    },
+    {
+      "start": 17.78,
+      "end": 20.14,
+      "text": "Ferro dentro da sua sala envelhece do dia que chega."
+    },
+    {
+      "start": 20.26,
+      "end": 22.4,
+      "text": "Por isso, tanta empresa migrou para o servidor na nuvem."
+    },
+    {
+      "start": 22.54,
+      "end": 25.64,
+      "text": "Desempenho alto, acesso de qualquer lugar e proteção real em camadas."
+    }
+  ]
+}

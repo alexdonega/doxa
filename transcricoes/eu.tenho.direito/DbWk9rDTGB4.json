@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DbWk9rDTGB4.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.64,
+      "text": "o banco não quer que você saiba disso."
+    },
+    {
+      "start": 1.64,
+      "end": 4.28,
+      "text": "Existe uma ação chamada Revisional de Contrato."
+    },
+    {
+      "start": 4.28,
+      "end": 8.16,
+      "text": "Ela pega o seu empréstimo, recalcula os juros dentro do que a lei permite,"
+    },
+    {
+      "start": 8.16,
+      "end": 11.64,
+      "text": "e na maioria dos casos a dívida cai pela metade ou some."
+    },
+    {
+      "start": 11.64,
+      "end": 14.4,
+      "text": "O banco não avisa porque ele lucra com quem não sabe."
+    },
+    {
+      "start": 14.4,
+      "end": 16.84,
+      "text": "Quem paga a dívida, a vida inteira não tá em dívida,"
+    },
+    {
+      "start": 16.84,
+      "end": 18.28,
+      "text": "tá sendo roubado dentro da lei."
+    }
+  ]
+}

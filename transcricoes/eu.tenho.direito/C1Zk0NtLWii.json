@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/C1Zk0NtLWii.mp4",
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 6.29,
+      "text": "Inspeção sem o acompanhamento do titular não pode, é o que diz a resolução mil da"
+    },
+    {
+      "start": 6.29,
+      "end": 7.29,
+      "text": "NEL."
+    },
+    {
+      "start": 7.29,
+      "end": 12.93,
+      "text": "Ao emitir o TOE, a distribuidora deve entregar cópia legível ao consumidor ou aquele que"
+    },
+    {
+      "start": 12.93,
+      "end": 13.93,
+      "text": "acompanhar."
+    },
+    {
+      "start": 13.93,
+      "end": 19.85,
+      "text": "Agora, se você foi mutado, há grandes chances dessa multa ser anulada."
+    },
+    {
+      "start": 19.85,
+      "end": 22.61,
+      "text": "Salva e compartilhe ao máximo essa informação."
+    }
+  ]
+}

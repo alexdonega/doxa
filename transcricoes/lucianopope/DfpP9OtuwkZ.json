@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfpP9OtuwkZ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.58,
+      "text": "Você acha que seu funcionário é lento? Ele não é. Tem escritório onde 10 pessoas trabalham numa boa no sistema."
+    },
+    {
+      "start": 7.58,
+      "end": 12.7,
+      "text": "Aí chega o fim do mês, 25 entram juntas para rodar o espede. Tudo congela."
+    },
+    {
+      "start": 12.7,
+      "end": 15.9,
+      "text": "O dono olha para o time e pensa, esse pessoal não rende."
+    },
+    {
+      "start": 15.9,
+      "end": 21.0,
+      "text": "Mas o problema nunca foi o time. É o servidor local que trava quando a demanda sobe."
+    },
+    {
+      "start": 21.0,
+      "end": 25.36,
+      "text": "Você está brigando com a pessoa errada. Enquanto você acha que contratou gente ruim,"
+    },
+    {
+      "start": 25.36,
+      "end": 28.3,
+      "text": "está na verdade pagando por tecnologia ruim."
+    }
+  ]
+}

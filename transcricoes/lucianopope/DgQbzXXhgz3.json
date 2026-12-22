@@ -1,0 +1,98 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgQbzXXhgz3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Para você, que trabalha com as territórias de contabilidade,"
+    },
+    {
+      "start": 3.44,
+      "end": 7.96,
+      "text": "uma coisa que eu aprendi é que tecnologia precisa facilitar a sua motiva"
+    },
+    {
+      "start": 7.96,
+      "end": 10.3,
+      "text": "e não ser mais um programa para resolver."
+    },
+    {
+      "start": 10.3,
+      "end": 14.38,
+      "text": "Hoje eu consigo acessar meus sistemas e arquivos de onde eu estiver,"
+    },
+    {
+      "start": 14.38,
+      "end": 17.54,
+      "text": "sem a necessidade de ficar preso ao computador de sitório."
+    },
+    {
+      "start": 17.54,
+      "end": 20.54,
+      "text": "Essa mobilidade faz muita diferença no dia a dia."
+    },
+    {
+      "start": 20.54,
+      "end": 24.1,
+      "text": "Outra coisa que eu faço a valorizar muito é performance,"
+    },
+    {
+      "start": 24.1,
+      "end": 28.36,
+      "text": "porque o sistema travando, lentidão e equipe esperando o máquina responder"
+    },
+    {
+      "start": 28.36,
+      "end": 31.16,
+      "text": "é dinheiro e tempo sendo despertizados."
+    },
+    {
+      "start": 31.16,
+      "end": 35.16,
+      "text": "E tem um ponto que também é indistensável, a segurança."
+    },
+    {
+      "start": 35.16,
+      "end": 40.16,
+      "text": "A gente lida todos os dias com informações de clientes e não podemos correr vistas."
+    },
+    {
+      "start": 40.16,
+      "end": 44.16,
+      "text": "Nós encontramos uma nuvem que atende essas três necessidades."
+    },
+    {
+      "start": 44.16,
+      "end": 47.66,
+      "text": "Mobilidade, performance e segurança em um solo lugar."
+    },
+    {
+      "start": 47.66,
+      "end": 51.16,
+      "text": "Servidor na nuvem, uso e indico."
+    },
+    {
+      "start": 51.16,
+      "end": 55.56,
+      "text": "Se você quer um servidor que não trava, acesse o link na bio"
+    },
+    {
+      "start": 55.56,
+      "end": 57.76,
+      "text": "e agente em uma demonstração."
+    },
+    {
+      "start": 57.96,
+      "end": 59.96,
+      "text": "A gente se acesse o link na bio."
+    },
+    {
+      "start": 59.96,
+      "end": 61.96,
+      "text": "E acesse o link na bio."
+    }
+  ]
+}

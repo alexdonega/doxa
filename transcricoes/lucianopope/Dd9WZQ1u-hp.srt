@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,300
+Servidor Velho não é economia, é bomba relógio.
+
+2
+00:00:02,300 --> 00:00:06,240
+A pesquisa da ITIC de 2024 mostrou que 41% das empresas
+
+3
+00:00:06,240 --> 00:00:09,760
+perdem entre 1 e 5 milhões de dólares por hora quando o sistema cai.
+
+4
+00:00:09,760 --> 00:00:11,120
+Agora pensa no seu escritório.
+
+5
+00:00:11,120 --> 00:00:14,180
+Fechamento no dia 20, folha pra rodar, imposto vencendo
+
+6
+00:00:14,180 --> 00:00:15,920
+e a máquina embaixo da mesa resolve morrer.
+
+7
+00:00:15,920 --> 00:00:19,720
+Quem acha caro pagar nuvem nunca calculou quanto custa um dia inteiro parado no meio do mês.

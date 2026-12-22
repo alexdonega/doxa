@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgqIZC3vrfl.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.92,
+      "text": "bancos privados, quanto mais você ganha mais taxa você tem. A caixa quanto menos você"
+    },
+    {
+      "start": 4.92,
+      "end": 8.46,
+      "text": "ganha mais taxa você tem. Então tem essa um pouco dessa diferença. Lógicamente é um"
+    },
+    {
+      "start": 8.46,
+      "end": 14.12,
+      "text": "relacionamento, a facilidade, logicamente, do banco privado em aprovação, em questão"
+    },
+    {
+      "start": 14.12,
+      "end": 19.52,
+      "text": "de relacionamento, agilidade, realmente acontece. Mas a caixa proporciona para as pessoas"
+    },
+    {
+      "start": 19.52,
+      "end": 24.28,
+      "text": "uma possibilidade de compra, porque ela realmente realiza muitos sonhos. E hoje"
+    },
+    {
+      "start": 24.28,
+      "end": 28.92,
+      "text": "ela tem enfatia dos financiamentos imobiliários do Brasil, de 50% de tudo que é financiado,"
+    },
+    {
+      "start": 28.92,
+      "end": 33.44,
+      "text": "e isso é o que ela precisa da caixa, o restante dos outros bancos. Já começam pensando em caixa."
+    }
+  ]
+}

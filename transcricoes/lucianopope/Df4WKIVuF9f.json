@@ -1,0 +1,263 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Df4WKIVuF9f.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Tem que fazer novos amizades, não sei se eu quero, sabe por que?"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Eu não to, eu não to contas das amizades que eu tenho hoje."
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "Não consigo dar conta agora de uma bateria social e era porque tu não carregou o carro elétrico,"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "que a bateria vai acabando com o passarinho."
+    },
+    {
+      "start": 16.0,
+      "end": 21.0,
+      "text": "Tu vai ficando velha, a bateria ela vai diminuindo a capacidade, entende?"
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "Ah não, mas é bom fazer amizades, mas é bom fazer para quem?"
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "Porque eu vejo fico muito ansioso quando eu consigo dar atenção,"
+    },
+    {
+      "start": 27.0,
+      "end": 30.0,
+      "text": "tem que dar atenção e eu não vou ter atenção."
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "text": "Então assim, para a gente ser amigo, tem que ter uns critérios aí,"
+    },
+    {
+      "start": 33.0,
+      "end": 39.0,
+      "text": "você tem que entender umas coisas, tipo, ah, você espera que eu fique te ligando"
+    },
+    {
+      "start": 39.0,
+      "end": 44.0,
+      "text": "para saber como é que você tá, aí não vai acontecer, não vai."
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "text": "Mas eu vou te mandar um monte de Reels,"
+    },
+    {
+      "start": 46.0,
+      "end": 50.0,
+      "text": "então se eu estou te mandando Reels é porque eu estou pensando em você."
+    },
+    {
+      "start": 50.0,
+      "end": 53.0,
+      "text": "No máximo eu vou te mandar Reels e eu vou estar assim, olha só."
+    },
+    {
+      "start": 53.0,
+      "end": 57.0,
+      "text": "E se você viu Reels, você assistiu, você nem comentou de novo,"
+    },
+    {
+      "start": 57.0,
+      "end": 61.0,
+      "text": "se você viu você que você tá bem, então o vídeo é que segue, entende?"
+    },
+    {
+      "start": 61.0,
+      "end": 63.0,
+      "text": "Agora, você quer que a gente se veja muito?"
+    },
+    {
+      "start": 63.0,
+      "end": 68.0,
+      "text": "Aí eu já não sei, você acha normal, você se incomoda?"
+    },
+    {
+      "start": 68.0,
+      "end": 72.0,
+      "text": "Se você mandar mensagem, não te responda em seguir, se me ligar ou não retornar?"
+    },
+    {
+      "start": 72.0,
+      "end": 77.0,
+      "text": "Aí vai dar roupa, aí você só sim, é por maldade não, a gente para mim"
+    },
+    {
+      "start": 77.0,
+      "end": 79.0,
+      "text": "então se você quer ver que é super amigo,"
+    },
+    {
+      "start": 79.0,
+      "end": 83.0,
+      "text": "mas me falta a energia, tá?"
+    },
+    {
+      "start": 83.0,
+      "end": 86.0,
+      "text": "Eu aguardo você agora para ser novo amigo,"
+    },
+    {
+      "start": 86.0,
+      "end": 89.0,
+      "text": "eu não sei se eu tenho essa estrutura,"
+    },
+    {
+      "start": 89.0,
+      "end": 92.0,
+      "text": "tem que fazer novas amizades, não sei se eu quero, sabe?"
+    },
+    {
+      "start": 92.0,
+      "end": 97.0,
+      "text": "Porque eu não dou conta das amizades que eu tenho hoje,"
+    },
+    {
+      "start": 97.0,
+      "end": 100.0,
+      "text": "não consigo dar conta de uma bateria social eterna,"
+    },
+    {
+      "start": 100.0,
+      "end": 103.0,
+      "text": "porque eu não carrego um carro elétrico,"
+    },
+    {
+      "start": 103.0,
+      "end": 105.0,
+      "text": "que a bateria vai acabando com o passar..."
+    },
+    {
+      "start": 105.0,
+      "end": 110.0,
+      "text": "você vai ficando velha, a bateria vai diminuindo a capacidade, entende?"
+    },
+    {
+      "start": 110.0,
+      "end": 113.0,
+      "text": "Ah não, mas é bom fazer amizades, ela é bom para quem?"
+    },
+    {
+      "start": 113.0,
+      "end": 116.0,
+      "text": "Porque eu fico muito ansioso que eu não consigo dar atenção,"
+    },
+    {
+      "start": 116.0,
+      "end": 118.0,
+      "text": "eu tenho que dar atenção e eu vou fazer isso,"
+    },
+    {
+      "start": 118.0,
+      "end": 122.0,
+      "text": "para a gente ser amigo, tem que ter uns critérios aí,"
+    },
+    {
+      "start": 122.0,
+      "end": 126.0,
+      "text": "você tem que entender umas coisas, tipo, ah, você espera"
+    },
+    {
+      "start": 126.0,
+      "end": 130.0,
+      "text": "e eu fico te ligando, para saber como é que você tá?"
+    },
+    {
+      "start": 130.0,
+      "end": 133.0,
+      "text": "Aí não vai acontecer, não vai..."
+    },
+    {
+      "start": 133.0,
+      "end": 135.0,
+      "text": "Mas eu vou te mandar um monte de rios,"
+    },
+    {
+      "start": 135.0,
+      "end": 139.0,
+      "text": "se eu estou te mandando rios, é porque eu estou pensando em você,"
+    },
+    {
+      "start": 139.0,
+      "end": 142.0,
+      "text": "no máximo eu vou te mandar um monte de rios e vou botar assim, olha só,"
+    },
+    {
+      "start": 142.0,
+      "end": 145.0,
+      "text": "e se você viu o rio, se assistiu, você nem comentou de volta,"
+    },
+    {
+      "start": 145.0,
+      "end": 149.0,
+      "text": "se você viu, você senta bem, então o vídeo é que segue, entende?"
+    },
+    {
+      "start": 149.0,
+      "end": 152.0,
+      "text": "Agora, você quer que a gente se veja muito?"
+    },
+    {
+      "start": 152.0,
+      "end": 157.0,
+      "text": "Aí eu já não sei, você acha normal, você se incomoda,"
+    },
+    {
+      "start": 157.0,
+      "end": 160.0,
+      "text": "se você mandar uma mensagem, não te responde em seguida,"
+    },
+    {
+      "start": 160.0,
+      "end": 162.0,
+      "text": "você não vai me ligar, não retornar?"
+    },
+    {
+      "start": 162.0,
+      "end": 166.0,
+      "text": "Aí vai dar ronco, aí desde o soltar, é por maldade não,"
+    },
+    {
+      "start": 166.0,
+      "end": 168.0,
+      "text": "a gente para mim está super bem, é super amigo,"
+    },
+    {
+      "start": 168.0,
+      "end": 172.0,
+      "text": "é porque a gente me falta a energia,"
+    },
+    {
+      "start": 172.0,
+      "end": 175.0,
+      "text": "tá, mas eu gosto de você, agora passei novo, amigo,"
+    },
+    {
+      "start": 175.0,
+      "end": 179.0,
+      "text": "não sei se eu tenho essa estrutura."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfsVPauvK-T.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Eu não sabia que existiam tantos conventores de mau-visão."
+    },
+    {
+      "start": 2.7,
+      "end": 5.5,
+      "text": "E você se diferenciava em uma cidade de quase um milhão de habitantes"
+    },
+    {
+      "start": 5.5,
+      "end": 8.3,
+      "text": "como uma referência, como administrador de imóveis,"
+    },
+    {
+      "start": 8.3,
+      "end": 11.6,
+      "text": "como venda de imóveis, como gestão da administração."
+    },
+    {
+      "start": 11.6,
+      "end": 12.4,
+      "text": "Dá muito orgulho."
+    },
+    {
+      "start": 12.4,
+      "end": 14.1,
+      "text": "E trazer o seu filho para essa operação."
+    },
+    {
+      "start": 14.1,
+      "end": 17.7,
+      "text": "E ele está muito oxigenado, querendo trazer coisas novas."
+    },
+    {
+      "start": 17.7,
+      "end": 20.0,
+      "text": "E aí sim, vem com o Instagram, com o Trafico Palo."
+    },
+    {
+      "start": 20.0,
+      "end": 21.8,
+      "text": "Isso vem fazendo uma repaginação."
+    },
+    {
+      "start": 21.8,
+      "end": 25.3,
+      "text": "Oxiginando aquilo que era bom e que pode melhorar."
+    },
+    {
+      "start": 25.3,
+      "end": 29.4,
+      "text": "E não perdendo a essência de que sabe que a conexão humana"
+    },
+    {
+      "start": 29.4,
+      "end": 31.5,
+      "text": "é que compra, a máquina não compra."
+    },
+    {
+      "start": 31.5,
+      "end": 35.0,
+      "text": "A gente já fez algumas operações que a gente vendeu virtualmente falando."
+    },
+    {
+      "start": 35.0,
+      "end": 37.1,
+      "text": "Mas o meu mercado que é o mercado de terceiro,"
+    },
+    {
+      "start": 37.1,
+      "end": 39.2,
+      "text": "faço questão do que eu falo assim, vá até o local."
+    },
+    {
+      "start": 39.2,
+      "end": 42.6,
+      "text": "Veja, visite, ande na rua, veja a região, veja de noite."
+    },
+    {
+      "start": 42.6,
+      "end": 45.2,
+      "text": "E isso acho que diferencia o profissional na minha área."
+    }
+  ]
+}

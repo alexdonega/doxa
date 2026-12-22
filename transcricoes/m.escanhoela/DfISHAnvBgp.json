@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfISHAnvBgp.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.82,
+      "text": "Eu acho que a gente tem hoje dois perfis diferentes de consumidor."
+    },
+    {
+      "start": 2.82,
+      "end": 7.9,
+      "text": "Um é aquele que já tem um poder aquisitivo inicial maior do que 20%."
+    },
+    {
+      "start": 7.9,
+      "end": 13.14,
+      "text": "Então ele tem condição de fazer o seu lance, de contemplar sua carta e ir pro consórcio,"
+    },
+    {
+      "start": 13.14,
+      "end": 16.64,
+      "text": "que eu acho que é uma modalidade também fantástica de aquisição do imóvel."
+    },
+    {
+      "start": 16.64,
+      "end": 22.5,
+      "text": "E o outro, que é uma pessoa que não tem esses 40, 50% pra contemplar uma carta,"
+    },
+    {
+      "start": 22.5,
+      "end": 27.38,
+      "text": "que não tem a possibilidade financeira de cumular o valor de uma carta de consórcio"
+    },
+    {
+      "start": 27.38,
+      "end": 31.5,
+      "text": "com um financiamento e que vai trocar o seu aluguel por a casa própria"
+    },
+    {
+      "start": 31.5,
+      "end": 35.9,
+      "text": "e sim pagar a parcela desse financiamento imobiliário, já no teu imóvel."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DTiwADXkrgL.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.38,
+      "text": "O inquilino é obrigado a pintar imóvel a devolver?"
+    },
+    {
+      "start": 2.54,
+      "end": 3.94,
+      "text": "A chave depende."
+    },
+    {
+      "start": 4.32,
+      "end": 8.12,
+      "text": "Os desgastes de uso não são de responsabilidade do locatário."
+    },
+    {
+      "start": 8.22,
+      "end": 13.6,
+      "text": "Porém, furos na parede, pregos, riscos, são considerados mausos."
+    },
+    {
+      "start": 13.68,
+      "end": 16.16,
+      "text": "E se existe um contrato previamente ajustado,"
+    },
+    {
+      "start": 16.24,
+      "end": 20.44,
+      "text": "e a obrigação dele é devolver pintado conforme o cláusula contratual,"
+    },
+    {
+      "start": 20.54,
+      "end": 23.46,
+      "text": "ele é obrigado a devolver imóvel pintado nas cores"
+    },
+    {
+      "start": 23.46,
+      "end": 28.02,
+      "text": "previamente ajustados no contrato, de locação e no termo de vistoria."
+    }
+  ]
+}

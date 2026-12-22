@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfXyEVPOQ6H.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "O Itaú demitiu cerca de mil funcionários em setembro de 2025."
+    },
+    {
+      "start": 4.24,
+      "end": 5.82,
+      "text": "Não foi por corte de custos."
+    },
+    {
+      "start": 5.82,
+      "end": 10.9,
+      "text": "Foi porque um software monitorou o que cada um fazia no computador durante 4 meses."
+    },
+    {
+      "start": 10.9,
+      "end": 17.0,
+      "text": "O banco encontrou gente com 20% de atividade digital por dia, de forma sistemática, enquanto"
+    },
+    {
+      "start": 17.0,
+      "end": 18.26,
+      "text": "registrava a hora extra."
+    },
+    {
+      "start": 18.26,
+      "end": 21.64,
+      "text": "Quase 2 mil funcionários apareceram com baixa atividade."
+    },
+    {
+      "start": 21.64,
+      "end": 22.8,
+      "text": "Mil foram embora."
+    },
+    {
+      "start": 22.8,
+      "end": 26.68,
+      "text": "Se o maior banco do país precisou de um software para enxergar isso, imagina o"
+    },
+    {
+      "start": 26.68,
+      "end": 30.36,
+      "text": "que está acontecendo na sua empresa agora enquanto você acha que está tudo bem."
+    }
+  ]
+}

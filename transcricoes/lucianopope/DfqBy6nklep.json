@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfqBy6nklep.mp4",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 5.05,
+      "text": "Não tem aquele carro que você queria ter, mas você olha para o caixa da empresa e vê que não dá a conseguir."
+    },
+    {
+      "start": 5.05,
+      "end": 7.65,
+      "text": "Não tem aquele preço, aqueles contratos."
+    },
+    {
+      "start": 7.65,
+      "end": 10.05,
+      "text": "Por que seu concorrente cobra menos do que você?"
+    },
+    {
+      "start": 10.05,
+      "end": 12.65,
+      "text": "Ele consegue ganhar um mais dinheiro do que você."
+    },
+    {
+      "start": 12.65,
+      "end": 15.65,
+      "text": "Você cobra mais e não consegue ganhar dinheiro igual ele."
+    },
+    {
+      "start": 15.65,
+      "end": 19.05,
+      "text": "E o cara consegue cobrar menos e ganhar mais dinheiro do que você."
+    },
+    {
+      "start": 19.05,
+      "end": 20.65,
+      "text": "Sabe por que ele é mais eficiente?"
+    },
+    {
+      "start": 20.65,
+      "end": 21.85,
+      "text": "Ele é mais eficaz."
+    },
+    {
+      "start": 21.85,
+      "end": 26.45,
+      "text": "Ele tem o time justo, o time que ele precisa para operar."
+    },
+    {
+      "start": 26.45,
+      "end": 28.05,
+      "text": "Você está com gente sobrando."
+    },
+    {
+      "start": 28.05,
+      "end": 31.05,
+      "text": "Porque você paga dois funcionários para trabalhar há quatro horas."
+    },
+    {
+      "start": 31.05,
+      "end": 33.45,
+      "text": "E ele paga um funcionário para trabalhar oito horas."
+    },
+    {
+      "start": 33.45,
+      "end": 35.45,
+      "text": "Ele precisa de ter um cara. Você precisa de ter dois."
+    }
+  ]
+}

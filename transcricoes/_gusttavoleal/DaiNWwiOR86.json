@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DaiNWwiOR86.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.86,
+      "text": "O que define se o cara vai ser rico ou não é a esposa dele."
+    },
+    {
+      "start": 2.86,
+      "end": 7.08,
+      "text": "Já vi um empresário faturando 500 mil por mês voltar pra zero porque a mulher gastava"
+    },
+    {
+      "start": 7.08,
+      "end": 8.36,
+      "text": "mais do que ele ganhava."
+    },
+    {
+      "start": 8.36,
+      "end": 13.88,
+      "text": "E já vi, cara começando do nada virar milionário porque a esposa segurava a barra, acreditava,"
+    },
+    {
+      "start": 13.88,
+      "end": 14.88,
+      "text": "puxava ele pra cima."
+    },
+    {
+      "start": 14.88,
+      "end": 17.88,
+      "text": "Homem que casa com a mulher errada não constrói patrimônio, constrói dívida."
+    }
+  ]
+}

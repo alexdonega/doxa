@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DbM1IBwMuKl.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.96,
+      "text": "Você pode estar perdendo mais de 20 mil reais e nem sabe."
+    },
+    {
+      "start": 2.96,
+      "end": 7.24,
+      "text": "Se você tem 60 anos e seu plano de saúde aumentou muito, tem coisa errada."
+    },
+    {
+      "start": 7.24,
+      "end": 11.08,
+      "text": "O Estatuto do Idoso proíbe esse reajuste desde 2004."
+    },
+    {
+      "start": 11.08,
+      "end": 14.0,
+      "text": "As operadoras cobram porque contam com o seu silêncio."
+    },
+    {
+      "start": 14.0,
+      "end": 18.56,
+      "text": "Tudo que foi pago indevidamente nos últimos 3 anos, volta em dobro na sua conta."
+    },
+    {
+      "start": 18.56,
+      "end": 20.2,
+      "text": "O plano nunca vai te avisar disso."
+    },
+    {
+      "start": 20.2,
+      "end": 22.6,
+      "text": "Quem não corre atrás, perde o dinheiro pra sempre."
+    }
+  ]
+}

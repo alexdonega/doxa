@@ -1,0 +1,47 @@
+1
+00:00:00,020 --> 00:00:02,020
+Dia de fechamento de folha.
+
+2
+00:00:02,020 --> 00:00:05,020
+Todo mundo no sistema ao mesmo tempo.
+
+3
+00:00:05,020 --> 00:00:08,020
+E é aí que o servidor comum trava.
+
+4
+00:00:08,020 --> 00:00:12,020
+Lentidão, chamado aberto, e conta extra para aumentar a máquina.
+
+5
+00:00:12,020 --> 00:00:16,020
+No servidor na nuvem tem processamento elástico.
+
+6
+00:00:16,020 --> 00:00:21,020
+Quando a demanda sobe, o sistema percebe sozinho e aumenta o processamento na hora.
+
+7
+00:00:21,020 --> 00:00:24,020
+Quando a demanda cai, ele volta ao normal.
+
+8
+00:00:24,020 --> 00:00:27,020
+Sem pedir, sem esperar, sem pagar a mais.
+
+9
+00:00:27,020 --> 00:00:29,020
+Tá tudo incluso.
+
+10
+00:00:30,020 --> 00:00:32,020
+Folha, espede, fim de mês.
+
+11
+00:00:32,020 --> 00:00:34,020
+Seu escritório não para.
+
+12
+00:00:34,020 --> 00:00:38,020
+Servidor na nuvem. A maior nuvem contábil do Brasil.

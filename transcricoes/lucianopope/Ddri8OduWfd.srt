@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:05,020
+Uma empresa de serviço cobra o honorário fixo, mas o custo de atender cada cliente é variável e invisível.
+
+2
+00:00:05,020 --> 00:00:08,460
+Aí acontece o seguinte, cliente pequeno consome mais hora que cliente grande.
+
+3
+00:00:08,460 --> 00:00:11,840
+Reajuste é feito no chute e o dono segue com a carteira inteira por anos,
+
+4
+00:00:11,840 --> 00:00:14,400
+sem saber quem sustenta o resultado e quem está puxando para baixo.
+
+5
+00:00:14,400 --> 00:00:17,960
+No fim do mês fecha no total, mas ninguém sabe de onde veio o lucro nem de onde veio o buraco.
+
+6
+00:00:17,960 --> 00:00:20,180
+É exatamente esse problema que o cliente balance resolve.
+
+7
+00:00:20,180 --> 00:00:21,040
+Saiba quem dá lucro.

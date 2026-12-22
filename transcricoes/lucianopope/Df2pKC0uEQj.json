@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Df2pKC0uEQj.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "O grupo Jorge Batista perdeu 400 milhões num único ataque."
+    },
+    {
+      "start": 4.56,
+      "end": 11.08,
+      "text": "Em maio de 2025, hackers sequestraram os sistemas das drogarias Globo e da distribuidora Nasária."
+    },
+    {
+      "start": 11.08,
+      "end": 16.12,
+      "text": "Pediram resgate em criptomoeda e ameaçaram a pagar contratos e arquivos contáveis."
+    },
+    {
+      "start": 16.12,
+      "end": 19.56,
+      "text": "A Nasária ficou um dia sem registrar uma única venda."
+    },
+    {
+      "start": 19.56,
+      "end": 23.2,
+      "text": "A operação parou, mas o salário de todo mundo continuou saindo."
+    },
+    {
+      "start": 23.2,
+      "end": 27.44,
+      "text": "Quem acha que tecnologia despeza, descobre o preço no dia que tudo para."
+    },
+    {
+      "start": 27.44,
+      "end": 29.04,
+      "text": "E nesse dia já é tarde."
+    }
+  ]
+}

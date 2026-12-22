@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/Deuf6rZTXhW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.02,
+      "text": "Tentaram mudar a regra para a companhia aérea poder te deixar passando fome no aeroporto e"
+    },
+    {
+      "start": 5.02,
+      "end": 6.08,
+      "text": "quase conseguiram."
+    },
+    {
+      "start": 6.14,
+      "end": 11.36,
+      "text": "A proposta era, choveu, a companhia não te deve nada, nem comida, nem hotel, a Anaque"
+    },
+    {
+      "start": 11.36,
+      "end": 11.8,
+      "text": "barrou."
+    },
+    {
+      "start": 11.98,
+      "end": 16.46,
+      "text": "Então grava isso, atrasou duas horas, ela te dá comida, passou de quatro e você"
+    },
+    {
+      "start": 16.46,
+      "end": 20.82,
+      "text": "vai dormir fora, ela paga o hotel e transporte, com chuva ou sem chuva."
+    },
+    {
+      "start": 20.88,
+      "end": 22.64,
+      "text": "Já te largaram no aeroporto sem nada?"
+    },
+    {
+      "start": 22.78,
+      "end": 24.42,
+      "text": "Comenta voo que eu vejo seu caso."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,600
+O servidor dentro da empresa não é mais seguro que a nuvem.
+
+2
+00:00:03,600 --> 00:00:06,220
+Esse é o maior engano do dono de negócio brasileiro.
+
+3
+00:00:06,220 --> 00:00:12,000
+Em julho de 2025, uma falha no SharePoint da Microsoft deixou mais de 10 mil organizações
+
+4
+00:00:12,000 --> 00:00:16,000
+expostas e os hackers tentaram entrar em servidores aqui no Brasil também.
+
+5
+00:00:16,000 --> 00:00:19,680
+Em alguns sistemas roubaram usuários, senha, código, Tolkien.
+
+6
+00:00:19,680 --> 00:00:24,300
+O computador trancado na sua sala não protege de nada se o software que roda nele tem
+
+7
+00:00:24,300 --> 00:00:25,300
+brecha.
+
+8
+00:00:25,300 --> 00:00:29,000
+Quem acha que servidor local é mais seguro está defendendo que vai quebrar a empresa.

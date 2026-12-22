@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfCjFXDxOS8.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "Oi pessoal aqui é Monica Porto, estou direto do estande do Time's Money aqui no evento do ponto"
+    },
+    {
+      "start": 5.84,
+      "end": 10.56,
+      "text": "fora da curva e bom né gente, eu não preciso nem falar pra vocês que a gente já usa o Time's Money"
+    },
+    {
+      "start": 10.56,
+      "end": 16.48,
+      "text": "há muitos anos no escritório, ele nos ajuda a controlar a produtividade, nos ajuda a também"
+    },
+    {
+      "start": 16.48,
+      "end": 22.4,
+      "text": "a controlar acesso, informações e até lei geral de proteção de dados dentro do nosso"
+    },
+    {
+      "start": 22.4,
+      "end": 27.12,
+      "text": "escritório saber exatamente o que está acontecendo ali dentro do nosso negócio que a gente não"
+    },
+    {
+      "start": 27.12,
+      "end": 33.2,
+      "text": "consegue perceber e fora isso né gente óbvio a gente consegue mensurar como tá a produtividade"
+    },
+    {
+      "start": 33.2,
+      "end": 38.88,
+      "text": "geral dos nossos colaboradores né não intuito de vigiar o colaborador mas em si pra entender se"
+    },
+    {
+      "start": 38.88,
+      "end": 44.72,
+      "text": "realmente a gente tá sufocado se realmente precisa contratar um funcionário novo ou realmente se"
+    },
+    {
+      "start": 44.72,
+      "end": 48.88,
+      "text": "tá tendo um desperdício de mão de obra dentro dos nossos negócios e quando a gente fala de"
+    },
+    {
+      "start": 48.88,
+      "end": 55.12,
+      "text": "inteligência artificial e avanço é digitalização se a gente não tiver recursos e dados e"
+    },
+    {
+      "start": 55.12,
+      "end": 60.0,
+      "text": "fatos pra tomar decisões você fica no escuro então por isso o Time's Money é tão importante"
+    },
+    {
+      "start": 60.0,
+      "end": 64.96,
+      "text": "tanto do meu negócio que justamente a gente consegue ter as informações, ter fatos, ter dados"
+    },
+    {
+      "start": 64.96,
+      "end": 70.4,
+      "text": "né pra tomar decisões e tudo isso hoje também integrado com a inteligência artificial que nos dá"
+    },
+    {
+      "start": 70.4,
+      "end": 75.12,
+      "text": "os melhores insights dos nossos melhores colaboradores e de que a gente pode fazer ainda"
+    },
+    {
+      "start": 75.12,
+      "end": 79.12,
+      "text": "pra ser mais produtivo dentro dos nossos negócios. Time's Money"
+    }
+  ]
+}

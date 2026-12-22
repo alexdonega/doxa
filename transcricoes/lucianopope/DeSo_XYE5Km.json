@@ -1,0 +1,7 @@
+{
+  "status": "sem_fala_identificada",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeSo_XYE5Km.mp4",
+  "segments": []
+}

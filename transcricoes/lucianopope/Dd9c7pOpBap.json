@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd9c7pOpBap.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "Oi, tudo bem? Eu sou... eu sou terapeuta."
+    },
+    {
+      "start": 2.76,
+      "end": 4.44,
+      "text": "Eu vou fazer terapia com você."
+    },
+    {
+      "start": 4.44,
+      "end": 5.68,
+      "text": "Sem qual terapia?"
+    },
+    {
+      "start": 5.68,
+      "end": 9.04,
+      "text": "Você tá sentindo o quê? Você tá sentindo tristeza, alegria?"
+    },
+    {
+      "start": 9.04,
+      "end": 11.04,
+      "text": "Ou você tá... tudo bem?"
+    },
+    {
+      "start": 11.84,
+      "end": 14.52,
+      "text": "Oi, tudo bem? Eu sou... eu sou terapeuta."
+    },
+    {
+      "start": 14.52,
+      "end": 15.52,
+      "text": "Eu vou fazer..."
+    }
+  ]
+}

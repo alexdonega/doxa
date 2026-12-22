@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:04,680
+A Toyota parou 14 fábricas no Japão por causa de um computador.
+
+2
+00:00:04,680 --> 00:00:09,600
+Não era um computador da Toyota, era de uma fornecedora que foi atacada por um hacker em
+
+3
+00:00:09,600 --> 00:00:11,160
+2022.
+
+4
+00:00:11,160 --> 00:00:12,640
+Os sistemas travaram.
+
+5
+00:00:12,640 --> 00:00:16,680
+A Toyota parou 28 linhas de produção num único dia.
+
+6
+00:00:16,680 --> 00:00:19,780
+13 mil carros deixaram de sair da fábrica.
+
+7
+00:00:19,780 --> 00:00:24,480
+5% da produção mensal perdida em 24 horas.
+
+8
+00:00:24,480 --> 00:00:29,200
+Se um computador lá fora derruba a Toyota, imagino que os computadores aí dentro
+
+9
+00:00:29,200 --> 00:00:30,520
+estão fazendo com seu lucro.

@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfCzeOsSevi.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "A que custa o pai queria o filho do lado dele pra suceder uma empresa de sucesso."
+    },
+    {
+      "start": 4.0,
+      "end": 5.68,
+      "text": "Isso é muito, muito, muito importante."
+    },
+    {
+      "start": 5.68,
+      "end": 7.92,
+      "text": "Eu tive um sucesso pessoal, inverso."
+    },
+    {
+      "start": 7.92,
+      "end": 9.52,
+      "text": "Eu não tive que te chamar pro processo."
+    },
+    {
+      "start": 9.52,
+      "end": 11.16,
+      "text": "Você veio querer entrar nesse processo."
+    },
+    {
+      "start": 11.16,
+      "end": 12.52,
+      "text": "Então isso pra mim foi fantástico."
+    },
+    {
+      "start": 12.52,
+      "end": 17.36,
+      "text": "Foi assim, maravilhoso essa vinda de você dentro do nosso trabalho, do nosso cotidiano."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,100
+A IBM já foi dona do mercado de servidores corporativos do mundo inteiro.
+
+2
+00:00:03,180 --> 00:00:05,460
+E olha onde a lógica de servidor físico foi parar.
+
+3
+00:00:05,640 --> 00:00:10,720
+Você compra a máquina nova achando que resolve, seis meses depois, trava do mesmo jeito no fechamento.
+
+4
+00:00:10,880 --> 00:00:15,820
+O técnico culpa a rede, a rede culpa o software e a equipe fica parada olhando para a tela congelada no dia 30.
+
+5
+00:00:15,960 --> 00:00:17,680
+Não é a máquina fraca. É o modelo velho.
+
+6
+00:00:17,780 --> 00:00:20,140
+Ferro dentro da sua sala envelhece do dia que chega.
+
+7
+00:00:20,260 --> 00:00:22,400
+Por isso, tanta empresa migrou para o servidor na nuvem.
+
+8
+00:00:22,540 --> 00:00:25,640
+Desempenho alto, acesso de qualquer lugar e proteção real em camadas.

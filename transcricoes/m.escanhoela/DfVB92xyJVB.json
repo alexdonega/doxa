@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfVB92xyJVB.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Então eu posso só fazer uma aquisição com o FGTS."
+    },
+    {
+      "start": 2.3,
+      "end": 4.98,
+      "text": "Não necessariamente tem que estar englobado ao financiamento."
+    },
+    {
+      "start": 4.98,
+      "end": 9.08,
+      "text": "A pessoa pode pegar até, por exemplo, se ela tem lá, 300 mil do FGTS,"
+    },
+    {
+      "start": 9.08,
+      "end": 10.44,
+      "text": "ela pode pegar 100%."
+    },
+    {
+      "start": 10.44,
+      "end": 15.36,
+      "text": "Fazer uma compra, a vista sem adquirir uma dívida e adquirir no iota."
+    },
+    {
+      "start": 15.36,
+      "end": 17.88,
+      "text": "Ela consegue. Isso é interessante, isso é bem interessante."
+    },
+    {
+      "start": 17.88,
+      "end": 21.2,
+      "text": "Porque é lógico, né? O pessoal juntar os 300, né?"
+    },
+    {
+      "start": 21.2,
+      "end": 22.92,
+      "text": "Temos possibilidades disso, sim."
+    },
+    {
+      "start": 22.92,
+      "end": 26.2,
+      "text": "Já encontrei clientes com mais de 200 mil já do FGTS."
+    },
+    {
+      "start": 26.2,
+      "end": 29.28,
+      "text": "Já encontrei clientes também com compra de mais de 1 milhão."
+    },
+    {
+      "start": 29.32,
+      "end": 32.88,
+      "text": "R$2,00 também usando FGTS com valor bem significativo."
+    },
+    {
+      "start": 32.88,
+      "end": 34.88,
+      "text": "É bem interessante essa compra."
+    }
+  ]
+}

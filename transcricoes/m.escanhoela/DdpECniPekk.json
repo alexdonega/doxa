@@ -1,0 +1,118 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdpECniPekk.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.08,
+      "text": "Hoje eu encontrei aquela casa acessível, moderna e prática."
+    },
+    {
+      "start": 5.08,
+      "end": 12.24,
+      "text": "Acessível no valor, acessível na localização, no condomínio, na praticidade."
+    },
+    {
+      "start": 12.24,
+      "end": 15.2,
+      "text": "Vou mostrar para vocês. Eu encontrei a casa ideal."
+    },
+    {
+      "start": 15.2,
+      "end": 17.8,
+      "text": "Acompanhe aqui os vídeos para vocês verem."
+    },
+    {
+      "start": 18.8,
+      "end": 23.48,
+      "text": "Nós temos aqui uma cozinha integrada com a sala,"
+    },
+    {
+      "start": 23.48,
+      "end": 25.48,
+      "text": "pé direito duplo,"
+    },
+    {
+      "start": 26.48,
+      "end": 30.48,
+      "text": "o espaço gourmet reservado, se você quiser."
+    },
+    {
+      "start": 30.48,
+      "end": 32.48,
+      "text": "Você pode fechar essa porta."
+    },
+    {
+      "start": 32.48,
+      "end": 35.48,
+      "text": "E também nós temos aqui a piscina."
+    },
+    {
+      "start": 35.48,
+      "end": 39.48,
+      "text": "E nós já temos o jardim com irrigação."
+    },
+    {
+      "start": 39.48,
+      "end": 42.48,
+      "text": "E temos um banheiro aqui fora que atende a piscina."
+    },
+    {
+      "start": 43.48,
+      "end": 45.48,
+      "text": "Você vai gostar."
+    },
+    {
+      "start": 45.48,
+      "end": 49.48,
+      "text": "E aqui nós temos os três quartos, que são três suítes."
+    },
+    {
+      "start": 49.48,
+      "end": 52.48,
+      "text": "Vou mostrar para vocês a suíte principal."
+    },
+    {
+      "start": 52.48,
+      "end": 57.48,
+      "text": "Que é uma suíte que tem um closet super amplo."
+    },
+    {
+      "start": 57.48,
+      "end": 61.48,
+      "text": "Uma casa muito arejada com muita luz natural."
+    },
+    {
+      "start": 61.48,
+      "end": 63.48,
+      "text": "Esse banheiro espaçoso."
+    },
+    {
+      "start": 63.48,
+      "end": 67.48,
+      "text": "E temos aqui a preparação para o ar condicionado."
+    },
+    {
+      "start": 68.48,
+      "end": 71.48,
+      "text": "E toda a jardinagem com irrigação."
+    },
+    {
+      "start": 71.48,
+      "end": 76.48,
+      "text": "E também as persianas são automatizadas."
+    },
+    {
+      "start": 77.48,
+      "end": 80.48,
+      "text": "Então é uma coisa assim super prática."
+    },
+    {
+      "start": 80.48,
+      "end": 84.48,
+      "text": "E se você gostou desse móvel entre em contato com a gente."
+    }
+  ]
+}

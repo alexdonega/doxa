@@ -1,0 +1,9 @@
+[00:00:00.000 – 00:00:02.400] Você acha que seu funcionário trabalha 8 horas por dia?
+[00:00:02.400 – 00:00:03.400] Ele trabalha 2.
+[00:00:03.400 – 00:00:05.280] A tecnologia que mostra isso já existe.
+[00:00:05.280 – 00:00:06.440] E tem nome, Bossware.
+[00:00:06.440 – 00:00:10.240] Ela grava a tela, registra o que o time digita e entrega um relatório para o dono com uma
+[00:00:10.240 – 00:00:12.240] análise feita por inteligência artificial.
+[00:00:12.240 – 00:00:16.080] Mostra quem produz, quem enrola, em qual setor sobra a gente e em qual está faltando.
+[00:00:16.080 – 00:00:18.720] E mostra em reais quanto você pagou por hora que ninguém trabalhou.
+[00:00:18.720 – 00:00:21.240] Decidir no achismo é escolher perder dinheiro todo mês.

@@ -1,0 +1,8 @@
+[00:00:00.000 – 00:00:03.400] Tem funcionário na sua empresa produzindo duas horas por dia e você paga oito.
+[00:00:03.400 – 00:00:06.540] O que ninguém te conta é que existe um tipo de software chamado Bossware,
+[00:00:06.540 – 00:00:10.580] que grava a tela, registra o que o time digita e manda um relatório no seu WhatsApp mostrando
+[00:00:10.580 – 00:00:12.060] quem produz e quem enrola.
+[00:00:12.060 – 00:00:17.600] Uma pesquisa de 2021 com 1.250 empregadores mostrou que 60% já exigem esse monitoramento
+[00:00:17.600 – 00:00:18.600] no trabalho remoto.
+[00:00:18.600 – 00:00:20.680] Quem decide equipe no axismo perde dinheiro todo dia.
+[00:00:20.680 – 00:00:21.180] Simples assim.

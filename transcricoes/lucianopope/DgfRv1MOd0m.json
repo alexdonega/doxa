@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgfRv1MOd0m.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.44,
+      "text": "Um grupo criminoso diz ter levado 164 GB do hospital Albert Einstein."
+    },
+    {
+      "start": 5.9,
+      "end": 11.5,
+      "text": "Pronto-ário, CPF, dado clínico de paciente, tudo vazado sem criptografia nenhuma."
+    },
+    {
+      "start": 12.24,
+      "end": 16.94,
+      "text": "Se isso acontece no Einstein, que tem orçamento de hospital grande, imagina na sua empresa"
+    },
+    {
+      "start": 16.94,
+      "end": 20.22,
+      "text": "que roda num servidor velho embaixo da mesa da recepcionista."
+    },
+    {
+      "start": 20.7,
+      "end": 23.98,
+      "text": "O dia que vazar, você descobre no WhatsApp dos seus clientes."
+    },
+    {
+      "start": 24.28,
+      "end": 24.96,
+      "text": "E aí já era."
+    }
+  ]
+}

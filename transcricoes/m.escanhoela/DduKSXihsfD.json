@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DduKSXihsfD.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "parceria pública privada começa daí a acontecer de uma forma muito efetiva, ela tem relevância"
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "porque às vezes as pessoas não percebem que uma rua recapiada ou até mesmo uma mudança"
+    },
+    {
+      "start": 10.0,
+      "end": 15.74,
+      "text": "de iluminação que também acontece ou uma ponte ou uma melhora na parte da viária por"
+    },
+    {
+      "start": 15.74,
+      "end": 19.56,
+      "text": "conta desse impacto é claro ninguém aqui vai dizer que não houve um impacto mas houve"
+    },
+    {
+      "start": 19.56,
+      "end": 22.96,
+      "text": "esse impacto porque existia uma necessidade de moraria naquela região ela era relevante"
+    },
+    {
+      "start": 22.96,
+      "end": 27.68,
+      "text": "é claro e acima de tudo além do impacto houve um escoamento uma melhora de escoamento"
+    },
+    {
+      "start": 27.68,
+      "end": 33.32,
+      "text": "nessa parceria não é o avia de publicidade mas é uma via de realidade que toda grande"
+    },
+    {
+      "start": 33.32,
+      "end": 36.32,
+      "text": "de construtora vive na parceria com a prefeitura"
+    }
+  ]
+}

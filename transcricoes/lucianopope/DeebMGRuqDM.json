@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeebMGRuqDM.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.34,
+      "text": "Cada hora de sistema fora do ar custa quase 5 milhões de reais."
+    },
+    {
+      "start": 3.34,
+      "end": 5.62,
+      "text": "Esse número é da Black Friday de 2023."
+    },
+    {
+      "start": 5.62,
+      "end": 10.16,
+      "text": "35 lojas ficaram 20 horas travadas e perderam 98,3 milhões."
+    },
+    {
+      "start": 10.16,
+      "end": 12.52,
+      "text": "Dobrou em 1 ano e ninguém te avisa antes de cair."
+    },
+    {
+      "start": 12.52,
+      "end": 14.46,
+      "text": "Você descobre quando o cliente liga reclamando."
+    },
+    {
+      "start": 14.46,
+      "end": 16.72,
+      "text": "A essa altura, o dinheiro já foi por concorrente que estava no ar."
+    },
+    {
+      "start": 16.72,
+      "end": 19.02,
+      "text": "A empresa que confia a operação inteira num servidor local"
+    },
+    {
+      "start": 19.02,
+      "end": 20.62,
+      "text": "está rezando todo dia para a luz não piscar."
+    }
+  ]
+}

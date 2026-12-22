@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Df46h3QOuHk.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.04,
+      "text": "62% das empresas não controlam o home office."
+    },
+    {
+      "start": 4.04,
+      "end": 7.08,
+      "text": "O dado é de 2025 do AGR Dive."
+    },
+    {
+      "start": 7.08,
+      "end": 12.64,
+      "text": "Mas da metade das empresas que liberaram o trabalho remoto não tem VPN, não registra"
+    },
+    {
+      "start": 12.64,
+      "end": 15.6,
+      "text": "o que o funcionário faz, não sabe se abriu o computador."
+    },
+    {
+      "start": 15.6,
+      "end": 19.4,
+      "text": "O dono deposita o salário todo dia 5 e cruza os dedos."
+    },
+    {
+      "start": 19.4,
+      "end": 21.64,
+      "text": "Isso não é gestão moderna, é fé."
+    },
+    {
+      "start": 21.64,
+      "end": 24.76,
+      "text": "Confiança sem dado é só torcida cara pagando a conta."
+    }
+  ]
+}

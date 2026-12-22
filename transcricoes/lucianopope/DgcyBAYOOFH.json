@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgcyBAYOOFH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "A Meta instalou um software que grava a tela dos funcionários."
+    },
+    {
+      "start": 3.76,
+      "end": 8.16,
+      "text": "Ele registra cada clique, cada tecla, cada movimento do mouse."
+    },
+    {
+      "start": 8.16,
+      "end": 11.16,
+      "text": "Zuckerberg diz que é para treinar inteligência artificial."
+    },
+    {
+      "start": 11.16,
+      "end": 15.76,
+      "text": "Mas se a maior empresa de tecnologia do mundo está fazendo isso, por que você ainda paga"
+    },
+    {
+      "start": 15.76,
+      "end": 19.16,
+      "text": "8 horas de salário sem saber se seu time trabalha?"
+    },
+    {
+      "start": 19.16,
+      "end": 23.18,
+      "text": "Enquanto você decide sem saber, a Meta já decide com o W."
+    },
+    {
+      "start": 23.18,
+      "end": 24.76,
+      "text": "Quem fica para trás é você."
+    }
+  ]
+}

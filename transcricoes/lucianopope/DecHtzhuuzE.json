@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DecHtzhuuzE.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Servidor físico não é investimento, é mensalidade disfarçada."
+    },
+    {
+      "start": 3.0,
+      "end": 6.36,
+      "text": "O dono assina a nota, bota na conta de ativo imobilizado e dorme tranquilo."
+    },
+    {
+      "start": 6.36,
+      "end": 11.9,
+      "text": "Só que entre R$ 44.000 e R$ 105.000 escorrem em 3 anos só com hardware, licença Windows,"
+    },
+    {
+      "start": 11.9,
+      "end": 14.6,
+      "text": "manutenção preventiva, energia e suporte dedicado."
+    },
+    {
+      "start": 14.6,
+      "end": 15.86,
+      "text": "Isso está nos relatórios do mercado."
+    },
+    {
+      "start": 15.86,
+      "end": 16.94,
+      "text": "Não é mensalidade de nuvem."
+    },
+    {
+      "start": 16.94,
+      "end": 19.2,
+      "text": "É mensalidade de servidor físico que ninguém te mostrou."
+    },
+    {
+      "start": 19.2,
+      "end": 22.26,
+      "text": "Quem acha que servidor na mesa é mais barato nunca somou a conta até o fim."
+    }
+  ]
+}

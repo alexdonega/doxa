@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd9WZQ1u-hp.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Servidor Velho não é economia, é bomba relógio."
+    },
+    {
+      "start": 2.3,
+      "end": 6.24,
+      "text": "A pesquisa da ITIC de 2024 mostrou que 41% das empresas"
+    },
+    {
+      "start": 6.24,
+      "end": 9.76,
+      "text": "perdem entre 1 e 5 milhões de dólares por hora quando o sistema cai."
+    },
+    {
+      "start": 9.76,
+      "end": 11.12,
+      "text": "Agora pensa no seu escritório."
+    },
+    {
+      "start": 11.12,
+      "end": 14.18,
+      "text": "Fechamento no dia 20, folha pra rodar, imposto vencendo"
+    },
+    {
+      "start": 14.18,
+      "end": 15.92,
+      "text": "e a máquina embaixo da mesa resolve morrer."
+    },
+    {
+      "start": 15.92,
+      "end": 19.72,
+      "text": "Quem acha caro pagar nuvem nunca calculou quanto custa um dia inteiro parado no meio do mês."
+    }
+  ]
+}

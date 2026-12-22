@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dgph2DpOno8.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.54,
+      "text": "A Apple quase demitiu 5 mil pessoas do Apple Care para trocar por inteligência artificial"
+    },
+    {
+      "start": 5.54,
+      "end": 6.5,
+      "text": "e recuou."
+    },
+    {
+      "start": 6.92,
+      "end": 12.46,
+      "text": "Mas pensa comigo, antes de trocar gente por robô, a Apple sabia exatamente o que cada"
+    },
+    {
+      "start": 12.46,
+      "end": 15.24,
+      "text": "uma daquelas 5 mil pessoas entregava por dia."
+    },
+    {
+      "start": 15.58,
+      "end": 17.02,
+      "text": "Você sabe que o seu time entrega?"
+    },
+    {
+      "start": 17.28,
+      "end": 20.24,
+      "text": "Demitir no achismo é o jeito mais caro de errar."
+    },
+    {
+      "start": 20.62,
+      "end": 24.72,
+      "text": "Ou você mede ou você paga salário para quem trabalha duas horas por dia."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:05,560
+Oi pessoal, hoje eu estou aqui para falar um pouquinho do nosso servidor na nuvem, que é
+
+2
+00:00:05,560 --> 00:00:10,400
+servidor na nuvem mesmo, dos motivos principais por que a gente usa o servidor na nuvem.
+
+3
+00:00:10,400 --> 00:00:15,120
+Nós usamos muita inteligência artificial lá no escritório, então mediante ao uso da
+
+4
+00:00:15,120 --> 00:00:20,520
+inteligência artificial a gente consegue conectar direto no banco de dados do nosso sistema,
+
+5
+00:00:20,520 --> 00:00:24,240
+que no caso a gente usa o alterdata, mas pode conectar em qualquer sistema.
+
+6
+00:00:24,240 --> 00:00:28,320
+Então isso facilita muito para que a gente consiga pegar as informações direto
+
+7
+00:00:28,320 --> 00:00:29,840
+do nosso banco de dados.
+
+8
+00:00:29,840 --> 00:00:33,840
+Então não são todos os servidores na nuvens que você consegue fazer esse tipo de API
+
+9
+00:00:33,840 --> 00:00:36,840
+para poder avançar com a inteligência artificial no seu escritório.
+
+10
+00:00:36,840 --> 00:00:40,240
+Então se você está pensando em avançar com inteligência artificial,
+
+11
+00:00:40,240 --> 00:00:44,560
+você precisa ter acesso ao seu banco de dados e aqui no servidor na nuvem a gente
+
+12
+00:00:44,560 --> 00:00:49,000
+consegue acessar o nosso banco de dados com proteção, porque tem backup,
+
+13
+00:00:49,000 --> 00:00:53,440
+porque tem toda a segurança de dados e ainda assim avançar com a inteligência artificial
+
+14
+00:00:53,440 --> 00:00:57,240
+e conseguir resultados extraordinários nos nossos negócios.

@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfkYHV9ks20.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.52,
+      "text": "Oi, eu sou a cintia da CC Contabilidade."
+    },
+    {
+      "start": 2.52,
+      "end": 6.64,
+      "text": "Já faz um tempo que eu sou... Não cliente, eu sou fã e parceira da Times."
+    },
+    {
+      "start": 6.64,
+      "end": 11.16,
+      "text": "A Times está me ajudando muito desde que eu adquiria a ferramenta, essa parceria."
+    },
+    {
+      "start": 11.16,
+      "end": 13.04,
+      "text": "Ela tem sido muito produtiva."
+    },
+    {
+      "start": 13.04,
+      "end": 16.88,
+      "text": "Eu tenho instalado nas máquinas, nas minhas colaboradoras e até mesmo na minha máquina."
+    },
+    {
+      "start": 16.88,
+      "end": 19.42,
+      "text": "Porque a gente também pode se alcovaliar."
+    },
+    {
+      "start": 19.42,
+      "end": 25.08,
+      "text": "Então, mostra direitinho o desempenho das pessoas, a produtividade."
+    },
+    {
+      "start": 25.08,
+      "end": 27.72,
+      "text": "É uma ferramenta muito fácil de manusear."
+    },
+    {
+      "start": 27.76,
+      "end": 32.16,
+      "text": "Porque a gente que está no operacional, na gestão e tudo dentro do escritório"
+    },
+    {
+      "start": 32.16,
+      "end": 33.76,
+      "text": "não tem muito tempo para isso."
+    },
+    {
+      "start": 33.76,
+      "end": 38.64,
+      "text": "E a ferramenta já vem com várias métricas já cadastradas que facilita muito a vida da gente."
+    },
+    {
+      "start": 38.64,
+      "end": 40.88,
+      "text": "Eu super indico, super recomendo a Times."
+    }
+  ]
+}

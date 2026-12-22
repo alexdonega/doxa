@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DeND16zP4h5.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "O motivo do que tem entrado principalmente na GAT é paixão. Não tem outra palavra pra"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "definir o que quer entrar numa empresa onde você viu uma pessoa que você admira a dedicada."
+    },
+    {
+      "start": 8.0,
+      "end": 11.3,
+      "text": "Então, acredito que você tenha conseguido transmitir essa paixão que você tem realmente"
+    },
+    {
+      "start": 11.3,
+      "end": 14.76,
+      "text": "para esse mercado, que é um mercado apaixonante em si. Então você precisa estar totalmente"
+    },
+    {
+      "start": 14.76,
+      "end": 18.6,
+      "text": "interligado nele, focado nele. A paixão que você deve criar essa empresa, em"
+    },
+    {
+      "start": 18.6,
+      "end": 22.28,
+      "text": "crescer essa empresa, desde quando eu era criança me trouxe essa motivação de"
+    },
+    {
+      "start": 22.28,
+      "end": 25.4,
+      "text": "realmente querer estar lá dentro. Eu acredito que muita parte eu querer estar"
+    },
+    {
+      "start": 25.4,
+      "end": 30.4,
+      "text": "dentro por conta de você, por conta da inspiração realmente que você trouxe."
+    }
+  ]
+}

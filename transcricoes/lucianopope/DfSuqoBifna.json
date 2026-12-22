@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfSuqoBifna.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "Qual foi o negócio?"
+    },
+    {
+      "start": 1.7,
+      "end": 5.7,
+      "text": "O negócio é que o Times Money fez os colaboradores atuais"
+    },
+    {
+      "start": 5.9,
+      "end": 9.9,
+      "text": "a trabalharem mais não, continuaram trabalhando nas oito horas,"
+    },
+    {
+      "start": 9.9,
+      "end": 14.1,
+      "text": "mas produzirem mais nas oito horas trabalhadas, entendeu?"
+    },
+    {
+      "start": 14.4,
+      "end": 18.2,
+      "text": "Tirando as estações, tirando as coisas que não são produtivas"
+    },
+    {
+      "start": 18.5,
+      "end": 22.0,
+      "text": "e mostrando para eles que, a grosso moto que você entender,"
+    },
+    {
+      "start": 22.0,
+      "end": 24.7,
+      "text": "que eles estão ali editando o imagem no Petbush"
+    },
+    {
+      "start": 24.7,
+      "end": 26.8,
+      "text": "e David está usando a Dolby, não é?"
+    },
+    {
+      "start": 26.8,
+      "end": 28.8,
+      "text": "Não é nesse exemplo, só para vocês entenderam."
+    },
+    {
+      "start": 28.8,
+      "end": 31.6,
+      "text": "Ele mostra que a pessoa está trabalhando na tarefa correta,"
+    },
+    {
+      "start": 31.6,
+      "end": 33.6,
+      "text": "mas com a ferramenta errada."
+    },
+    {
+      "start": 33.6,
+      "end": 35.6,
+      "text": "Isso é Times Money."
+    }
+  ]
+}

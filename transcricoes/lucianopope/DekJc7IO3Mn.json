@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DekJc7IO3Mn.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.86,
+      "text": "Elon Musk acabou de comprar 1 bilhão de dólares em ações da própria Tesla."
+    },
+    {
+      "start": 3.96,
+      "end": 6.44,
+      "text": "Primeira vez que ele faz isso desde fevereiro de 2020."
+    },
+    {
+      "start": 6.7,
+      "end": 9.94,
+      "text": "O homem mais rico do mundo apostando o próprio dinheiro na própria empresa."
+    },
+    {
+      "start": 10.1,
+      "end": 12.58,
+      "text": "No dia seguinte, a ação subiu mais de 8%."
+    },
+    {
+      "start": 12.58,
+      "end": 13.94,
+      "text": "O mercado leu o recado na hora."
+    },
+    {
+      "start": 14.08,
+      "end": 17.36,
+      "text": "Quando o dono coloca dinheiro, alguma coisa está acontecendo lá dentro que a gente não está vendo."
+    },
+    {
+      "start": 17.48,
+      "end": 20.86,
+      "text": "O dono que não acompanha a própria operação de perto perde dinheiro todo mês sem saber."
+    }
+  ]
+}

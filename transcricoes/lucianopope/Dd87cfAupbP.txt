@@ -1,0 +1,11 @@
+[00:00:00.000 – 00:00:04.120] Em 2023, criminosos receberam mais de 1 bilhão de dólares em Hansonware.
+[00:00:04.120 – 00:00:09.200] O dado é da Norte e o custo médio de cada ataque bateu 4,91 milhões de dólares.
+[00:00:09.200 – 00:00:12.520] Você acha que sua empresa é pequena demais para entrar nessa conta, mas o alvo hoje
+[00:00:12.520 – 00:00:13.960] é qualquer servidor exposto.
+[00:00:13.960 – 00:00:17.560] Uma máquina física no cantinho do escritório, com backup que ninguém testa, é o convite
+[00:00:17.560 – 00:00:18.560] perfeito.
+[00:00:18.560 – 00:00:20.200] Quando o sistema é sequestrado, para tudo.
+[00:00:20.200 – 00:00:21.480] Folha, fechamento, cliente.
+[00:00:21.480 – 00:00:23.440] É por isso que o servidor da nuvem existe.
+[00:00:23.440 – 00:00:26.800] Backup duplo diário, sete cópias, banco isolado por empresa, vale conhecer antes
+[00:00:26.800 – 00:00:27.400] de precisar.

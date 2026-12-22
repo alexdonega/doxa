@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfF38ocjaUj.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.12,
+      "text": "O principal valor do evento para a gente é exatamente esse contato com os decisores."
+    },
+    {
+      "start": 6.12,
+      "end": 12.6,
+      "text": "Aqui o evento extremamente selecionado não só pelo valor de entrada, mas também pelo"
+    },
+    {
+      "start": 12.6,
+      "end": 16.68,
+      "text": "conteúdo que é dado na plenária e nas plenárias laterais."
+    },
+    {
+      "start": 16.68,
+      "end": 19.4,
+      "text": "Então aqui dificilmente vem supervisores."
+    },
+    {
+      "start": 19.4,
+      "end": 24.6,
+      "text": "Aqui é diretor, SEO, é uma coisa interessante que eu fico comendo com os colegas meus,"
+    },
+    {
+      "start": 24.6,
+      "end": 26.12,
+      "text": "que tem outras empresas de software."
+    },
+    {
+      "start": 26.12,
+      "end": 30.76,
+      "text": "Cara, no G4 é evento do CEO, por isso que a gente fala."
+    },
+    {
+      "start": 30.76,
+      "end": 38.28,
+      "text": "Nós somos o software do dono, o software do CEO, porque nos eventos do G4, 99% é o dono,"
+    },
+    {
+      "start": 38.28,
+      "end": 41.16,
+      "text": "é quem é assino do balanço, é quem está no contrato social."
+    }
+  ]
+}

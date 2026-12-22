@@ -1,0 +1,108 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeCD3uzx0jo.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "No longo prazo ou no perco?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "No longo prazo ou no perco?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Por que? Porque a maioria cansa, filho."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "A maioria é motivado."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "A maioria acredita na felicidade."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "A maioria faz só o que gosta."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Eu faço o que eu gosto,"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "o que eu não gosto, o que eu não quero,"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "o que eu não entendo, o que eu não sei fazer."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Se eu preciso,"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "eu faço."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "E faço com o mesmo tesão de sempre."
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Mesma determinação,"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "mesmo dedicação."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Não é dado ou não?"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Eu acredito."
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Ninguém precisa me apoiar."
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": "Ninguém precisa acreditar em mim."
+    },
+    {
+      "start": 36.0,
+      "end": 38.0,
+      "text": "Eu acredito no meu projeto."
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "Eu acredito no meu sonho."
+    }
+  ]
+}

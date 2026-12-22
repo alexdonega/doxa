@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgvS233BnQx.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Já imaginou morar em uma localização privilegiada em Sorocaba com tudo a poucos minutos da sua casa?"
+    },
+    {
+      "start": 6.0,
+      "end": 9.92,
+      "text": "Agora, quando o assunto é família, contamos com ótimas opções de colégios ao redor."
+    },
+    {
+      "start": 9.92,
+      "end": 13.64,
+      "text": "Colégio Irapuru, colégio C, Portal e muito mais opções."
+    },
+    {
+      "start": 13.64,
+      "end": 20.32,
+      "text": "Mas para quem gosta de gastronomia, contamos com Ladoc, Cocubambu, Forno 00 e muitas outras opções também."
+    },
+    {
+      "start": 20.32,
+      "end": 24.08,
+      "text": "No épico, estamos com duas excelentes opções de andares altos."
+    },
+    {
+      "start": 24.08,
+      "end": 30.36,
+      "text": "Um com 85 metros quadrados, sendo duas suíteis planejados em todos os ambientes,"
+    },
+    {
+      "start": 30.36,
+      "end": 35.48,
+      "text": "air-condicionado em todos os ambientes, para Andagurme e duas vagas de garagens."
+    },
+    {
+      "start": 35.48,
+      "end": 43.0,
+      "text": "E também temos uma opção de 109 metros quadrados, sendo três dormitórios, uma suíte, um banheiro social,"
+    },
+    {
+      "start": 43.0,
+      "end": 49.32,
+      "text": "um lavabo, móveis planejados em todos os ambientes, air-condicionado em todos os dormitórios"
+    },
+    {
+      "start": 49.32,
+      "end": 52.0,
+      "text": "e sala, mais duas vagas de garagem."
+    },
+    {
+      "start": 52.0,
+      "end": 56.8,
+      "text": "Entre em contato com a GAT para mais informações ou outras opções aqui no Campolim."
+    }
+  ]
+}

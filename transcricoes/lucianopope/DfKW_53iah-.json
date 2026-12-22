@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfKW_53iah-.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5,
+      "text": "Bom dia gente, estamos aqui no G4 Valley, o Ana, Raul e a gente está podendo participar desse evento"
+    },
+    {
+      "start": 6.5,
+      "end": 12.0,
+      "text": "sabendo de toda a produção da nossa equipe, porque nós temos Times Money, já recebi mensagem hoje"
+    },
+    {
+      "start": 12.0,
+      "end": 17.0,
+      "text": "no amanhã na idade, já recebi o relatório de ontem no e-mail e já sei que tudo está correndo bem."
+    },
+    {
+      "start": 17.0,
+      "end": 23.0,
+      "text": "Há quase um ano, os anos Times Money, nós já conseguimos ter já ganhos de eficiência com alguns colaboradores"
+    },
+    {
+      "start": 23.0,
+      "end": 29.0,
+      "text": "que chegaram próximo de 30%. Se você ainda não tem Times Money na sua empresa, o que você está fazendo?"
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "Você está jogando dinheiro fora."
+    }
+  ]
+}

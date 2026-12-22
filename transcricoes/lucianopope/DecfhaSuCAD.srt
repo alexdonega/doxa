@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,400
+Contratar mais gente não vai resolver o problema da sua empresa.
+
+2
+00:00:02,400 --> 00:00:05,520
+Em 2024, as horas trabalhadas no Brasil subiram 3%.
+
+3
+00:00:05,520 --> 00:00:07,560
+A produção subiu 3,1%.
+
+4
+00:00:07,560 --> 00:00:10,160
+A produtividade por hora cresceu 0,1%.
+
+5
+00:00:10,160 --> 00:00:14,160
+Isso quer dizer que colocar mais corpo na operação não aumenta o resultado, aumenta a folha.
+
+6
+00:00:14,160 --> 00:00:18,240
+Você está pagando 8 horas por dia e não sabe quantas dessas horas viram entrega de verdade.
+
+7
+00:00:18,240 --> 00:00:23,440
+Enquanto você acha que precisa de mais gente, o concorrente já descobriu quem da equipe dele produz 2 horas e cobra 8.

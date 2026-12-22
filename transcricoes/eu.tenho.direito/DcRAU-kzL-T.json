@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DcRAU-kzL-T.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.92,
+      "text": "Você perde 3 direitos toda vez que aceita a remarcação sem questionar."
+    },
+    {
+      "start": 3.92,
+      "end": 8.96,
+      "text": "Perde o reembolso imediato do valor pago, perde a passagem em outra companhia no mesmo dia"
+    },
+    {
+      "start": 8.96,
+      "end": 11.04,
+      "text": "e perde a indenização por transtorno."
+    },
+    {
+      "start": 11.04,
+      "end": 16.08,
+      "text": "O que a companhia não te conta é que a lei obriga eles a oferecerem as 3 opções,"
+    },
+    {
+      "start": 16.08,
+      "end": 18.36,
+      "text": "não só que é mais barata para a empresa."
+    },
+    {
+      "start": 18.36,
+      "end": 22.16,
+      "text": "A companhia aérea não conta seus direitos porque sabe que passageiro calado é lucro"
+    },
+    {
+      "start": 22.16,
+      "end": 22.76,
+      "text": "garantido."
+    }
+  ]
+}

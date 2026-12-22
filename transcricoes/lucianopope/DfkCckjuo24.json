@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfkCckjuo24.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.92,
+      "text": "A Casperks identificou 586 anúncios na Dark Web em 2024 com dados brasileiros à venda."
+    },
+    {
+      "start": 6.92,
+      "end": 9.84,
+      "text": "Serviços profissionais foram 12% desse bolo."
+    },
+    {
+      "start": 9.84,
+      "end": 10.88,
+      "text": "Pensa no seu escritório."
+    },
+    {
+      "start": 10.88,
+      "end": 15.72,
+      "text": "Planilha de cliente, declaração, folha, tudo dentro de uma torre embaixo da mesa."
+    },
+    {
+      "start": 15.72,
+      "end": 21.2,
+      "text": "Basta um e-mail errado clicado por um estagiário e o arquivo do seu melhor cliente está anunciado lá fora."
+    },
+    {
+      "start": 21.2,
+      "end": 22.8,
+      "text": "Você não vê, não controla."
+    },
+    {
+      "start": 22.8,
+      "end": 26.6,
+      "text": "Só descobre quando o cliente liga perguntando por que recebeu uma extorsão."
+    },
+    {
+      "start": 26.6,
+      "end": 30.04,
+      "text": "Seu servidor na nuvem existe para isso não ser mais problema seu."
+    }
+  ]
+}

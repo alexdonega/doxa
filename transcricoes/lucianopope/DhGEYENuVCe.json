@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DhGEYENuVCe.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.44,
+      "text": "Legendas pela comunidade de Amara.org"
+    }
+  ]
+}

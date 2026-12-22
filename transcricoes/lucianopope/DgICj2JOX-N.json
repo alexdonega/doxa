@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgICj2JOX-N.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Uma em cada quatro empresas brasileiras foi atacada no último ano."
+    },
+    {
+      "start": 4.0,
+      "end": 7.4,
+      "text": "Isso é dado do E7 Security Report de 2025."
+    },
+    {
+      "start": 7.4,
+      "end": 13.4,
+      "text": "E o pior, uma em cada cinco vítimas teve operação parada, contrato quebrado ou processo judicial."
+    },
+    {
+      "start": 13.4,
+      "end": 19.4,
+      "text": "Enquanto isso, 73% das empresas no Brasil não tem seguro nenhum para esse tipo de incidente."
+    },
+    {
+      "start": 19.4,
+      "end": 22.1,
+      "text": "O dono acha que não vai acontecer com ele, até acontecer."
+    },
+    {
+      "start": 22.1,
+      "end": 27.6,
+      "text": "Quem ainda guarda dado em computador no escritório, está apostando a empresa inteira num cara ou coroa."
+    }
+  ]
+}

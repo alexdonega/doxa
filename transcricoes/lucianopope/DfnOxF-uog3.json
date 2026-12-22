@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfnOxF-uog3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.34,
+      "text": "Tem um software que mostra exatamente quantas horas cada funcionário seu produziu hoje."
+    },
+    {
+      "start": 5.34,
+      "end": 6.54,
+      "text": "Chama Bossware."
+    },
+    {
+      "start": 6.54,
+      "end": 11.02,
+      "text": "Grava a tela, registra o que foi digitado e manda um relatório no seu WhatsApp com o"
+    },
+    {
+      "start": 11.02,
+      "end": 15.98,
+      "text": "valor em reais que você perdeu pagando 8 horas para quem entregou 2."
+    },
+    {
+      "start": 15.98,
+      "end": 18.98,
+      "text": "Mostra qual setor está sobrando gente e qual está faltando."
+    },
+    {
+      "start": 18.98,
+      "end": 20.46,
+      "text": "Seus concorrentes já usam."
+    },
+    {
+      "start": 20.46,
+      "end": 22.7,
+      "text": "Você ainda acha que confiança basta."
+    },
+    {
+      "start": 22.7,
+      "end": 26.78,
+      "text": "Enquanto você paga salário no escuro, tem dono tomando decisão com um dado na"
+    },
+    {
+      "start": 26.78,
+      "end": 27.06,
+      "text": "mão."
+    }
+  ]
+}

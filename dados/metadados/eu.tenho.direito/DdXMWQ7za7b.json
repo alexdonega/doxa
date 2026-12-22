@@ -1,0 +1,32 @@
+{
+  "profile": "eu.tenho.direito",
+  "code": "DdXMWQ7za7b",
+  "views_label": "11,2 mil",
+  "views_est": 11200,
+  "reel_url": "https://www.instagram.com/eu.tenho.direito/reel/DdXMWQ7za7b/",
+  "source": "grade Reels observada em 18/12/2026",
+  "position": 9,
+  "status": "baixado",
+  "id": "DdXMWQ7za7b",
+  "title": "Video by eu.tenho.direito",
+  "description": "Você está pagando por um seguro sem saber! #finanças #seguro #banco",
+  "timestamp": 1789592188,
+  "upload_date": "20260916",
+  "uploader": "Dr.Alexandre Pereira | Advogado do Consumidor",
+  "uploader_id": "54125472135",
+  "like_count": 12,
+  "comment_count": 1,
+  "webpage_url": "https://www.instagram.com/reel/DdXMWQ7za7b/",
+  "channel": "eu.tenho.direito",
+  "data_no_periodo": false,
+  "referencia_historica": false,
+  "controle": "baixado em 2026-12-22 como controle histórico sem 100 mil views (a coleta original só arquivava históricos de 100 mil+)",
+  "video_path": "videos/eu.tenho.direito/DdXMWQ7za7b.mp4",
+  "media": {
+    "duration_s": 27.6,
+    "width": 360,
+    "height": 640,
+    "audio": true,
+    "bytes": 1587520
+  }
+}

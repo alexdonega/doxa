@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:03,520
+Todo mundo acha que produtividade se resolve com mais treinamento e sistema novo.
+
+2
+00:00:03,520 --> 00:00:08,320
+Não resolve. Cursos, consultoria, troca de RP, tudo isso é ótimo, mas some no mesmo buraco.
+
+3
+00:00:08,320 --> 00:00:10,620
+Ninguém mediu onde o tempo da equipe realmente vaza.
+
+4
+00:00:10,620 --> 00:00:14,460
+Você melhora o processo no papel enquanto na prática 3 horas do dia continuam sumindo
+
+5
+00:00:14,460 --> 00:00:17,280
+em aba aberta, retrabalho e tarefa que ninguém precisava fazer.
+
+6
+00:00:17,280 --> 00:00:19,380
+Sem medir, você está decidindo no axismo.
+
+7
+00:00:19,380 --> 00:00:22,520
+O time's money troca o axismo pelo dado. É por isso que ele existe.

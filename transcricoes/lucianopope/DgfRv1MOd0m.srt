@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:05,440
+Um grupo criminoso diz ter levado 164 GB do hospital Albert Einstein.
+
+2
+00:00:05,900 --> 00:00:11,500
+Pronto-ário, CPF, dado clínico de paciente, tudo vazado sem criptografia nenhuma.
+
+3
+00:00:12,240 --> 00:00:16,940
+Se isso acontece no Einstein, que tem orçamento de hospital grande, imagina na sua empresa
+
+4
+00:00:16,940 --> 00:00:20,220
+que roda num servidor velho embaixo da mesa da recepcionista.
+
+5
+00:00:20,700 --> 00:00:23,980
+O dia que vazar, você descobre no WhatsApp dos seus clientes.
+
+6
+00:00:24,280 --> 00:00:24,960
+E aí já era.

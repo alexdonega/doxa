@@ -1,0 +1,98 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DexgTJ8ilc7.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.88,
+      "text": "Oi gente, hoje eu estou aqui no condomínio Vila do Bosque, um condomínio excelente aqui"
+    },
+    {
+      "start": 5.88,
+      "end": 7.8,
+      "text": "na zona oeste do Sorocaba."
+    },
+    {
+      "start": 7.8,
+      "end": 12.48,
+      "text": "Estou com uma casa que vale a pena vocês me acompanharem até o final do vídeo."
+    },
+    {
+      "start": 12.48,
+      "end": 15.32,
+      "text": "Melhor custo-benefício aqui da região."
+    },
+    {
+      "start": 15.32,
+      "end": 18.62,
+      "text": "Me acompanhe."
+    },
+    {
+      "start": 18.62,
+      "end": 20.9,
+      "text": "Sabe quanto essa casa?"
+    },
+    {
+      "start": 20.9,
+      "end": 27.58,
+      "text": "1.575.000 e o proprietário aceita a proposta."
+    },
+    {
+      "start": 27.58,
+      "end": 30.22,
+      "text": "Olha que graça."
+    },
+    {
+      "start": 30.22,
+      "end": 37.34,
+      "text": "É uma casa cozinha, já tem eleto doméstico, alavanderia integrada, o espaço gourmet e"
+    },
+    {
+      "start": 37.34,
+      "end": 41.74,
+      "text": "com esse spa aqui no fundo, nesse quintal."
+    },
+    {
+      "start": 41.74,
+      "end": 47.82,
+      "text": "Privacidade que é o que a gente sempre presa, vale muito a pena totalmente terria."
+    },
+    {
+      "start": 47.82,
+      "end": 50.1,
+      "text": "Acompanha até o final do vídeo."
+    },
+    {
+      "start": 50.1,
+      "end": 55.14,
+      "text": "A sala com o pé direito a alto, bem ampla, espaçosa, né?"
+    },
+    {
+      "start": 55.14,
+      "end": 61.74,
+      "text": "Com esse lavabo que está um charme, o banheiro social que atende esses dois quartos, todos"
+    },
+    {
+      "start": 61.74,
+      "end": 67.98,
+      "text": "com moldulados de muito, de muito bom gosto e muita qualidade."
+    },
+    {
+      "start": 67.98,
+      "end": 78.98,
+      "text": "E aqui nós temos essa suíte do casal com duas cubas e esse closet completamente privativo."
+    },
+    {
+      "start": 78.98,
+      "end": 81.86,
+      "text": "Nós temos também aqui o ar-condicionado."
+    },
+    {
+      "start": 81.86,
+      "end": 84.54,
+      "text": "Entre em contato para maiores informações."
+    }
+  ]
+}

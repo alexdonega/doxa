@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,760
+Tem um software que seu funcionário reza pra você nunca descobrir.
+
+2
+00:00:02,760 --> 00:00:06,920
+Ele grava a tela, registra tudo o que a pessoa digita e manda no seu WhatsApp um relatório
+
+3
+00:00:06,920 --> 00:00:10,160
+da IA mostrando quem produz 2 horas das 8 que você paga.
+
+4
+00:00:10,160 --> 00:00:11,920
+Mostra em reais o prejuízo do mês.
+
+5
+00:00:11,920 --> 00:00:14,400
+Mostra qual setor tá sobrando gente e qual tá afogado.
+
+6
+00:00:14,400 --> 00:00:18,120
+Em 2026 já são mais de 550 ferramentas assim no mercado.
+
+7
+00:00:18,120 --> 00:00:20,280
+Quem decide demissão no axismo demite o errado.
+
+8
+00:00:20,280 --> 00:00:20,840
+Sempre.

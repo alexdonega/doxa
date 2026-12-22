@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Det-RLGuCVH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "O funcionário mais caro da sua empresa não é o que ganha mais. É o que passa 8 horas online e produz 3."
+    },
+    {
+      "start": 4.8,
+      "end": 9.4,
+      "text": "Você olha para a folha e vê salário de 5 mil, mas ele custa 12 mil, porque o tempo ocioso dele"
+    },
+    {
+      "start": 9.4,
+      "end": 13.58,
+      "text": "trava o trabalho de mais 3 pessoas do time. A conta real de um funcionário não está no contra-cheque,"
+    },
+    {
+      "start": 13.58,
+      "end": 17.18,
+      "text": "está no que ele deixa de entregar. Quem acha que corta custo de emitindo está cortando pelo lugar errado."
+    }
+  ]
+}

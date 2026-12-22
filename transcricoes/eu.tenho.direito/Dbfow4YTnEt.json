@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/Dbfow4YTnEt.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.08,
+      "text": "Não deixe o plano de saúde fazer isso."
+    },
+    {
+      "start": 2.08,
+      "end": 3.08,
+      "text": "É ilegal."
+    },
+    {
+      "start": 3.08,
+      "end": 7.8,
+      "text": "Depois dos 59 anos, a operadora não pode aumentar a mensalidade por causa da idade."
+    },
+    {
+      "start": 7.8,
+      "end": 12.4,
+      "text": "O estatuto do idoso proíbe, mas elas fazem mesmo assim, porque sabem que a maioria vai"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "pagar calado."
+    },
+    {
+      "start": 13.4,
+      "end": 18.52,
+      "text": "Um reajuste de 40, 70, até 100% de um ano pro outro é abuso puro."
+    },
+    {
+      "start": 18.52,
+      "end": 22.72,
+      "text": "Quem tá pagando esse aumento tem direito de receber tudo em dobro dos últimos 5"
+    },
+    {
+      "start": 22.72,
+      "end": 25.64,
+      "text": "anos e ainda congelar a mensalidade no valor antigo."
+    },
+    {
+      "start": 25.64,
+      "end": 27.72,
+      "text": "Se você tá calado, tá financiando o abuso."
+    }
+  ]
+}

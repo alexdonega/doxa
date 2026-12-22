@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:05,640
+Setembro do ano passado, a Jaguar, uma das maiores montadoras do mundo, sofre um ataque
+
+2
+00:00:05,640 --> 00:00:06,640
+ráquiar.
+
+3
+00:00:06,640 --> 00:00:12,040
+Resultado, fábricas paradas por quase seis semanas, mil carros por dia deixando de sair
+
+4
+00:00:12,040 --> 00:00:16,440
+da linha, prejuízo de cerca de 50 milhões de libras por semana.
+
+5
+00:00:16,440 --> 00:00:20,600
+O governo britânico precisou entrar com uma garantia de empréstimo bilionária.
+
+6
+00:00:20,600 --> 00:00:25,080
+Agora pensa comigo, se uma gigante dessas para, o que acontece com o seu escritório
+
+7
+00:00:25,080 --> 00:00:26,080
+de contabilidade?
+
+8
+00:00:26,080 --> 00:00:31,280
+O servidor na nuvem, seus sistemas rodam na nuvem, com backup duplo todos os dias, sete
+
+9
+00:00:31,280 --> 00:00:35,560
+cópias redundantes e cópias imutáveis que nenhum vírus consegue apagar.
+
+10
+00:00:35,560 --> 00:00:39,360
+São mais de 15 anos sem deixar escritório de contabilidade na mão.
+
+11
+00:00:39,360 --> 00:00:42,680
+Servidor na nuvem, a maior nuvem contábil do Brasil.

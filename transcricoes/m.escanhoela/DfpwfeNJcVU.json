@@ -1,0 +1,118 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfpwfeNJcVU.mp4",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.12,
+      "text": "Oi, sejam muito bem-vindos aqui no Condomínio,"
+    },
+    {
+      "start": 3.12,
+      "end": 5.62,
+      "text": "Vilajo de Capri, aqui em Vatorantinho."
+    },
+    {
+      "start": 5.62,
+      "end": 8.28,
+      "text": "É um sobrado com três suítes."
+    },
+    {
+      "start": 8.28,
+      "end": 12.48,
+      "text": "E com essa sala super ampla, toda conjugada."
+    },
+    {
+      "start": 12.48,
+      "end": 14.88,
+      "text": "Nós temos aqui um lavabo."
+    },
+    {
+      "start": 14.88,
+      "end": 20.08,
+      "text": "E ali a sala com pé direito alto, uma altura de 6 metros."
+    },
+    {
+      "start": 20.08,
+      "end": 22.28,
+      "text": "Essa sala de TV."
+    },
+    {
+      "start": 22.28,
+      "end": 26.68,
+      "text": "E a cozinha aqui, integrada com os elétrons domésticos,"
+    },
+    {
+      "start": 26.68,
+      "end": 29.18,
+      "text": "cuquitópico, coifa, isso tudo fica."
+    },
+    {
+      "start": 29.68,
+      "end": 32.68,
+      "text": "E esse escritório para quem trabalha home office."
+    },
+    {
+      "start": 34.18,
+      "end": 39.18,
+      "text": "Temos aqui um quintal espaçoso preparado para a piscina."
+    },
+    {
+      "start": 40.18,
+      "end": 43.18,
+      "text": "E essa churrasqueira para quem gosta de um churrasco."
+    },
+    {
+      "start": 43.18,
+      "end": 46.98,
+      "text": "E agora eu vou mostrar para vocês a parte de cima"
+    },
+    {
+      "start": 46.98,
+      "end": 50.18,
+      "text": "que nós temos as três suítes, eu vou mostrar o quarto do casal."
+    },
+    {
+      "start": 50.18,
+      "end": 54.68,
+      "text": "E nós temos aqui na parte superior três suítes."
+    },
+    {
+      "start": 55.18,
+      "end": 58.18,
+      "text": "E eu vou mostrar para vocês a suíte principal"
+    },
+    {
+      "start": 58.18,
+      "end": 61.68,
+      "text": "que tem esse closet com esse banheiro bem amplo."
+    },
+    {
+      "start": 62.68,
+      "end": 64.68,
+      "text": "E essa já cuze aqui."
+    },
+    {
+      "start": 67.02,
+      "end": 71.02,
+      "text": "Agora vou mostrar aqui o quarto que é diferente,"
+    },
+    {
+      "start": 71.02,
+      "end": 74.02,
+      "text": "e tem essa varanda gostosa aqui, essa sacada."
+    },
+    {
+      "start": 74.02,
+      "end": 84.34,
+      "text": "E se você gostou, entre em contato com a gente"
+    },
+    {
+      "start": 84.34,
+      "end": 86.34,
+      "text": "para maiores informações."
+    }
+  ]
+}

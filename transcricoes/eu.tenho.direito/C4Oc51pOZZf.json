@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/C4Oc51pOZZf.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.04,
+      "text": "Bom dia, vim fazer a expressão no seu medidor."
+    },
+    {
+      "start": 2.4,
+      "end": 6.58,
+      "text": "É, mas eu não recebi a notificação pré-vim formando um dia e a hora que você viria fazer"
+    },
+    {
+      "start": 6.58,
+      "end": 7.76,
+      "text": "a expressão aqui na minha casa."
+    },
+    {
+      "start": 8.14,
+      "end": 10.04,
+      "text": "Não é preciso, tem uma ordem de serviço."
+    },
+    {
+      "start": 10.38,
+      "end": 17.14,
+      "text": "Negativo, aqui no estado do Amazonas tem a lei 5.797 de 2022 e discas concessionárias"
+    },
+    {
+      "start": 17.14,
+      "end": 22.16,
+      "text": "de energia e água devem formar o consumidor condomínio o 10 dias de antecedência, o"
+    },
+    {
+      "start": 22.16,
+      "end": 24.18,
+      "text": "dia e a hora de fazer a expressão."
+    },
+    {
+      "start": 24.46,
+      "end": 26.3,
+      "text": "Agora, vocês podem ir embora, tá?"
+    },
+    {
+      "start": 26.66,
+      "end": 27.82,
+      "text": "É verdade, se eu tenho razão."
+    },
+    {
+      "start": 27.82,
+      "end": 30.6,
+      "text": "Bom, agora, ninguém sabe disso, como é que você já sabia?"
+    },
+    {
+      "start": 31.18,
+      "end": 34.06,
+      "text": "Fácil, eu já sei governos advogados no Instagram, segue lá."
+    }
+  ]
+}

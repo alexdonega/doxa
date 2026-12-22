@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,560
+Você confiaria o concerto do celular numa padaria, numa farmácia?
+
+2
+00:00:04,560 --> 00:00:06,560
+Software House e faz software.
+
+3
+00:00:06,560 --> 00:00:10,000
+Confia os seus dados a quem realmente entende o moving.
+
+4
+00:00:10,000 --> 00:00:11,000
+Vem pro servidor da moving.

@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DexHCifPkK4.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.28,
+      "text": "Eu vejo que a pessoa quando ela vai fechar o imóvel, alguns, é falar, eu vou juntar mais um dinheiro de entrada"
+    },
+    {
+      "start": 5.28,
+      "end": 9.64,
+      "text": "ou vou esperar mais um pouco baixar a taxa, acaba se tornando um pouco de ilusão."
+    },
+    {
+      "start": 9.64,
+      "end": 12.84,
+      "text": "Que além de ele perder o imóvel, porque se ele não compra aquele imóvel, vem outro compro."
+    },
+    {
+      "start": 12.84,
+      "end": 14.72,
+      "text": "Acontece demais, eu vejo demais isso."
+    },
+    {
+      "start": 14.72,
+      "end": 16.56,
+      "text": "Ah não, vou esperar, ele perde aquele imóvel."
+    },
+    {
+      "start": 16.56,
+      "end": 21.72,
+      "text": "A mudança da mercada é o seguinte, ele vai esperar baixar a taxa, automaticamente o imóvel também sobe o valor."
+    },
+    {
+      "start": 21.72,
+      "end": 23.72,
+      "text": "Então a matemática não vai bater nunca."
+    },
+    {
+      "start": 23.72,
+      "end": 25.32,
+      "text": "Então a oportunidade tem que ser aquele momento."
+    },
+    {
+      "start": 25.32,
+      "end": 29.16,
+      "text": "Quando ela tem uma aprovação, ela tem que aproveitar essa aprovação de crédito dela."
+    },
+    {
+      "start": 29.16,
+      "end": 32.96,
+      "text": "Porque além de ela ter a taxa, naquele momento ela vai também ter o valor abaixo."
+    },
+    {
+      "start": 32.96,
+      "end": 36.6,
+      "text": "Porque a média anual de valorização dos imóvel são de 7%"
+    },
+    {
+      "start": 36.6,
+      "end": 38.44,
+      "text": "e essa média não é feita por ano."
+    },
+    {
+      "start": 38.44,
+      "end": 41.8,
+      "text": "Ela é feita cada vez que os bancos mexem com as taxas."
+    }
+  ]
+}

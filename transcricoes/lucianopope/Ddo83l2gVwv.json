@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Ddo83l2gVwv.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "O funcionário foi demitido agora."
+    },
+    {
+      "start": 2.24,
+      "end": 5.28,
+      "text": "Eu não quero que ele tenha acesso a mais nada na empresa."
+    },
+    {
+      "start": 5.28,
+      "end": 6.56,
+      "text": "Time's Money faz isso pra você."
+    },
+    {
+      "start": 6.56,
+      "end": 9.48,
+      "text": "Você vai lá e configura o Logoff forçado."
+    },
+    {
+      "start": 9.48,
+      "end": 11.44,
+      "text": "Naquele momento você configurou a hora."
+    },
+    {
+      "start": 11.44,
+      "end": 14.92,
+      "text": "O software sozinho fecha o Windows desse funcionário."
+    },
+    {
+      "start": 14.92,
+      "end": 16.6,
+      "text": "Ele não consegue acessar mais nada."
+    },
+    {
+      "start": 16.6,
+      "end": 18.08,
+      "text": "Quer conhecer um pouco mais o Time's Money?"
+    },
+    {
+      "start": 18.08,
+      "end": 21.32,
+      "text": "Único software que não deixa o seu funcionário"
+    },
+    {
+      "start": 21.32,
+      "end": 24.36,
+      "text": "que acabou de se demitido acessar qualquer informação do seu negócio?"
+    },
+    {
+      "start": 24.36,
+      "end": 25.28,
+      "text": "O que que ele sabe a mais?"
+    },
+    {
+      "start": 25.28,
+      "end": 26.88,
+      "text": "Embarque a emoção com o meu time."
+    }
+  ]
+}

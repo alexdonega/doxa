@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdpAu_VBfe5.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.44,
+      "text": "Outra parte importante da sucessão é a parte de lidar com a parte familiar em si, que é um grande desafio lidar com pensamento,"
+    },
+    {
+      "start": 6.44,
+      "end": 13.78,
+      "text": "com forma de agir. São pensamentos por mais de mesma criação divergentes por serem pessoas direcionais diferentes, terem vividos coisas diferentes,"
+    },
+    {
+      "start": 13.78,
+      "end": 20.48,
+      "text": "terem passado por processos de aprender realmente diferente. Então são todos os desafios que a gente tem no mercado de sucessão"
+    },
+    {
+      "start": 20.48,
+      "end": 24.88,
+      "text": "e tanto no mercado empresarial em si conseguir trazer esse desafio e sucesso realmente."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DdE2e7NpmCl.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.76,
+      "text": "Móvel jogado no lixo vale 80 mil euros lá fora, tem antiquário em Paris, pagando o brasileiro"
+    },
+    {
+      "start": 5.76,
+      "end": 9.86,
+      "text": "pra garimpar caçando em Brasília, uma cadeira de jacarandá que o vizinho jogou fora a semana"
+    },
+    {
+      "start": 9.86,
+      "end": 13.84,
+      "text": "passada, do outro lado do mundo está numa vitrine chique, custando o preço de um apartamento."
+    },
+    {
+      "start": 13.92,
+      "end": 17.42,
+      "text": "E o pior, quem jogou fora achou que estava fazendo faxinho, enquanto você paga pra"
+    },
+    {
+      "start": 17.42,
+      "end": 20.96,
+      "text": "levar em um móvel velho da sua casa, tem europeu ficando rico em que o brasileiro"
+    },
+    {
+      "start": 20.96,
+      "end": 21.82,
+      "text": "não sabe enxergar."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgKid9ou2RR.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "85% dos líderes não confiam no próprio time."
+    },
+    {
+      "start": 4.24,
+      "end": 5.24,
+      "text": "Isso tem nome."
+    },
+    {
+      "start": 5.24,
+      "end": 9.88,
+      "text": "A Microsoft batizou em 2022 para a nóia da produtividade."
+    },
+    {
+      "start": 9.88,
+      "end": 14.64,
+      "text": "Ouviram mais de 20 mil profissionais em 11 países para chegar nesse número."
+    },
+    {
+      "start": 14.64,
+      "end": 18.92,
+      "text": "85% dos chefes olham para o time e desconfiam."
+    },
+    {
+      "start": 18.92,
+      "end": 23.6,
+      "text": "E o pior, continuam pagando o salário cheio para uma desconfiança que nunca vira"
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "resposta."
+    },
+    {
+      "start": 24.6,
+      "end": 28.76,
+      "text": "Desconfiar sem medir é a forma mais cara de administrar uma empresa."
+    }
+  ]
+}

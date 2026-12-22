@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgIqucBupzT.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.62,
+      "text": "Quadro de funcionário do mês na parede não motiva ninguém."
+    },
+    {
+      "start": 3.62,
+      "end": 10.6,
+      "text": "Um estudo de 2016 acompanhou 276 trabalhadores de uma lavanderia por 21 meses."
+    },
+    {
+      "start": 10.6,
+      "end": 17.28,
+      "text": "Depois que criaram o prêmio mensal de aciduidade, a produtividade da planta caiu 1,4%."
+    },
+    {
+      "start": 17.28,
+      "end": 22.02,
+      "text": "O cara que já entregava ficou puto de ver o colega que fazia o mínimo levando o troféu"
+    },
+    {
+      "start": 22.02,
+      "end": 23.76,
+      "text": "e parou de se esforçar."
+    },
+    {
+      "start": 23.76,
+      "end": 27.72,
+      "text": "Prêmio de parede não mede entrega, mede quem apareceu."
+    },
+    {
+      "start": 27.72,
+      "end": 30.8,
+      "text": "E quem entrega de verdade, tá calado vendo isso."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,280
+Você acha que tem backup porque o HD está ali do lado?
+
+2
+00:00:02,280 --> 00:00:06,520
+Só que 89% das empresas atingidas por hackers em 2025
+
+3
+00:00:06,520 --> 00:00:10,800
+descobriram tarde demais que o repositório de backup foi atacado junto com o servidor.
+
+4
+00:00:10,800 --> 00:00:14,720
+O criminoso entra, criptografa o sistema e apaga a cópia no mesmo movimento.
+
+5
+00:00:14,720 --> 00:00:17,520
+Aquele HD do lado do servidor não é plano B, é o mesmo alvo.
+
+6
+00:00:17,520 --> 00:00:22,320
+O servidor na nuvem resolve isso com backup duplo, sete cópias redundantes e imutabilidade del.
+
+7
+00:00:22,320 --> 00:00:24,560
+Se faz sentido para sua operação, vale conhecer.

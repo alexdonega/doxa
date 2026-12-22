@@ -1,0 +1,11 @@
+{
+  "profile": "eu.tenho.direito",
+  "code": "DKA6WOfyBYy",
+  "views_label": "8.106",
+  "views_est": 8106,
+  "reel_url": "https://www.instagram.com/eu.tenho.direito/reel/DKA6WOfyBYy/",
+  "source": "grade Reels observada em 18/12/2026",
+  "position": 35,
+  "status": "erro",
+  "erro": "ERROR: [Instagram] DKA6WOfyBYy: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  [URL omitida]  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  [URL omitida] ,"
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DewpkImu9_V.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "O servidor dentro da empresa não é mais seguro que a nuvem."
+    },
+    {
+      "start": 3.6,
+      "end": 6.22,
+      "text": "Esse é o maior engano do dono de negócio brasileiro."
+    },
+    {
+      "start": 6.22,
+      "end": 12.0,
+      "text": "Em julho de 2025, uma falha no SharePoint da Microsoft deixou mais de 10 mil organizações"
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "text": "expostas e os hackers tentaram entrar em servidores aqui no Brasil também."
+    },
+    {
+      "start": 16.0,
+      "end": 19.68,
+      "text": "Em alguns sistemas roubaram usuários, senha, código, Tolkien."
+    },
+    {
+      "start": 19.68,
+      "end": 24.3,
+      "text": "O computador trancado na sua sala não protege de nada se o software que roda nele tem"
+    },
+    {
+      "start": 24.3,
+      "end": 25.3,
+      "text": "brecha."
+    },
+    {
+      "start": 25.3,
+      "end": 29.0,
+      "text": "Quem acha que servidor local é mais seguro está defendendo que vai quebrar a empresa."
+    }
+  ]
+}

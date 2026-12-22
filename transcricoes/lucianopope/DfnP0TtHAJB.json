@@ -1,0 +1,93 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfnP0TtHAJB.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Seu time trabalha 8 horas por dia."
+    },
+    {
+      "start": 2.4,
+      "end": 4.8,
+      "text": "Mas quantas dessas horas viram resultado?"
+    },
+    {
+      "start": 4.8,
+      "end": 9.52,
+      "text": "Só 23% dos profissionais no mundo estão realmente engajados no trabalho."
+    },
+    {
+      "start": 9.52,
+      "end": 11.2,
+      "text": "Os outros fazem o mínimo."
+    },
+    {
+      "start": 11.2,
+      "end": 13.12,
+      "text": "Estão lá, mas não produzem."
+    },
+    {
+      "start": 13.12,
+      "end": 15.52,
+      "text": "Aí veio o home-office e surpreendeu."
+    },
+    {
+      "start": 15.52,
+      "end": 19.48,
+      "text": "Num estudo de Stanford, quem trabalhou de casa rendeu 13% a mais."
+    },
+    {
+      "start": 19.48,
+      "end": 22.32,
+      "text": "Menos trânsito, mais foco, mais disposição."
+    },
+    {
+      "start": 22.32,
+      "end": 23.72,
+      "text": "Mas tem um porém."
+    },
+    {
+      "start": 23.72,
+      "end": 27.2,
+      "text": "87% dos funcionários dizem que estão produzindo."
+    },
+    {
+      "start": 27.2,
+      "end": 30.64,
+      "text": "E 85% dos líderes dizem que não têm certeza."
+    },
+    {
+      "start": 30.64,
+      "end": 32.96,
+      "text": "Um acha uma coisa, o outro acha outra."
+    },
+    {
+      "start": 32.96,
+      "end": 34.72,
+      "text": "Monitorar não é vigiar."
+    },
+    {
+      "start": 34.72,
+      "end": 35.76,
+      "text": "É enxergar."
+    },
+    {
+      "start": 35.76,
+      "end": 39.16,
+      "text": "Horas ativas, foco, entregas, endados."
+    },
+    {
+      "start": 39.16,
+      "end": 43.84,
+      "text": "Com o time's money, você vê a produtividade real do seu time, em casa ou no escritório."
+    },
+    {
+      "start": 43.84,
+      "end": 45.84,
+      "text": "Porque produtividade não é achismo."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfFtUaCpnQN.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.58,
+      "text": "Essa é uma alternativa às casas de alto padrão na região do altos do Campolim próximo ao Shopping Boatemi."
+    },
+    {
+      "start": 5.58,
+      "end": 13.52,
+      "text": "Um duplex de 272 metros quadrados com uma varanda gourmet muito espaçosa."
+    },
+    {
+      "start": 13.52,
+      "end": 24.74,
+      "text": "Área de living, ampla. Cozinha a próxima área de living."
+    },
+    {
+      "start": 26.24,
+      "end": 34.04,
+      "text": "Descendo para a área íntima do duplex, nós contamos com ótimo hold-entrada, duas salas íntimas e quatro suíte."
+    },
+    {
+      "start": 35.0,
+      "end": 51.92,
+      "text": "Aonde as suíte têm acesso, a varanda. Todos os dormitórios são com planejados toda a skin e essa é nossa suíte master."
+    },
+    {
+      "start": 51.92,
+      "end": 58.52,
+      "text": "Se procura alternativas para casas de alto padrão no Campolim, entre em contato."
+    }
+  ]
+}

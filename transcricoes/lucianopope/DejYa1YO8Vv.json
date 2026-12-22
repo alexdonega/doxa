@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DejYa1YO8Vv.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Monitorar o time não é desconfiança, é respeito com quem produz de verdade."
+    },
+    {
+      "start": 3.4,
+      "end": 6.08,
+      "text": "Todo gestor acha que acompanhar o funcionário vai desmotivar."
+    },
+    {
+      "start": 6.08,
+      "end": 6.76,
+      "text": "É o oposto."
+    },
+    {
+      "start": 6.76,
+      "end": 8.6,
+      "text": "Quem rende 8 horas quer que você veja."
+    },
+    {
+      "start": 8.6,
+      "end": 10.8,
+      "text": "Quem rende 2 é que torce pra você nunca olhar."
+    },
+    {
+      "start": 10.8,
+      "end": 12.68,
+      "text": "Sem medir, você paga o mesmo pros dois."
+    },
+    {
+      "start": 12.68,
+      "end": 14.4,
+      "text": "E pune o bom pagando o preguiçoso."
+    },
+    {
+      "start": 14.4,
+      "end": 16.8,
+      "text": "Empresa que trata a todo mundo igual sem saber quem produz"
+    },
+    {
+      "start": 16.8,
+      "end": 18.88,
+      "text": "tá matando o melhor funcionário de dentro pra fora."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfE0BRtu4Ru.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.34,
+      "text": "E aí galera, onde nós estamos aqui hoje, 7 horas da manhã, não vim assistir ao futuro,"
+    },
+    {
+      "start": 6.34,
+      "end": 8.28,
+      "text": "vim construir o futuro."
+    },
+    {
+      "start": 8.28,
+      "end": 16.8,
+      "text": "Olha lá, G4 vale uma maior evento de CEO's da América Latina, Times Money, patrocinador"
+    },
+    {
+      "start": 16.8,
+      "end": 26.8,
+      "text": "Diamante junto com a AWS, junto com Opus Tech, o Mamba, patrocinador Diamante,"
+    },
+    {
+      "start": 26.8,
+      "end": 37.8,
+      "text": "Times Money, presente de Deus para nós, V4 vale 16 mil CEO's juntos para mudar o Brasil."
+    }
+  ]
+}

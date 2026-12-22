@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dfz_1CPO2Dr.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Funcionário quieto não é funcionário feliz, é funcionário indo embora."
+    },
+    {
+      "start": 4.2,
+      "end": 5.32,
+      "text": "A gente aprendeu errado."
+    },
+    {
+      "start": 5.32,
+      "end": 8.96,
+      "text": "Quem não reclama está satisfeito, quem não dá trabalho está bem, mentira."
+    },
+    {
+      "start": 8.96,
+      "end": 13.6,
+      "text": "O bom funcionário fica quieto porque já entendeu o jogo, você só reage a barulho."
+    },
+    {
+      "start": 13.6,
+      "end": 18.48,
+      "text": "Ele vê o colega produzindo duas horas por dia das 8, danhando o mesmo salário tomando"
+    },
+    {
+      "start": 18.48,
+      "end": 19.48,
+      "text": "sua atenção."
+    },
+    {
+      "start": 19.48,
+      "end": 20.96,
+      "text": "Ele não vai brigar por isso, ele vai embora."
+    },
+    {
+      "start": 20.96,
+      "end": 25.32,
+      "text": "Silêncio do bom funcionário é a reunião de denição que já começou e você"
+    },
+    {
+      "start": 25.32,
+      "end": 26.32,
+      "text": "não foi convidado."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdoqnQ6AVvi.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.36,
+      "text": "Conarec, maior evento de atendimento ao cliente da América Latina, quase 16 mil pessoas aqui"
+    },
+    {
+      "start": 6.36,
+      "end": 10.12,
+      "text": "agora, o Transamérica para tratar de atendimento ao cliente."
+    },
+    {
+      "start": 10.12,
+      "end": 16.04,
+      "text": "E Times Money presente mais uma vez, porque sem Times Money não tem como garantir a excelência"
+    },
+    {
+      "start": 16.04,
+      "end": 17.04,
+      "text": "do atendimento ao cliente."
+    },
+    {
+      "start": 17.04,
+      "end": 20.0,
+      "text": "Porque é o único software que grava as telas, entrega para o IA."
+    },
+    {
+      "start": 20.0,
+      "end": 23.64,
+      "text": "E a IA no final do dia disse se seu time foi produtivo, que não foi produtivo."
+    },
+    {
+      "start": 23.64,
+      "end": 28.16,
+      "text": "A IA analisa se seu time está sendo educado ou não está sendo educado com os clientes."
+    },
+    {
+      "start": 28.16,
+      "end": 29.76,
+      "text": "Quer conhecer um pouco mais do Times Money?"
+    },
+    {
+      "start": 29.76,
+      "end": 32.34,
+      "text": "Fique aqui Sam Ballais e Mark vai demonstrar seu connosso time."
+    }
+  ]
+}

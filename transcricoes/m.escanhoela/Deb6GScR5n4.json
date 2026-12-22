@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Deb6GScR5n4.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.88,
+      "text": "Oi, pra você que procura aquela casa prática, ideal, com três suítes."
+    },
+    {
+      "start": 4.88,
+      "end": 6.16,
+      "text": "Totalmente clean."
+    },
+    {
+      "start": 6.16,
+      "end": 9.72,
+      "text": "Você acabou de encontrar aqui no Alpavílio um Novos Planado."
+    }
+  ]
+}

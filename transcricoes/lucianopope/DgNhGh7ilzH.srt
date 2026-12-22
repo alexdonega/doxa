@@ -1,0 +1,47 @@
+1
+00:00:00,270 --> 00:00:04,510
+Dois empresários, mesma empresa, só um joga com dados.
+
+2
+00:00:04,510 --> 00:00:06,290
+Fase 1, quem entrega?
+
+3
+00:00:06,290 --> 00:00:09,830
+Um mede o time pelo que vê, o outro pelo que a entregue.
+
+4
+00:00:09,830 --> 00:00:11,550
+Fase 2, a equipe.
+
+5
+00:00:11,550 --> 00:00:15,550
+Um acha que o time está produtivo, o outro sabe onde está o gargalo.
+
+6
+00:00:15,550 --> 00:00:17,370
+Fase 3, a campanha.
+
+7
+00:00:17,370 --> 00:00:20,790
+Um gasta pra todo lado, o outro mirem quem compra.
+
+8
+00:00:20,790 --> 00:00:23,350
+No fim do ano, o placar não perdoa.
+
+9
+00:00:23,350 --> 00:00:24,350
+E a boa notícia?
+
+10
+00:00:24,350 --> 00:00:25,990
+Dá pra trocar de controle.
+
+11
+00:00:26,030 --> 00:00:27,710
+A produtividade não é axismo.
+
+12
+00:00:27,710 --> 00:00:28,830
+Time is money.

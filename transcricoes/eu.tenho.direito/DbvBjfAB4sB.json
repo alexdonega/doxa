@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DbvBjfAB4sB.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.92,
+      "text": "Banco te devolve em dobro tudo o que o golpista gastou."
+    },
+    {
+      "start": 2.92,
+      "end": 7.96,
+      "text": "Cartão clonado, sem a digitada, o banco diz que a culpa é sua e se recusa a estornar."
+    },
+    {
+      "start": 7.96,
+      "end": 9.52,
+      "text": "Só que o STJ já decidiu."
+    },
+    {
+      "start": 9.52,
+      "end": 11.64,
+      "text": "A responsabilidade é do banco, sempre."
+    },
+    {
+      "start": 11.64,
+      "end": 16.44,
+      "text": "Todo valor gasto pelo golpista volta em dobro pro seu bolso, mais 10 mil reais de dano"
+    },
+    {
+      "start": 16.44,
+      "end": 18.52,
+      "text": "moral em até 90 dias."
+    },
+    {
+      "start": 18.52,
+      "end": 21.92,
+      "text": "Quem aceita o não do gerente está literalmente dando dinheiro pro banco."
+    },
+    {
+      "start": 21.92,
+      "end": 24.6,
+      "text": "A justiça já tá do seu lado, só falta você usar."
+    }
+  ]
+}

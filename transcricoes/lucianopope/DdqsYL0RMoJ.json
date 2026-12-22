@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdqsYL0RMoJ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "78% das empresas do mundo já monitoram o funcionário."
+    },
+    {
+      "start": 3.24,
+      "end": 5.52,
+      "text": "O dono brasileiro ainda paga salário no axismo."
+    },
+    {
+      "start": 5.52,
+      "end": 9.84,
+      "text": "Enquanto isso, tem software que grava a tela do time, registra o que digita e manda um relatório"
+    },
+    {
+      "start": 9.84,
+      "end": 12.88,
+      "text": "no seu WhatsApp, mostrando quem produziu das 8 horas que você pagou."
+    },
+    {
+      "start": 12.88,
+      "end": 16.2,
+      "text": "E ainda calcula em reais quanto você perdeu no mês passado com gente parado."
+    },
+    {
+      "start": 16.2,
+      "end": 20.16,
+      "text": "Continuar decidindo no sentimento em 2026 não é gestão humano, é prejuízo escolhido."
+    }
+  ]
+}

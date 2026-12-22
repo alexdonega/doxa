@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DdKUCcQT5rl.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.34,
+      "text": "A maioria das pessoas perde essa endenização por um motivo bobo."
+    },
+    {
+      "start": 3.34,
+      "end": 5.26,
+      "text": "Joga o alimento no lixo com raiva."
+    },
+    {
+      "start": 5.26,
+      "end": 9.76,
+      "text": "O STJ é claro, encontrou o corpo estranho no alimento mesmo sem passar mal, você tem"
+    },
+    {
+      "start": 9.76,
+      "end": 10.76,
+      "text": "direito."
+    },
+    {
+      "start": 10.76,
+      "end": 11.88,
+      "text": "Mas sem prova, o caso morre."
+    },
+    {
+      "start": 11.88,
+      "end": 16.24,
+      "text": "Você precisa do produto, da embalagem, da nota fiscal, de foto e de vídeo."
+    },
+    {
+      "start": 16.24,
+      "end": 17.52,
+      "text": "Se possível, testemunha."
+    },
+    {
+      "start": 17.52,
+      "end": 20.72,
+      "text": "Empresa grande conta com seu desconhecimento pra não pagar nada."
+    },
+    {
+      "start": 20.72,
+      "end": 22.4,
+      "text": "E na maioria das vezes funciona."
+    }
+  ]
+}

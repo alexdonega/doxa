@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdtzA0qOxZf.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.12,
+      "text": "Você acha que Bossware é sinônimo de controle?"
+    },
+    {
+      "start": 2.12,
+      "end": 4.32,
+      "text": "O estudo de 2026 mostra o contrário."
+    },
+    {
+      "start": 4.32,
+      "end": 8.72,
+      "text": "Nove de nove plataformas mandando dados do seu time para Facebook, Google, Microsoft."
+    },
+    {
+      "start": 8.72,
+      "end": 10.44,
+      "text": "Quem está no controle é o terceiro que recebe."
+    },
+    {
+      "start": 10.44,
+      "end": 13.36,
+      "text": "Você virou o fornecedor de dado deles e ainda paga mensalidade para isso."
+    },
+    {
+      "start": 13.36,
+      "end": 16.08,
+      "text": "Medir a equipe não precisa custar a sua operação exposta."
+    },
+    {
+      "start": 16.08,
+      "end": 17.68,
+      "text": "O client balance vai por outro caminho."
+    },
+    {
+      "start": 17.68,
+      "end": 21.64,
+      "text": "Cruza hora, custo e honorário para te mostrar cliente a cliente que ainda lucra e que ainda prejuízo."
+    },
+    {
+      "start": 21.64,
+      "end": 23.0,
+      "text": "Dado seu, decisão sua."
+    }
+  ]
+}

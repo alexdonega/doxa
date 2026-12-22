@@ -1,0 +1,1300 @@
+Total: 318 links. Janela 20260920–20261218.
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+001 @m.escanhoela/DTTNGY7jkiO: baixado 20260109
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+002 @m.escanhoela/DTdvaqvErM2: baixado 20260113
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+003 @eu.tenho.direito/DbtTan-zxD6: baixado 20260806
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+004 @lucianopope/Dgph2DpOno8: baixado 20261207
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+005 @lucianopope/DgfRv1MOd0m: baixado 20261203
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+006 @m.escanhoela/DTiwADXkrgL: baixado 20260115
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+007 @eu.tenho.direito/Deuf6rZTXhW: baixado 20261020
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+008 @m.escanhoela/DgQT45tP_Fd: baixado 20261127
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+009 @eu.tenho.direito/Dd1BmX3zy7k: baixado 20260928
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+010 @_gusttavoleal/DdzvuDAuxYA: baixado 20260927
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+011 @m.escanhoela/Df5NSf9Plnk: baixado 20261118
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+012 @_gusttavoleal/DdE2e7NpmCl: baixado 20260909
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+013 @lucianopope/DekJc7IO3Mn: baixado 20261016
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+014 @lucianopope/Ddta9jfNFr9: baixado 20260925
+015 @_gusttavoleal/DTXqLf5jkK2: fora_da_janela 20260111
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+016 @lucianopope/DhGEYENuVCe: baixado 20261218
+017 @_gusttavoleal/DRo-uh1DvwL: fora_da_janela 20251129
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+018 @eu.tenho.direito/C4Oc51pOZZf: baixado 20240307
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+019 @lucianopope/Dgss7ekgKoj: baixado 20261208
+020 @_gusttavoleal/DEN6bOwJc7Y: fora_da_janela 20241230
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+021 @eu.tenho.direito/C1Zk0NtLWii: baixado 20231228
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+022 @_gusttavoleal/Dg7UCxMRRVM: baixado 20261214
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+023 @eu.tenho.direito/Dgvy7Cjzohu: baixado 20261209
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+024 @m.escanhoela/DhBTjjuPZIh: baixado 20261216
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+025 @m.escanhoela/Dg8J5NIPa9f: baixado 20261214
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+026 @_gusttavoleal/Dgm8JvYRpEv: baixado 20261206
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+027 @lucianopope/DgfLga4u_B7: baixado 20261203
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+028 @eu.tenho.direito/DesdHuoTJcj: baixado 20261019
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+029 @_gusttavoleal/DglzL3NR98t: baixado 20261206
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+030 @m.escanhoela/Dg0bjlEPedw: baixado 20261211
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+031 @_gusttavoleal/Dglv0r8RHpv: baixado 20261206
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+032 @lucianopope/DgdhSrEp4Yu: baixado 20261202
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+033 @m.escanhoela/DgvS233BnQx: baixado 20261209
+034 @eu.tenho.direito/DdbYe4BAvX9: fora_da_janela 20260918
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+035 @lucianopope/DgdPVkdO9To: baixado 20261202
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+036 @_gusttavoleal/DgVMRP1xYog: baixado 20261129
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+037 @m.escanhoela/DgvR55KvcNU: baixado 20261209
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+038 @lucianopope/DgcyBAYOOFH: baixado 20261202
+039 @eu.tenho.direito/DdXMWQ7za7b: fora_da_janela 20260916
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+040 @_gusttavoleal/Df-z9t5BBa9: baixado 20261120
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+041 @m.escanhoela/DgqIZC3vrfl: baixado 20261207
+042 @eu.tenho.direito/DdW-CzGz4Ws: fora_da_janela 20260916
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+043 @lucianopope/DgchqDjuziZ: baixado 20261202
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+044 @_gusttavoleal/Df3VQ8thE1r: baixado 20261118
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+045 @lucianopope/DgaoMtBBz8B: baixado 20261201
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+046 @m.escanhoela/DgiaB14PvFO: baixado 20261204
+047 @eu.tenho.direito/DdKUCcQT5rl: fora_da_janela 20260911
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+048 @m.escanhoela/DgdQXPZvKdC: baixado 20261202
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+049 @_gusttavoleal/DfuaP6HRosy: baixado 20261114
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+050 @lucianopope/Dgakv4JOOjj: baixado 20261201
+051 @eu.tenho.direito/Dc4XbAzThbF: fora_da_janela 20260904
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+052 @_gusttavoleal/DenivB_uFKo: baixado 20261018
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+053 @m.escanhoela/DgXkqzmSoJX: baixado 20261130
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+054 @lucianopope/DgaK5g7uEMB: baixado 20261201
+055 @eu.tenho.direito/DcwR-byTv-T: fora_da_janela 20260901
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+056 @_gusttavoleal/DencCBtuvU5: baixado 20261018
+057 @eu.tenho.direito/DcTUsO_TCj0: fora_da_janela 20260821
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+058 @lucianopope/DgQbzXXhgz3: baixado 20261127
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+059 @m.escanhoela/DgLK3Ifv0ik: baixado 20261125
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+060 @lucianopope/DgNoRhUu23e: baixado 20261126
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+061 @_gusttavoleal/DenbL-NRban: baixado 20261018
+062 @_gusttavoleal/DdHo5wrNXdI: fora_da_janela 20260910
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+063 @eu.tenho.direito/DcRAU-kzL-T: baixado 20260820
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+064 @m.escanhoela/DgGAqq5voro: baixado 20261123
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+065 @lucianopope/DgNhGh7ilzH: baixado 20261126
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+066 @eu.tenho.direito/DcO48pNzJbw: baixado 20260819
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+067 @lucianopope/DgNRtoauAyh: baixado 20261126
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+068 @m.escanhoela/Df7yFBopxB9: baixado 20261119
+069 @eu.tenho.direito/DcD0rrzTAEU: fora_da_janela 20260815
+070 @_gusttavoleal/DdB2v-0RMF2: fora_da_janela 20260908
+071 @eu.tenho.direito/DcBTk38zk86: fora_da_janela 20260814
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+072 @lucianopope/DgNGI64uELB: baixado 20261126
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+073 @m.escanhoela/Df5NTToJ6R-: baixado 20261118
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+074 @lucianopope/DgLcExXulX2: baixado 20261125
+075 @_gusttavoleal/DZAyMBYpthQ: fora_da_janela 20260531
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+076 @m.escanhoela/Df0HpBkyugc: baixado 20261116
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+077 @lucianopope/DgLNICPur1Y: baixado 20261125
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+078 @eu.tenho.direito/Db9BqCnTxzo: baixado 20260812
+079 @eu.tenho.direito/Db8vSPWTCxt: fora_da_janela 20260812
+080 @_gusttavoleal/DcPXwnYOapX: fora_da_janela 20260819
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+081 @m.escanhoela/DfsVPauvK-T: baixado 20261113
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+082 @lucianopope/DgKid9ou2RR: baixado 20261125
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+083 @eu.tenho.direito/Db8KRqkTiSg: baixado 20260812
+084 @_gusttavoleal/Db8gPfqOwD7: fora_da_janela 20260812
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+085 @m.escanhoela/DfpwfeNJcVU: baixado 20261112
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+086 @eu.tenho.direito/Db3AvU6zipP: baixado 20260810
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+087 @lucianopope/DgKTh-byXrc: baixado 20261125
+088 @_gusttavoleal/DbvnkAzuJ_A: fora_da_janela 20260807
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+089 @lucianopope/DgIqucBupzT: baixado 20261124
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+090 @m.escanhoela/DfnLpC6vKeZ: baixado 20261111
+091 @_gusttavoleal/DblAqLHOxvR: fora_da_janela 20260803
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+092 @eu.tenho.direito/DbvBjfAB4sB: baixado 20260807
+093 @eu.tenho.direito/DbhaPFNMt-J: fora_da_janela 20260802
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+094 @m.escanhoela/Dfke8urCFoE: baixado 20261110
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+095 @lucianopope/DgIKNxQkXfu: baixado 20261124
+096 @_gusttavoleal/DbbFLPfO0Uz: fora_da_janela 20260730
+097 @eu.tenho.direito/Dbfow4YTnEt: fora_da_janela 20260801
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+098 @m.escanhoela/DfiCILFvbUL: baixado 20261109
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+099 @lucianopope/DgIEOg_Ae4A: baixado 20261124
+100 @_gusttavoleal/DbarOwZOkGU: fora_da_janela 20260730
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+101 @lucianopope/DgICj2JOX-N: baixado 20261124
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+102 @m.escanhoela/DfiCKEkJqC-: baixado 20261109
+103 @eu.tenho.direito/Dbc0hQMgDzt: fora_da_janela 20260731
+104 @_gusttavoleal/DbYMyCDuYJn: fora_da_janela 20260729
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+105 @m.escanhoela/DfaTxuAPeL9: baixado 20261106
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+106 @lucianopope/Df46h3QOuHk: baixado 20261118
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+107 @eu.tenho.direito/DbWk9rDTGB4: baixado 20260728
+108 @_gusttavoleal/DbWO6yXp0Mz: fora_da_janela 20260728
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+109 @m.escanhoela/DfVB92xyJVB: baixado 20261104
+110 @eu.tenho.direito/DbM1IBwMuKl: fora_da_janela 20260725
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+111 @lucianopope/Df4WKIVuF9f: baixado 20261118
+112 @_gusttavoleal/DbLccBMO3WG: fora_da_janela 20260724
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+113 @m.escanhoela/DfISHAnvBgp: baixado 20261030
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+114 @lucianopope/Df2pKC0uEQj: baixado 20261117
+115 @eu.tenho.direito/DbJbLAnTUVY: fora_da_janela 20260723
+116 @_gusttavoleal/DbJVuJSJVIb: fora_da_janela 20260723
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+117 @m.escanhoela/DfFtUaCpnQN: baixado 20261029
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+118 @lucianopope/Df2D4vaOXng: baixado 20261117
+119 @eu.tenho.direito/DbHB2MmyW0C: fora_da_janela 20260722
+120 @_gusttavoleal/Da9aUwIOy-6: fora_da_janela 20260719
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+121 @m.escanhoela/DfCzeOsSevi: baixado 20261028
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+122 @lucianopope/Dfz_1CPO2Dr: baixado 20261116
+123 @eu.tenho.direito/Da6dlsOz5Co: fora_da_janela 20260718
+124 @_gusttavoleal/Da9LOHVuXzl: fora_da_janela 20260719
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+125 @lucianopope/DfwRJyDu84F: baixado 20261115
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+126 @m.escanhoela/De_8TLVCoTR: baixado 20261027
+127 @eu.tenho.direito/DT8_jSYDLH_: fora_da_janela 20260126
+128 @_gusttavoleal/Da76RgVOVkJ: fora_da_janela 20260718
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+129 @lucianopope/DfwPhWHunse: baixado 20261115
+130 @eu.tenho.direito/DRA6oLKkjqb: fora_da_janela 20251113
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+131 @m.escanhoela/De9qMq1STBX: baixado 20261026
+132 @_gusttavoleal/DbEMEcYJOwc: fora_da_janela 20260721
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+133 @m.escanhoela/De2QkIcPWFN: baixado 20261023
+134 @eu.tenho.direito/DMAwhB5MiG-: fora_da_janela 20250712
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+135 @lucianopope/DfumN5JuKXz: baixado 20261114
+136 @_gusttavoleal/Da9Wp8pOgxh: fora_da_janela 20260719
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+137 @m.escanhoela/De2QoRoJ0bS: baixado 20261023
+138 @eu.tenho.direito/DKA6WOfyBYy: erro -
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+139 @lucianopope/DfshGO1JTsC: baixado 20261113
+140 @_gusttavoleal/DbBPnVxOqsW: fora_da_janela 20260720
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+141 @m.escanhoela/De19GMGCMke: baixado 20261023
+142 @eu.tenho.direito/DJ65WGUOe5O: fora_da_janela 20250521
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+143 @lucianopope/DfrdKHFAgoI: baixado 20261113
+144 @_gusttavoleal/Da8sKoxp0R_: fora_da_janela 20260718
+145 @eu.tenho.direito/DJsWWFAytjP: fora_da_janela 20250515
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+146 @m.escanhoela/DezXfSJivKE: baixado 20261022
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+147 @lucianopope/DfqBy6nklep: baixado 20261112
+148 @_gusttavoleal/Da3FM-huz-k: fora_da_janela 20260716
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+149 @lucianopope/Dfp_ErDkhi9: baixado 20261112
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+150 @m.escanhoela/DexgTJ8ilc7: baixado 20261021
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+151 @_gusttavoleal/DayMEJXJpIN: baixado 20260714
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+152 @m.escanhoela/DexHCifPkK4: baixado 20261021
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+153 @eu.tenho.direito/DJpyPEqy6ED: baixado 20250514
+154 @eu.tenho.direito/DGf65AJO07i: fora_da_janela 20250225
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+155 @lucianopope/DfpP9OtuwkZ: baixado 20261112
+156 @_gusttavoleal/DavTxz5uMdF: fora_da_janela 20260713
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+157 @lucianopope/DfpHln0uDtx: baixado 20261112
+158 @eu.tenho.direito/DGMJ80ERj6F: fora_da_janela 20250217
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+159 @m.escanhoela/DeuAnechgap: baixado 20261020
+160 @_gusttavoleal/DalF9HxRVBI: fora_da_janela 20260709
+161 @eu.tenho.direito/DFLXeESRLxW: fora_da_janela 20250123
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+162 @lucianopope/DfnP0TtHAJB: baixado 20261111
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+163 @m.escanhoela/Der9doIvJu1: baixado 20261019
+164 @_gusttavoleal/DanXZb0OmHY: fora_da_janela 20260710
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+165 @m.escanhoela/DekPDvMPJvM: baixado 20261016
+166 @eu.tenho.direito/DE99WACu2TH: fora_da_janela 20250118
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+167 @lucianopope/DfnOxF-uog3: baixado 20261111
+168 @_gusttavoleal/DZvz1gOuTH1: fora_da_janela 20260619
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+169 @m.escanhoela/DehqOqVJRAG: baixado 20261015
+170 @eu.tenho.direito/DE3AjlmRrNI: fora_da_janela 20250115
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+171 @lucianopope/DfmpfOXuSbU: baixado 20261111
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+172 @m.escanhoela/DefFbZdPih9: baixado 20261014
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+173 @_gusttavoleal/DaiNWwiOR86: baixado 20260708
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+174 @lucianopope/DfkYHV9ks20: baixado 20261110
+175 @_gusttavoleal/DagAvOvRciN: fora_da_janela 20260707
+176 @eu.tenho.direito/DEs112KR9GK: fora_da_janela 20250111
+177 @eu.tenho.direito/DElPNuUuL04: fora_da_janela 20250108
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+178 @m.escanhoela/Deb6GScR5n4: baixado 20261013
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+179 @lucianopope/DfkCckjuo24: baixado 20261110
+180 @_gusttavoleal/DaQpXlMpqLL: fora_da_janela 20260701
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+181 @m.escanhoela/DeSNcfcvSIK: baixado 20261009
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+182 @lucianopope/DfiG9_8lKWp: baixado 20261109
+183 @eu.tenho.direito/DEQLvTXOCgt: fora_da_janela 20241231
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+184 @lucianopope/DfheQBiuBD3: baixado 20261109
+185 @eu.tenho.direito/DEH-8x-uaVx: fora_da_janela 20241228
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+186 @m.escanhoela/DePzji4BuJB: baixado 20261008
+187 @eu.tenho.direito/DEDYAJGR2pd: fora_da_janela 20241226
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+188 @m.escanhoela/DeILfdTT92_: baixado 20261007
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+189 @lucianopope/Dfaa_WsmQVK: baixado 20261106
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+190 @m.escanhoela/DeND16zP4h5: baixado 20261007
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+191 @m.escanhoela/DeKcydPhnFi: baixado 20261006
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+192 @lucianopope/DfaXctBnRPv: baixado 20261106
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+193 @lucianopope/DfaSnMtOPiy: baixado 20261106
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+194 @m.escanhoela/DeH79RmPvW3: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+195 @lucianopope/DfZr5XOHBHh: baixado 20261106
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+196 @m.escanhoela/DekPEbiPuSB: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+197 @lucianopope/DfZiO-Vk2ex: baixado 20261106
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+198 @m.escanhoela/DeAL8EnvYtK: baixado 20261002
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+199 @lucianopope/DfX85OoCMMw: baixado 20261105
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+200 @m.escanhoela/Dd_aeCjBOZg: baixado 20261002
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+201 @lucianopope/DfXyEVPOQ6H: baixado 20261105
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+202 @m.escanhoela/Dd7CQd-PbdG: baixado 20260930
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+203 @lucianopope/DfXLs-EjW1W: baixado 20261105
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+204 @m.escanhoela/Dd4akgTpimA: baixado 20260929
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+205 @lucianopope/DfXDiVWjN7c: baixado 20261105
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+206 @m.escanhoela/Dd14wcXv7ZH: baixado 20260928
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+207 @lucianopope/DfSuqoBifna: baixado 20261103
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+208 @m.escanhoela/DduKSXihsfD: baixado 20260925
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+209 @lucianopope/DfSp8WaDGMn: baixado 20261103
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+210 @m.escanhoela/DdrZ0GGpeSC: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+211 @lucianopope/DfSA1zhOy-3: baixado 20261103
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+212 @m.escanhoela/DdpECniPekk: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+213 @m.escanhoela/DdpAu_VBfe5: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+214 @lucianopope/DfLUe4sN_jI: baixado 20261031
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+215 @lucianopope/DfK853Tirvm: baixado 20261031
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+216 @lucianopope/DfKW_53iah-: baixado 20261031
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+217 @m.escanhoela/Ddo6S6IhX8u: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+218 @m.escanhoela/DdmO4b3Rb_h: baixado 20260922
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+219 @lucianopope/DfJD8zrhEo6: baixado 20261031
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+220 @m.escanhoela/DdkH3LPvReo: baixado 20260921
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+221 @m.escanhoela/DdjfrmQyyFu: baixado 20260921
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+222 @lucianopope/DfF38ocjaUj: baixado 20261029
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+223 @lucianopope/DfFv9pdNUWi: baixado 20261029
+224 @m.escanhoela/DdePKnnx4mC: fora_da_janela 20260919
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+225 @lucianopope/DfE9YfnEbEq: baixado 20261029
+226 @m.escanhoela/DdcIwo1vqkg: fora_da_janela 20260918
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+227 @lucianopope/DfE0BRtu4Ru: baixado 20261029
+228 @m.escanhoela/DdbtWz0RFz6: fora_da_janela 20260918
+229 @m.escanhoela/DdZj_YDPfza: fora_da_janela 20260917
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+230 @lucianopope/DfCxDyzN84R: baixado 20261028
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+231 @lucianopope/DfCjFXDxOS8: baixado 20261028
+232 @m.escanhoela/DdZXNwexWcA: fora_da_janela 20260917
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+233 @lucianopope/DfAtO7St_kA: baixado 20261027
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+234 @lucianopope/DfAOw7hN8aC: baixado 20261027
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+235 @lucianopope/De-3VvGO9UZ: baixado 20261027
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+236 @lucianopope/De-28CROpTt: baixado 20261027
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+237 @lucianopope/De-4qBvO5xS: baixado 20261027
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+238 @lucianopope/De6vWfdESVg: baixado 20261025
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+239 @lucianopope/De1T-FXuZDP: baixado 20261023
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+240 @lucianopope/DewpkImu9_V: baixado 20261021
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+241 @lucianopope/Det-RLGuCVH: baixado 20261020
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+242 @lucianopope/Det6odoOLwY: baixado 20261020
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+243 @lucianopope/DejxhJTOTay: baixado 20261016
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+244 @lucianopope/DejYa1YO8Vv: baixado 20261016
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+245 @lucianopope/DehV7CDOwIg: baixado 20261015
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+246 @lucianopope/DehRSXlRT6u: baixado 20261015
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+247 @lucianopope/Deg94UeOF0C: baixado 20261015
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+248 @lucianopope/DeebMGRuqDM: baixado 20261014
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+249 @lucianopope/DecfhaSuCAD: baixado 20261013
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+250 @lucianopope/DecLhf4u-hA: baixado 20261013
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+251 @lucianopope/DecHtzhuuzE: baixado 20261013
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+252 @lucianopope/Deb1PcdOArU: baixado 20261013
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+253 @lucianopope/DeaDmOpJyeA: baixado 20261012
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+254 @lucianopope/DeSo_XYE5Km: baixado 20261009
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+255 @lucianopope/DeSUTbYDzoz: baixado 20261009
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+256 @lucianopope/DeZpi55Oy7w: baixado 20261012
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+257 @lucianopope/DeRs0H-gNYW: baixado 20261009
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+258 @lucianopope/DeRRWOmABkY: baixado 20261009
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+259 @lucianopope/DeQd7LcgLre: baixado 20261009
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+260 @lucianopope/DePf--aEQIN: baixado 20261008
+261 @lucianopope/DeNW3ngxKRg: erro -
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+262 @lucianopope/DePOEkcjuwt: baixado 20261008
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+263 @lucianopope/DeIlGWcsgrP: baixado 20261006
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+264 @lucianopope/DeKYYonuaqh: baixado 20261006
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+265 @lucianopope/DeIBVA_iTtc: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+266 @lucianopope/DeHZozSiS6s: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+267 @lucianopope/DeHMnjbuNzt: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+268 @lucianopope/DeHBmikDAXi: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+269 @lucianopope/DeIHFU6Cde0: baixado 20261005
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+270 @lucianopope/DeFw7Qjj5oy: baixado 20261004
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+271 @lucianopope/DeFcdNDEppG: baixado 20261004
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+272 @lucianopope/DeE011fFCYv: baixado 20261004
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+273 @lucianopope/DeEZYKiDytv: baixado 20261004
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+274 @lucianopope/DeDMIaNAXtv: baixado 20261003
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+275 @lucianopope/DeDDnhejaBK: baixado 20261003
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+276 @lucianopope/DeCvDSSEn8y: baixado 20261003
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+277 @lucianopope/DeC-Zy8jv1W: baixado 20261003
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+278 @lucianopope/DeCD3uzx0jo: baixado 20261003
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+279 @lucianopope/Dd9daz1pONJ: baixado 20261001
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+280 @lucianopope/DeAHBG5iQet: baixado 20261002
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+281 @lucianopope/Dd9c7pOpBap: baixado 20261001
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+282 @lucianopope/Dd9WZQ1u-hp: baixado 20261001
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+283 @lucianopope/Dd9Ep6duW_i: baixado 20261001
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+284 @lucianopope/Dd6-DNQuge5: baixado 20260930
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+285 @lucianopope/Dd87cfAupbP: baixado 20261001
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+286 @lucianopope/Dd6YJuguJAi: baixado 20260930
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+287 @lucianopope/Dd3ftK_gFtH: baixado 20260929
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+288 @lucianopope/Dd4JUPHuRK1: baixado 20260929
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+289 @lucianopope/Dd2jo1kMsjk: baixado 20260929
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+290 @lucianopope/Dd09sQgO5Hm: baixado 20260928
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+291 @lucianopope/Dd1fixJOs5P: baixado 20260928
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+292 @lucianopope/DdwOe8alLar: baixado 20260926
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+293 @lucianopope/DdtzA0qOxZf: baixado 20260925
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+294 @lucianopope/DdrsX0mlXJs: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+295 @lucianopope/Ddri8OduWfd: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+296 @lucianopope/DdrRU11xQYG: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+297 @lucianopope/DdrOG1ixIUG: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+298 @lucianopope/Ddq_wDtm0OL: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+299 @lucianopope/DdqsYL0RMoJ: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+300 @lucianopope/DdqnzTqiTSp: baixado 20260924
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+301 @lucianopope/DdpHrKNla7k: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+302 @lucianopope/Ddo83l2gVwv: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+303 @lucianopope/DdoqnQ6AVvi: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+304 @lucianopope/Ddoo-qVucXV: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+305 @lucianopope/DdoWvmIuNiW: baixado 20260923
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+306 @lucianopope/Ddmiyjoikie: baixado 20260922
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+307 @lucianopope/DdmexvIiClZ: baixado 20260922
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+308 @lucianopope/DdmP5FRODy3: baixado 20260922
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+309 @lucianopope/DdmA_EHuYdJ: baixado 20260922
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+310 @lucianopope/Ddjj9wZOo8c: baixado 20260921
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+311 @lucianopope/DdjUa97u8w9: baixado 20260921
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+312 @lucianopope/DdhxPNBki_H: baixado 20260920
+313 @lucianopope/DdbsAlnO3DN: fora_da_janela 20260918
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+314 @lucianopope/DdhFWjGuIRr: baixado 20260920
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+/Users/alexdonega/Dev/blueocean-agencia/doxa/scripts/coletar_reels.py:37: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  return dict(duration_s=round(duration,3),width=v.width,height=v.height,audio=bool(a),bytes=path.stat().st_size)
+315 @lucianopope/DdffsULsnDk: baixado 20260920
+316 @lucianopope/DdblONyulmW: fora_da_janela 20260918
+317 @lucianopope/DdZApK9OWeU: fora_da_janela 20260917
+318 @lucianopope/DdZZdiauhEl: fora_da_janela 20260917
+Counter({'baixado': 245, 'fora_da_janela': 71, 'erro': 2})

@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DeILfdTT92_.mp4",
+  "segments": [
+    {
+      "start": 3.63,
+      "end": 8.87,
+      "text": "Se precisa mudar alguma coisa por questões de custo, vamos buscar uma outra alternativa e vamos lá, vamos caminhar."
+    },
+    {
+      "start": 8.87,
+      "end": 13.47,
+      "text": "Ainda com excelência. Ainda com excelência. É isso."
+    },
+    {
+      "start": 13.47,
+      "end": 17.75,
+      "text": "Eu acho que a gente tem que levar para o nosso projeto da arquitetura, para o seu negócio."
+    },
+    {
+      "start": 17.75,
+      "end": 24.35,
+      "text": "E você faz isso também, porque eu sei de negociações que você faz para poder viabilizar para o cliente."
+    },
+    {
+      "start": 24.35,
+      "end": 27.23,
+      "text": "Não tanto problema, deixa eu te ganhar um pouco, mas vou viabilizar."
+    },
+    {
+      "start": 27.23,
+      "end": 30.43,
+      "text": "Tenha paixão por tudo aquilo que você faz."
+    },
+    {
+      "start": 30.71,
+      "end": 37.03,
+      "text": "E se estiver cansado, dorme, acorde, continue com a mesma paixão no dia seguinte."
+    },
+    {
+      "start": 37.03,
+      "end": 37.83,
+      "text": "É isso aí."
+    },
+    {
+      "start": 37.83,
+      "end": 38.83,
+      "text": "É o resultado do sucesso."
+    }
+  ]
+}

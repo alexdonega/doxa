@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgQT45tP_Fd.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.14,
+      "text": "Sorocaba hoje eu falo com toda certeza que é a bola da vez."
+    },
+    {
+      "start": 4.28,
+      "end": 6.96,
+      "text": "Primeira pela quantidade de investimentos que aqui estão tendo,"
+    },
+    {
+      "start": 6.98,
+      "end": 11.04,
+      "text": "você vê aí a Toyota centralizando suas fábricas aqui em Sorocaba,"
+    },
+    {
+      "start": 11.28,
+      "end": 13.94,
+      "text": "investimento de bilhões, a empresa Fuchs, alemã,"
+    },
+    {
+      "start": 14.28,
+      "end": 16.12,
+      "text": "de lubrificantes, enfim, várias outras..."
+    },
+    {
+      "start": 16.12,
+      "end": 19.3,
+      "text": "Na cauda-jou, chegando a Rua Reipo, várias multinacionais"
+    },
+    {
+      "start": 19.3,
+      "end": 22.14,
+      "text": "fincando suas plantas aqui em Sorocaba."
+    },
+    {
+      "start": 22.44,
+      "end": 24.14,
+      "text": "E isso, eu acho que se deve também,"
+    },
+    {
+      "start": 24.34,
+      "end": 27.58,
+      "text": "o crescimento ordenado aí das vias, das vias de Sorocaba."
+    },
+    {
+      "start": 27.58,
+      "end": 29.92,
+      "text": "Sorocaba não foi crescendo sem organização."
+    },
+    {
+      "start": 30.04,
+      "end": 32.12,
+      "text": "Acho que ela foi crescendo em uma forma ordenada."
+    },
+    {
+      "start": 32.24,
+      "end": 35.3,
+      "text": "Tivemos lógico problemas, mas eu acho que os prefeitos que se passaram aqui"
+    },
+    {
+      "start": 35.3,
+      "end": 38.72,
+      "text": "e o visualizário isso na cidade foram fazendo vias compatíveis"
+    },
+    {
+      "start": 38.72,
+      "end": 41.18,
+      "text": "com o crescimento que eles enxergavam da cidade."
+    }
+  ]
+}

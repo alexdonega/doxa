@@ -1,0 +1,13 @@
+[00:00:00.000 – 00:00:03.600] O Timeismun identifica e manda para o dono quem está trabalhando demais, automaticamente.
+[00:00:03.600 – 00:00:05.680] Isso é uma automação, senão é IA.
+[00:00:05.680 – 00:00:08.800] Ou seja, fala, esse cara que trabalhou 110% ontem.
+[00:00:08.800 – 00:00:11.200] Desculpa, não trabalhou, ele pode ter trabalhado até mais.
+[00:00:11.200 – 00:00:13.720] Mas ele foi produtivo 110% ontem.
+[00:00:13.720 – 00:00:17.200] 110% de um funcionário que trabalha 8 horas por dia,
+[00:00:17.200 – 00:00:19.800] a gente está falando que ele vai trabalhar 9 horas digitando.
+[00:00:19.800 – 00:00:24.000] Não tem como enganar o software, ele está digitando, trabalhando, lá processando as coisas.
+[00:00:24.000 – 00:00:27.120] Então a gente identifica e identifica no Timeismun,
+[00:00:27.120 – 00:00:28.720] a gente bota como roxo.
+[00:00:28.720 – 00:00:30.520] Olha, esse cara está roxo.
+[00:00:30.520 – 00:00:33.800] Parece esganando o cara, é que ele está não está aguentando mais.
+[00:00:33.800 – 00:00:35.640] Manda isso para o projentário e para o chefe dele.

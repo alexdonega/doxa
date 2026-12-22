@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd87cfAupbP.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.12,
+      "text": "Em 2023, criminosos receberam mais de 1 bilhão de dólares em Hansonware."
+    },
+    {
+      "start": 4.12,
+      "end": 9.2,
+      "text": "O dado é da Norte e o custo médio de cada ataque bateu 4,91 milhões de dólares."
+    },
+    {
+      "start": 9.2,
+      "end": 12.52,
+      "text": "Você acha que sua empresa é pequena demais para entrar nessa conta, mas o alvo hoje"
+    },
+    {
+      "start": 12.52,
+      "end": 13.96,
+      "text": "é qualquer servidor exposto."
+    },
+    {
+      "start": 13.96,
+      "end": 17.56,
+      "text": "Uma máquina física no cantinho do escritório, com backup que ninguém testa, é o convite"
+    },
+    {
+      "start": 17.56,
+      "end": 18.56,
+      "text": "perfeito."
+    },
+    {
+      "start": 18.56,
+      "end": 20.2,
+      "text": "Quando o sistema é sequestrado, para tudo."
+    },
+    {
+      "start": 20.2,
+      "end": 21.48,
+      "text": "Folha, fechamento, cliente."
+    },
+    {
+      "start": 21.48,
+      "end": 23.44,
+      "text": "É por isso que o servidor da nuvem existe."
+    },
+    {
+      "start": 23.44,
+      "end": 26.8,
+      "text": "Backup duplo diário, sete cópias, banco isolado por empresa, vale conhecer antes"
+    },
+    {
+      "start": 26.8,
+      "end": 27.4,
+      "text": "de precisar."
+    }
+  ]
+}

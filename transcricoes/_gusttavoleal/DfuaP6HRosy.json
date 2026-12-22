@@ -1,0 +1,268 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DfuaP6HRosy.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Meu nome é Lucas, eu tenho uma empresa de marketing"
+    },
+    {
+      "start": 2.0,
+      "end": 3.36,
+      "text": "e eu fui mentorado do Gustavo Léo."
+    },
+    {
+      "start": 3.36,
+      "end": 6.16,
+      "text": "Quando você se conecta com uma pessoa que tem essa mentalidade mais aberta,"
+    },
+    {
+      "start": 6.16,
+      "end": 7.36,
+      "text": "mais acelerada que você,"
+    },
+    {
+      "start": 7.36,
+      "end": 8.48,
+      "text": "isso te incursiona a crescer,"
+    },
+    {
+      "start": 8.48,
+      "end": 9.56,
+      "text": "e te incentiva também."
+    },
+    {
+      "start": 9.56,
+      "end": 11.68,
+      "text": "Ele inclusive me conectou com outras pessoas."
+    },
+    {
+      "start": 11.68,
+      "end": 14.84,
+      "text": "Pessoas que me abriram outras portas, outras oportunidades."
+    },
+    {
+      "start": 14.84,
+      "end": 16.6,
+      "text": "Me incentivou a trabalhar com o que trabalhava hoje,"
+    },
+    {
+      "start": 16.6,
+      "end": 18.28,
+      "text": "porque na época eu fazia faculdade,"
+    },
+    {
+      "start": 18.28,
+      "end": 20.32,
+      "text": "eu fazia uma faculdade de engenharia elétrica."
+    },
+    {
+      "start": 20.32,
+      "end": 22.28,
+      "text": "E ali por volta dos 6 de semestre,"
+    },
+    {
+      "start": 22.28,
+      "end": 24.44,
+      "text": "eu decidi largar essa faculdade"
+    },
+    {
+      "start": 24.44,
+      "end": 27.0,
+      "text": "para investir mais tempo em um dia de lindadorismo,"
+    },
+    {
+      "start": 27.0,
+      "end": 29.92,
+      "text": "porque foi um área onde eu me descobri bastante."
+    },
+    {
+      "start": 29.92,
+      "end": 31.2,
+      "text": "Eu vim de muitas oportunidades,"
+    },
+    {
+      "start": 31.2,
+      "end": 33.28,
+      "text": "muitas, muitas oportunidades de lindorismo."
+    },
+    {
+      "start": 33.28,
+      "end": 36.08,
+      "text": "Então eu decidi trancar essa faculdade de engenharia elétrica"
+    },
+    {
+      "start": 36.08,
+      "end": 37.52,
+      "text": "e começar a estudar de inestação,"
+    },
+    {
+      "start": 37.52,
+      "end": 39.84,
+      "text": "para unir conhecimento com realmente a prática."
+    },
+    {
+      "start": 39.84,
+      "end": 43.12,
+      "text": "Ele sempre foi olhando a situação atual que eu estava"
+    },
+    {
+      "start": 43.12,
+      "end": 44.76,
+      "text": "e me dando direcionamentos,"
+    },
+    {
+      "start": 44.76,
+      "end": 46.36,
+      "text": "passos que eu poderia dar,"
+    },
+    {
+      "start": 46.36,
+      "end": 48.32,
+      "text": "para chegar a um patamar mais elevado,"
+    },
+    {
+      "start": 48.32,
+      "end": 51.0,
+      "text": "um degrau mais alto dessa escada de vida do entender o dano."
+    },
+    {
+      "start": 51.0,
+      "end": 52.4,
+      "text": "Hoje eu já conquistei inúmeras coisas,"
+    },
+    {
+      "start": 52.4,
+      "end": 54.92,
+      "text": "trabalho para 3 empresas de cemísse, tem 3 clientes."
+    },
+    {
+      "start": 54.92,
+      "end": 59.0,
+      "text": "Algumas coisas vezes conquistei um bom celular, um carro,"
+    },
+    {
+      "start": 59.04,
+      "end": 61.52,
+      "text": "já tenho duas pessoas trabalhando com ele na minha empresa também,"
+    },
+    {
+      "start": 61.52,
+      "end": 63.28,
+      "text": "é pequena mas vai que lhe ser mais ainda."
+    },
+    {
+      "start": 63.28,
+      "end": 67.16,
+      "text": "Então realmente foi alguém que saiu praticamente do zero,"
+    },
+    {
+      "start": 67.16,
+      "end": 69.16,
+      "text": "alguém que hoje está realmente estudando essa empresa"
+    },
+    {
+      "start": 69.16,
+      "end": 70.8,
+      "text": "e enxerga um mar de oportunidades."
+    },
+    {
+      "start": 70.8,
+      "end": 72.64,
+      "text": "Eu recomendo sim, bastante, tá?"
+    },
+    {
+      "start": 72.64,
+      "end": 74.92,
+      "text": "Um cara honesto, um cara chinto de conhecimento,"
+    },
+    {
+      "start": 74.92,
+      "end": 77.0,
+      "text": "um cristão, também uma pessoa correta."
+    },
+    {
+      "start": 77.0,
+      "end": 79.36,
+      "text": "Não é só alguém que não conhece nela de lindorismo,"
+    },
+    {
+      "start": 79.36,
+      "end": 82.28,
+      "text": "mas é um cara correto, um cara cristão com valores,"
+    },
+    {
+      "start": 82.28,
+      "end": 84.16,
+      "text": "com princípios e que se importa."
+    },
+    {
+      "start": 84.16,
+      "end": 87.32,
+      "text": "É difícil você encontrar hoje um parceiro de trabalho"
+    },
+    {
+      "start": 87.36,
+      "end": 90.92,
+      "text": "que realmente seja alguém que você sente confortável"
+    },
+    {
+      "start": 90.92,
+      "end": 92.68,
+      "text": "e bem, sabe, um dia muito agradável"
+    },
+    {
+      "start": 92.68,
+      "end": 94.68,
+      "text": "para você de cumprir, ser e trastear alguém."
+    },
+    {
+      "start": 94.68,
+      "end": 97.48,
+      "text": "E esse foi um parceiro, esse foi o cheque no começo,"
+    },
+    {
+      "start": 97.48,
+      "end": 98.84,
+      "text": "eu era um parceiro de negócio."
+    },
+    {
+      "start": 98.84,
+      "end": 101.6,
+      "text": "E realmente vale a pena estar próximo,"
+    },
+    {
+      "start": 101.6,
+      "end": 102.88,
+      "text": "vale a pena se conectar,"
+    },
+    {
+      "start": 102.88,
+      "end": 104.56,
+      "text": "ter que ir em pulsando para a frente, te abrir oportunidades,"
+    },
+    {
+      "start": 104.56,
+      "end": 105.6,
+      "text": "te desconectar com as pessoas certas,"
+    },
+    {
+      "start": 105.6,
+      "end": 107.12,
+      "text": "te desconectar com as ideias certas"
+    },
+    {
+      "start": 107.12,
+      "end": 109.24,
+      "text": "e te dar uma perspectiva de futuro melhor."
+    },
+    {
+      "start": 109.24,
+      "end": 110.84,
+      "text": "Então fica em meu depoimento."
+    }
+  ]
+}

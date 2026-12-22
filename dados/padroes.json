@@ -1,0 +1,3198 @@
+{
+ "gerado": "2026-12-22T14:47:42-03:00",
+ "definicoes": {
+  "hit": "≥ 100.000 views (contagem pública observada em 18/12/2026)",
+  "super": "≥ 1.000.000 views",
+  "comum": "< 100.000 views",
+  "efeito_numerica": "Delta de Cliff (−1 a +1): positivo = maior nos hits",
+  "efeito_categorica": "Diferença de proporção (hits − comuns)",
+  "ic": "Intervalo de 95% por bootstrap (4.000 reamostragens)",
+  "q": "q-value Benjamini-Hochberg sobre todos os testes",
+  "consistencia": "Nº de perfis com ≥ 2 hits e ≥ 5 comuns em que o sinal do efeito coincide com o geral",
+  "regime30": "Vídeos dos últimos 90 dias publicados há 30 dias ou mais na captura (até 17/11/2026), para não comparar vídeo de uma semana com vídeo de três meses",
+  "videos_1m": "Vídeos por trimestre necessários para somar 1 M na média do regime, sem depender de viral (1 M ÷ média)"
+ },
+ "n": {
+  "total": 71,
+  "hits": 18,
+  "regular": 53,
+  "super": 2,
+  "com_jev": 68,
+  "catalogo": 318,
+  "mp4": 316,
+  "por_perfil": {
+   "_gusttavoleal": {
+    "hits": 3,
+    "regular": 3
+   },
+   "eu.tenho.direito": {
+    "hits": 11,
+    "regular": 3
+   },
+   "lucianopope": {
+    "hits": 1,
+    "regular": 44
+   },
+   "m.escanhoela": {
+    "hits": 3,
+    "regular": 3
+   }
+  }
+ },
+ "hits": [
+  {
+   "code": "DbtTan-zxD6",
+   "profile": "eu.tenho.direito",
+   "views": 9800000,
+   "data": "2026-08-06",
+   "duracao": 27.24,
+   "n_planos": 19,
+   "topic": "consumer_rights",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "C1Zk0NtLWii",
+   "profile": "eu.tenho.direito",
+   "views": 2100000,
+   "data": "2023-12-28",
+   "duracao": 23.2,
+   "n_planos": 1,
+   "topic": "consumer_rights",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DTTNGY7jkiO",
+   "profile": "m.escanhoela",
+   "views": 856000,
+   "data": "2026-01-09",
+   "duracao": 24.71,
+   "n_planos": 10,
+   "topic": "real_estate",
+   "hook_type": "question",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "Db9BqCnTxzo",
+   "profile": "eu.tenho.direito",
+   "views": 845000,
+   "data": "2026-08-12",
+   "duracao": 25.9,
+   "n_planos": 6,
+   "topic": "consumer_rights",
+   "hook_type": "question",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "C4Oc51pOZZf",
+   "profile": "eu.tenho.direito",
+   "views": 550000,
+   "data": "2024-03-07",
+   "duracao": 34.5,
+   "n_planos": 7,
+   "topic": "consumer_rights",
+   "hook_type": "story",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DTdvaqvErM2",
+   "profile": "m.escanhoela",
+   "views": 482000,
+   "data": "2026-01-13",
+   "duracao": 22.88,
+   "n_planos": 12,
+   "topic": "real_estate",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DekJc7IO3Mn",
+   "profile": "lucianopope",
+   "views": 290000,
+   "data": "2026-10-16",
+   "duracao": 20.96,
+   "n_planos": 7,
+   "topic": "money",
+   "hook_type": "news",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "Db8KRqkTiSg",
+   "profile": "eu.tenho.direito",
+   "views": 271000,
+   "data": "2026-08-12",
+   "duracao": 22.56,
+   "n_planos": 9,
+   "topic": "other",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DdE2e7NpmCl",
+   "profile": "_gusttavoleal",
+   "views": 250000,
+   "data": "2026-09-11",
+   "duracao": 21.88,
+   "n_planos": 18,
+   "topic": "money",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DJpyPEqy6ED",
+   "profile": "eu.tenho.direito",
+   "views": 208000,
+   "data": "2025-05-14",
+   "duracao": 40.63,
+   "n_planos": 8,
+   "topic": "consumer_rights",
+   "hook_type": "question",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "DTiwADXkrgL",
+   "profile": "m.escanhoela",
+   "views": 206000,
+   "data": "2026-01-15",
+   "duracao": 28.25,
+   "n_planos": 11,
+   "topic": "real_estate",
+   "hook_type": "question",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "Db3AvU6zipP",
+   "profile": "eu.tenho.direito",
+   "views": 204000,
+   "data": "2026-08-10",
+   "duracao": 25.88,
+   "n_planos": 11,
+   "topic": "money",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "DbWk9rDTGB4",
+   "profile": "eu.tenho.direito",
+   "views": 188000,
+   "data": "2026-07-28",
+   "duracao": 18.23,
+   "n_planos": 8,
+   "topic": "consumer_rights",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "DayMEJXJpIN",
+   "profile": "_gusttavoleal",
+   "views": 176000,
+   "data": "2026-07-14",
+   "duracao": 18.64,
+   "n_planos": 10,
+   "topic": "money",
+   "hook_type": "question",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DcRAU-kzL-T",
+   "profile": "eu.tenho.direito",
+   "views": 145000,
+   "data": "2026-08-20",
+   "duracao": 22.8,
+   "n_planos": 16,
+   "topic": "consumer_rights",
+   "hook_type": "number",
+   "gancho_tipo_plano": "person_talking"
+  },
+  {
+   "code": "DbvBjfAB4sB",
+   "profile": "eu.tenho.direito",
+   "views": 123000,
+   "data": "2026-08-07",
+   "duracao": 24.63,
+   "n_planos": 7,
+   "topic": "consumer_rights",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "DcO48pNzJbw",
+   "profile": "eu.tenho.direito",
+   "views": 110000,
+   "data": "2026-08-19",
+   "duracao": 24.57,
+   "n_planos": 9,
+   "topic": "consumer_rights",
+   "hook_type": "question",
+   "gancho_tipo_plano": "split_screen"
+  },
+  {
+   "code": "DaiNWwiOR86",
+   "profile": "_gusttavoleal",
+   "views": 103000,
+   "data": "2026-07-08",
+   "duracao": 17.96,
+   "n_planos": 15,
+   "topic": "money",
+   "hook_type": "shock",
+   "gancho_tipo_plano": "person_talking"
+  }
+ ],
+ "testes": [
+  {
+   "feature": "tema_massa",
+   "rotulo": "Tema de bolso do consumidor (consumidor, dinheiro ou imóvel)",
+   "tipo": "categorica",
+   "hits_share": 0.9444444444444444,
+   "regular_share": 0.11320754716981132,
+   "hits_n": 17,
+   "regular_n": 6,
+   "efeito": 0.8312368972746331,
+   "ic": [
+    0.6823899371069183,
+    0.9433962264150944
+   ],
+   "p": 1.5701533208052814e-10,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 1.00489812531538e-08
+  },
+  {
+   "feature": "face_h_medio",
+   "rotulo": "Rosto no quadro (altura da face)",
+   "tipo": "numerica",
+   "hits_mediana": 0.309,
+   "regular_mediana": 0.2105,
+   "hits_n": 18,
+   "regular_n": 42,
+   "efeito": 0.7380952380952381,
+   "ic": [
+    0.5211640211640212,
+    0.9126984126984127
+   ],
+   "p": 7.030284833634878e-06,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.00011248455733815805
+  },
+  {
+   "feature": "cta_comment",
+   "rotulo": "Legenda pede comentário",
+   "tipo": "categorica",
+   "hits_share": 0.6666666666666666,
+   "regular_share": 0.03773584905660377,
+   "hits_n": 12,
+   "regular_n": 2,
+   "efeito": 0.6289308176100629,
+   "ic": [
+    0.4056603773584906,
+    0.8511530398322851
+   ],
+   "p": 1.0816882743198724e-07,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 3.4614024778235917e-06
+  },
+  {
+   "feature": "palavras_por_10s",
+   "rotulo": "Palavras na tela por 10 s",
+   "tipo": "numerica",
+   "hits_mediana": 25.6,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.5660377358490566,
+   "ic": [
+    0.2693658280922432,
+    0.8259958071278826
+   ],
+   "p": 0.00017299061575135492,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.0013839249260108393
+  },
+  {
+   "feature": "pct_split",
+   "rotulo": "Tempo em tela dividida",
+   "tipo": "numerica",
+   "hits_mediana": 0.063,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.46226415094339623,
+   "ic": [
+    0.22002096436058705,
+    0.7023060796645703
+   ],
+   "p": 3.880087287878235e-06,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 8.277519547473567e-05
+  },
+  {
+   "feature": "topic=consumer_rights",
+   "rotulo": "Tema (Jev): Direito do consumidor",
+   "tipo": "categorica",
+   "hits_share": 0.5,
+   "regular_share": 0.05660377358490566,
+   "hits_n": 9,
+   "regular_n": 3,
+   "efeito": 0.44339622641509435,
+   "ic": [
+    0.20230607966457026,
+    0.6844863731656184
+   ],
+   "p": 9.38061828266381e-05,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.0008576565287006911
+  },
+  {
+   "feature": "linhas_por_10s",
+   "rotulo": "Linhas de legenda por 10 s",
+   "tipo": "numerica",
+   "hits_mediana": 9.71,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.44234800838574423,
+   "ic": [
+    0.1530398322851153,
+    0.7033542976939203
+   ],
+   "p": 0.0033531017282236375,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.02145985106063128
+  },
+  {
+   "feature": "pct_live",
+   "rotulo": "Produção: filmado (fusão)",
+   "tipo": "numerica",
+   "hits_mediana": 0.6255,
+   "regular_mediana": 0.199,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.43186582809224316,
+   "ic": [
+    0.14882075471698114,
+    0.6771750524109016
+   ],
+   "p": 0.006060118473218012,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.029834429406611754
+  },
+  {
+   "feature": "gancho_split",
+   "rotulo": "Gancho em tela dividida",
+   "tipo": "categorica",
+   "hits_share": 0.4444444444444444,
+   "regular_share": 0.018867924528301886,
+   "hits_n": 8,
+   "regular_n": 1,
+   "efeito": 0.42557651991614254,
+   "ic": [
+    0.20335429769392033,
+    0.6477987421383647
+   ],
+   "p": 3.179361699071784e-05,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.00033913191456765696
+  },
+  {
+   "feature": "gancho_tipo_plano=split_screen",
+   "rotulo": "Tipo de plano no 2º frame: Tela dividida",
+   "tipo": "categorica",
+   "hits_share": 0.4444444444444444,
+   "regular_share": 0.018867924528301886,
+   "hits_n": 8,
+   "regular_n": 1,
+   "efeito": 0.42557651991614254,
+   "ic": [
+    0.20335429769392033,
+    0.6666666666666666
+   ],
+   "p": 3.179361699071784e-05,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.00033913191456765696
+  },
+  {
+   "feature": "pct_ilustrativo",
+   "rotulo": "Tempo com imagens ilustrativas",
+   "tipo": "numerica",
+   "hits_mediana": 0.3415,
+   "regular_mediana": 0.573,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.42033542976939203,
+   "ic": [
+    -0.6624737945492662,
+    -0.15406184486373156
+   ],
+   "p": 0.007861476835579986,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.03499158913653786
+  },
+  {
+   "feature": "faixa_legenda=middle",
+   "rotulo": "Faixa da legenda: Meio",
+   "tipo": "categorica",
+   "hits_share": 0.7777777777777778,
+   "regular_share": 0.3584905660377358,
+   "hits_n": 14,
+   "regular_n": 19,
+   "efeito": 0.41928721174004197,
+   "ic": [
+    0.17610062893081757,
+    0.6425576519916143
+   ],
+   "p": 0.002664008168480219,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.018944058086970448
+  },
+  {
+   "feature": "pct_falando",
+   "rotulo": "Tempo com pessoa falando",
+   "tipo": "numerica",
+   "hits_mediana": 0.5335000000000001,
+   "regular_mediana": 0.393,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.4088050314465409,
+   "ic": [
+    0.14040880503144657,
+    0.6384171907756815
+   ],
+   "p": 0.009320365606746303,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.03728146242698521
+  },
+  {
+   "feature": "unknown_right",
+   "rotulo": "Gancho revela direito desconhecido",
+   "tipo": "categorica",
+   "hits_share": 0.7222222222222222,
+   "regular_share": 0.32075471698113206,
+   "hits_n": 13,
+   "regular_n": 17,
+   "efeito": 0.40146750524109015,
+   "ic": [
+    0.1425314465408805,
+    0.6436058700209644
+   ],
+   "p": 0.005015142598382376,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.026747427191372672
+  },
+  {
+   "feature": "musica",
+   "rotulo": "Tem música",
+   "tipo": "categorica",
+   "hits_share": 0.8888888888888888,
+   "regular_share": 0.49056603773584906,
+   "hits_n": 16,
+   "regular_n": 26,
+   "efeito": 0.3983228511530398,
+   "ic": [
+    0.19182389937106925,
+    0.5859538784067087
+   ],
+   "p": 0.0045923718631484915,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.026719254476500313
+  },
+  {
+   "feature": "gancho_pos=middle",
+   "rotulo": "Posição da legenda no gancho: Meio",
+   "tipo": "categorica",
+   "hits_share": 0.8888888888888888,
+   "regular_share": 0.5283018867924528,
+   "hits_n": 16,
+   "regular_n": 28,
+   "efeito": 0.360587002096436,
+   "ic": [
+    0.15513626834381555,
+    0.5471698113207547
+   ],
+   "p": 0.010082069356223739,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.03795602581166584
+  },
+  {
+   "feature": "altura_legenda",
+   "rotulo": "Altura da legenda (fração da tela)",
+   "tipo": "numerica",
+   "hits_mediana": 0.028,
+   "regular_mediana": 0.029,
+   "hits_n": 14,
+   "regular_n": 24,
+   "efeito": -0.34523809523809523,
+   "ic": [
+    -0.6517857142857143,
+    -0.017782738095237824
+   ],
+   "p": 0.06987933106019967,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.1355235511470539
+  },
+  {
+   "feature": "pct_camera_fixo",
+   "rotulo": "Tempo com câmera fixa",
+   "tipo": "numerica",
+   "hits_mediana": 0.4185,
+   "regular_mediana": 0.197,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.3438155136268344,
+   "ic": [
+    0.08173480083857443,
+    0.5923218029350108
+   ],
+   "p": 0.02905848378624089,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.06662654783990586
+  },
+  {
+   "feature": "gancho_cor=yellow",
+   "rotulo": "Cor da legenda no gancho: Amarela",
+   "tipo": "categorica",
+   "hits_share": 0.8333333333333334,
+   "regular_share": 0.49056603773584906,
+   "hits_n": 15,
+   "regular_n": 26,
+   "efeito": 0.3427672955974843,
+   "ic": [
+    0.10165094339622648,
+    0.5482180293501048
+   ],
+   "p": 0.013302922675285881,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.04304261059357181
+  },
+  {
+   "feature": "cor_legenda=yellow",
+   "rotulo": "Cor dominante da legenda: Amarela",
+   "tipo": "categorica",
+   "hits_share": 0.8888888888888888,
+   "regular_share": 0.5471698113207547,
+   "hits_n": 16,
+   "regular_n": 29,
+   "efeito": 0.34171907756813413,
+   "ic": [
+    0.13626834381551367,
+    0.5293501048218029
+   ],
+   "p": 0.010731546945762548,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.038156611362711285
+  },
+  {
+   "feature": "musica_ratio",
+   "rotulo": "Tempo com música",
+   "tipo": "numerica",
+   "hits_mediana": 0.6615,
+   "regular_mediana": 0.228,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.33542976939203356,
+   "ic": [
+    0.07966457023060797,
+    0.5681865828092245
+   ],
+   "p": 0.034456018946892125,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.07604086940003779
+  },
+  {
+   "feature": "tem_legenda",
+   "rotulo": "Legenda queimada detectada",
+   "tipo": "categorica",
+   "hits_share": 0.7777777777777778,
+   "regular_share": 0.4528301886792453,
+   "hits_n": 14,
+   "regular_n": 24,
+   "efeito": 0.3249475890985325,
+   "ic": [
+    0.08280922431865834,
+    0.5482180293501048
+   ],
+   "p": 0.027372257476809658,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.06662654783990586
+  },
+  {
+   "feature": "gancho_cor=none",
+   "rotulo": "Cor da legenda no gancho: Sem legenda",
+   "tipo": "categorica",
+   "hits_share": 0.05555555555555555,
+   "regular_share": 0.37735849056603776,
+   "hits_n": 1,
+   "regular_n": 20,
+   "efeito": -0.3218029350104822,
+   "ic": [
+    -0.4716981132075472,
+    -0.13626834381551362
+   ],
+   "p": 0.014628750569057174,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.04304261059357181
+  },
+  {
+   "feature": "gancho_pos=none",
+   "rotulo": "Posição da legenda no gancho: Sem legenda",
+   "tipo": "categorica",
+   "hits_share": 0.05555555555555555,
+   "regular_share": 0.37735849056603776,
+   "hits_n": 1,
+   "regular_n": 20,
+   "efeito": -0.3218029350104822,
+   "ic": [
+    -0.49056603773584906,
+    -0.1530398322851153
+   ],
+   "p": 0.014628750569057174,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.04304261059357181
+  },
+  {
+   "feature": "estilo_legenda=plain",
+   "rotulo": "Estilo da legenda: Cor única",
+   "tipo": "categorica",
+   "hits_share": 0.8888888888888888,
+   "regular_share": 0.5849056603773585,
+   "hits_n": 16,
+   "regular_n": 31,
+   "efeito": 0.30398322851153037,
+   "ic": [
+    0.0985324947589099,
+    0.49056603773584906
+   ],
+   "p": 0.021737497354740922,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.06048694916101822
+  },
+  {
+   "feature": "topic=saas_tech",
+   "rotulo": "Tema (Jev): SAAS/tecnologia",
+   "tipo": "categorica",
+   "hits_share": 0.0,
+   "regular_share": 0.2830188679245283,
+   "hits_n": 0,
+   "regular_n": 15,
+   "efeito": -0.2830188679245283,
+   "ic": [
+    -0.41509433962264153,
+    -0.16981132075471697
+   ],
+   "p": 0.00820115370387606,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.03499158913653786
+  },
+  {
+   "feature": "addresses_viewer",
+   "rotulo": "Gancho fala com você",
+   "tipo": "categorica",
+   "hits_share": 0.5555555555555556,
+   "regular_share": 0.2830188679245283,
+   "hits_n": 10,
+   "regular_n": 15,
+   "efeito": 0.2725366876310273,
+   "ic": [
+    0.011530398322851132,
+    0.5324947589098532
+   ],
+   "p": 0.04801865462093693,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.10243979652466545
+  },
+  {
+   "feature": "gancho_fala",
+   "rotulo": "Gancho com pessoa falando",
+   "tipo": "categorica",
+   "hits_share": 0.9444444444444444,
+   "regular_share": 0.6792452830188679,
+   "hits_n": 17,
+   "regular_n": 36,
+   "efeito": 0.26519916142557654,
+   "ic": [
+    0.09643605870020955,
+    0.4161425576519916
+   ],
+   "p": 0.029149114679958815,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.06662654783990586
+  },
+  {
+   "feature": "gancho_texto",
+   "rotulo": "Gancho já com texto na tela",
+   "tipo": "categorica",
+   "hits_share": 0.9444444444444444,
+   "regular_share": 0.6792452830188679,
+   "hits_n": 17,
+   "regular_n": 36,
+   "efeito": 0.26519916142557654,
+   "ic": [
+    0.09643605870020955,
+    0.4161425576519916
+   ],
+   "p": 0.029149114679958815,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.06662654783990586
+  },
+  {
+   "feature": "gancho_tipo_plano=illustrative",
+   "rotulo": "Tipo de plano no 2º frame: Imagem ilustrativa",
+   "tipo": "categorica",
+   "hits_share": 0.0,
+   "regular_share": 0.2641509433962264,
+   "hits_n": 0,
+   "regular_n": 14,
+   "efeito": -0.2641509433962264,
+   "ic": [
+    -0.37735849056603776,
+    -0.1509433962264151
+   ],
+   "p": 0.01479589739154031,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.04304261059357181
+  },
+  {
+   "feature": "hook_type=shock",
+   "rotulo": "Tipo de gancho (Jev): Afirmação chocante",
+   "tipo": "categorica",
+   "hits_share": 0.5,
+   "regular_share": 0.24528301886792453,
+   "hits_n": 9,
+   "regular_n": 13,
+   "efeito": 0.25471698113207547,
+   "ic": [
+    -0.0062893081761006275,
+    0.4968553459119497
+   ],
+   "p": 0.07440805700976416,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.14006222495955606
+  },
+  {
+   "feature": "likes_1k",
+   "rotulo": "Curtidas por 1 mil views",
+   "tipo": "numerica",
+   "hits_mediana": 10.35,
+   "regular_mediana": 25.4,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.2526205450733753,
+   "ic": [
+    -0.5807651991614255,
+    0.10062893081761007
+   ],
+   "p": 0.11269781176303129,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.18031649882085005
+  },
+  {
+   "feature": "binary_question",
+   "rotulo": "Gancho é pergunta binária",
+   "tipo": "categorica",
+   "hits_share": 0.3333333333333333,
+   "regular_share": 0.09433962264150944,
+   "hits_n": 6,
+   "regular_n": 5,
+   "efeito": 0.23899371069182387,
+   "ic": [
+    0.01572327044025157,
+    0.48008385744234805
+   ],
+   "p": 0.024872072203974395,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.06632552587726505
+  },
+  {
+   "feature": "cites_number",
+   "rotulo": "Gancho cita número",
+   "tipo": "categorica",
+   "hits_share": 0.6111111111111112,
+   "regular_share": 0.37735849056603776,
+   "hits_n": 11,
+   "regular_n": 20,
+   "efeito": 0.2337526205450734,
+   "ic": [
+    -0.027253668763102756,
+    0.49371069182389943
+   ],
+   "p": 0.1038339337174797,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.17960464210591084
+  },
+  {
+   "feature": "pct_jump",
+   "rotulo": "Cortes em salto (jump cut)",
+   "tipo": "numerica",
+   "hits_mediana": 0.127,
+   "regular_mediana": 0.049,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.23270440251572327,
+   "ic": [
+    -0.05348532494758909,
+    0.5052410901467506
+   ],
+   "p": 0.13299159510523714,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.20759663626183358
+  },
+  {
+   "feature": "pct_plano_ia",
+   "rotulo": "Planos com aparência de IA",
+   "tipo": "numerica",
+   "hits_mediana": 0.1195,
+   "regular_mediana": 0.254,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.22431865828092243,
+   "ic": [
+    -0.49266247379454925,
+    0.03988469601677168
+   ],
+   "p": 0.15569763837361358,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.23725354418836356
+  },
+  {
+   "feature": "hook_type=question",
+   "rotulo": "Tipo de gancho (Jev): Pergunta",
+   "tipo": "categorica",
+   "hits_share": 0.3333333333333333,
+   "regular_share": 0.11320754716981132,
+   "hits_n": 6,
+   "regular_n": 6,
+   "efeito": 0.220125786163522,
+   "ic": [
+    -0.0031446540880503138,
+    0.46121593291404617
+   ],
+   "p": 0.06235425028417996,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.12470850056835991
+  },
+  {
+   "feature": "corte_medio_s",
+   "rotulo": "Plano médio (s)",
+   "tipo": "numerica",
+   "hits_mediana": 2.49,
+   "regular_mediana": 2.75,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.2148846960167715,
+   "ic": [
+    -0.49266247379454925,
+    0.0744496855345913
+   ],
+   "p": 0.17756894463381812,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.2605314555527171
+  },
+  {
+   "feature": "cortes_por_10s",
+   "rotulo": "Cortes por 10 s",
+   "tipo": "numerica",
+   "hits_mediana": 3.5949999999999998,
+   "regular_mediana": 3.28,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.2138364779874214,
+   "ic": [
+    -0.07444968553459119,
+    0.49266247379454925
+   ],
+   "p": 0.17911537569249303,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.2605314555527171
+  },
+  {
+   "feature": "pct_close",
+   "rotulo": "Tempo em plano fechado",
+   "tipo": "numerica",
+   "hits_mediana": 0.9375,
+   "regular_mediana": 0.868,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.20440251572327045,
+   "ic": [
+    -0.07756813417190776,
+    0.4738207547169812
+   ],
+   "p": 0.1885719887795142,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.26819127293086464
+  },
+  {
+   "feature": "voz_ratio",
+   "rotulo": "Tempo com voz",
+   "tipo": "numerica",
+   "hits_mediana": 0.705,
+   "regular_mediana": 0.669,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.19077568134171907,
+   "ic": [
+    -0.08181341719077566,
+    0.44654088050314467
+   ],
+   "p": 0.23153392458419286,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.32213415594322486
+  },
+  {
+   "feature": "cor_legenda=white",
+   "rotulo": "Cor dominante da legenda: Branca",
+   "tipo": "categorica",
+   "hits_share": 0.05555555555555555,
+   "regular_share": 0.24528301886792453,
+   "hits_n": 1,
+   "regular_n": 13,
+   "efeito": -0.18972746331236898,
+   "ic": [
+    -0.33962264150943394,
+    -0.022012578616352224
+   ],
+   "p": 0.09809000159316655,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.17716313679242454
+  },
+  {
+   "feature": "voz",
+   "rotulo": "Tem voz",
+   "tipo": "categorica",
+   "hits_share": 1.0,
+   "regular_share": 0.8113207547169812,
+   "hits_n": 18,
+   "regular_n": 43,
+   "efeito": 0.18867924528301883,
+   "ic": [
+    0.09433962264150941,
+    0.30188679245283023
+   ],
+   "p": 0.05575354019714896,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.11510408298766237
+  },
+  {
+   "feature": "bpm",
+   "rotulo": "BPM da música",
+   "tipo": "numerica",
+   "hits_mediana": 124.5,
+   "regular_mediana": 133.35,
+   "hits_n": 16,
+   "regular_n": 26,
+   "efeito": -0.17307692307692307,
+   "ic": [
+    -0.5288461538461539,
+    0.19230769230769232
+   ],
+   "p": 0.35714695047584455,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.4481844084402755
+  },
+  {
+   "feature": "topic=news_opinion",
+   "rotulo": "Tema (Jev): Notícia/opinião",
+   "tipo": "categorica",
+   "hits_share": 0.0,
+   "regular_share": 0.16981132075471697,
+   "hits_n": 0,
+   "regular_n": 9,
+   "efeito": -0.16981132075471697,
+   "ic": [
+    -0.2830188679245283,
+    -0.07547169811320754
+   ],
+   "p": 0.0996542644457388,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.17716313679242454
+  },
+  {
+   "feature": "tells_case",
+   "rotulo": "Gancho conta um caso",
+   "tipo": "categorica",
+   "hits_share": 0.05555555555555555,
+   "regular_share": 0.20754716981132076,
+   "hits_n": 1,
+   "regular_n": 11,
+   "efeito": -0.1519916142557652,
+   "ic": [
+    -0.3018867924528302,
+    -0.0020964360587002184
+   ],
+   "p": 0.27267845531876156,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.37130683277448384
+  },
+  {
+   "feature": "comentarios_1k",
+   "rotulo": "Comentários por 1 mil views",
+   "tipo": "numerica",
+   "hits_mediana": 0.165,
+   "regular_mediana": 0.44,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.14675052410901468,
+   "ic": [
+    -0.4214098532494759,
+    0.11533018867924538
+   ],
+   "p": 0.3536167089564177,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.4481844084402755
+  },
+  {
+   "feature": "pct_still",
+   "rotulo": "Produção: foto/estática (fusão)",
+   "tipo": "numerica",
+   "hits_mediana": 0.0,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.1320754716981132,
+   "ic": [
+    -0.22641509433962265,
+    -0.05660377358490566
+   ],
+   "p": 0.11027286425118953,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.18031649882085005
+  },
+  {
+   "feature": "n_planos",
+   "rotulo": "Nº de planos",
+   "tipo": "numerica",
+   "hits_mediana": 9.5,
+   "regular_mediana": 10.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.1289308176100629,
+   "ic": [
+    -0.16142557651991615,
+    0.41509433962264153
+   ],
+   "p": 0.4179683087260744,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.5144225338167069
+  },
+  {
+   "feature": "pct_ai",
+   "rotulo": "Produção: IA (fusão)",
+   "tipo": "numerica",
+   "hits_mediana": 0.2235,
+   "regular_mediana": 0.516,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.12159329140461216,
+   "ic": [
+    -0.41826519916142557,
+    0.18451257861635229
+   ],
+   "p": 0.4445571069771611,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.5268824971581169
+  },
+  {
+   "feature": "ppm",
+   "rotulo": "Palavras faladas por minuto",
+   "tipo": "numerica",
+   "hits_mediana": 195.5,
+   "regular_mediana": 197.5,
+   "hits_n": 18,
+   "regular_n": 46,
+   "efeito": 0.11231884057971014,
+   "ic": [
+    -0.17149758454106281,
+    0.3864734299516908
+   ],
+   "p": 0.4921229548099523,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.5726521655970354
+  },
+  {
+   "feature": "fear_loss",
+   "rotulo": "Gancho de medo de perda",
+   "tipo": "categorica",
+   "hits_share": 0.3888888888888889,
+   "regular_share": 0.2830188679245283,
+   "hits_n": 7,
+   "regular_n": 15,
+   "efeito": 0.1058700209643606,
+   "ic": [
+    -0.13836477987421386,
+    0.3648060796645703
+   ],
+   "p": 0.5559223835426756,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.6241935534514252
+  },
+  {
+   "feature": "gancho_tipo_plano=person_talking",
+   "rotulo": "Tipo de plano no 2º frame: Pessoa falando",
+   "tipo": "categorica",
+   "hits_share": 0.5555555555555556,
+   "regular_share": 0.660377358490566,
+   "hits_n": 10,
+   "regular_n": 35,
+   "efeito": -0.10482180293501042,
+   "ic": [
+    -0.3825995807127882,
+    0.15513626834381555
+   ],
+   "p": 0.5720392294574834,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.6312157014703266
+  },
+  {
+   "feature": "duracao",
+   "rotulo": "Duração (s)",
+   "tipo": "numerica",
+   "hits_mediana": 23.884999999999998,
+   "regular_mediana": 24.57,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.10167714884696016,
+   "ic": [
+    -0.3690251572327044,
+    0.1740041928721174
+   ],
+   "p": 0.5257790027884418,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.6008902889010763
+  },
+  {
+   "feature": "cor_legenda=none",
+   "rotulo": "Cor dominante da legenda: Sem legenda",
+   "tipo": "categorica",
+   "hits_share": 0.05555555555555555,
+   "regular_share": 0.1509433962264151,
+   "hits_n": 1,
+   "regular_n": 8,
+   "efeito": -0.09538784067085954,
+   "ic": [
+    -0.22641509433962265,
+    0.053459119496855334
+   ],
+   "p": 0.4317847382804289,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.5214004386782538
+  },
+  {
+   "feature": "pct_documento",
+   "rotulo": "Tempo com documentos",
+   "tipo": "numerica",
+   "hits_mediana": 0.0,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.09014675052410902,
+   "ic": [
+    -0.03773584905660377,
+    0.25366876310272535
+   ],
+   "p": 0.10704778950588595,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.18029101390465002
+  },
+  {
+   "feature": "hook_type=story",
+   "rotulo": "Tipo de gancho (Jev): História/caso",
+   "tipo": "categorica",
+   "hits_share": 0.05555555555555555,
+   "regular_share": 0.1320754716981132,
+   "hits_n": 1,
+   "regular_n": 7,
+   "efeito": -0.07651991614255765,
+   "ic": [
+    -0.20754716981132076,
+    0.07232704402515722
+   ],
+   "p": 0.6698512115700517,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.7266182633980222
+  },
+  {
+   "feature": "rotulos",
+   "rotulo": "Rótulos de texto (nº)",
+   "tipo": "numerica",
+   "hits_mediana": 20.5,
+   "regular_mediana": 15.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.06289308176100629,
+   "ic": [
+    -0.2474056603773585,
+    0.3710953878406709
+   ],
+   "p": 0.6959601477723301,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.7301876960234283
+  },
+  {
+   "feature": "planos_3s",
+   "rotulo": "Cortes nos 3 primeiros s",
+   "tipo": "numerica",
+   "hits_mediana": 1.0,
+   "regular_mediana": 1.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.06184486373165619,
+   "ic": [
+    -0.25366876310272535,
+    0.37319182389937117
+   ],
+   "p": 0.6814087468294969,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.72683599661813
+  },
+  {
+   "feature": "pct_tela",
+   "rotulo": "Tempo em tela/gravação",
+   "tipo": "numerica",
+   "hits_mediana": 0.0,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.05660377358490566,
+   "ic": [
+    -0.1320754716981132,
+    0.0
+   ],
+   "p": 0.31495295189522277,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.41136712084273996
+  },
+  {
+   "feature": "pct_cartao",
+   "rotulo": "Tempo em cartão de texto",
+   "tipo": "numerica",
+   "hits_mediana": 0.0,
+   "regular_mediana": 0.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.05660377358490566,
+   "ic": [
+    -0.1320754716981132,
+    0.0
+   ],
+   "p": 0.31495295189522277,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.41136712084273996
+  },
+  {
+   "feature": "primeiro_corte_s",
+   "rotulo": "Primeiro corte (s)",
+   "tipo": "numerica",
+   "hits_mediana": 2.37,
+   "regular_mediana": 2.06,
+   "hits_n": 17,
+   "regular_n": 44,
+   "efeito": -0.0427807486631016,
+   "ic": [
+    -0.3877005347593583,
+    0.3048128342245989
+   ],
+   "p": 0.8030846211944014,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.8289905767168014
+  },
+  {
+   "feature": "texto_estilizado",
+   "rotulo": "Textos estilizados (nº)",
+   "tipo": "numerica",
+   "hits_mediana": 0.0,
+   "regular_mediana": 1.0,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": -0.033542976939203356,
+   "ic": [
+    -0.3312368972746331,
+    0.27568134171907754
+   ],
+   "p": 0.8275353568530721,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.8406708387078827
+  },
+  {
+   "feature": "plano_mais_longo_s",
+   "rotulo": "Plano mais longo (s)",
+   "tipo": "numerica",
+   "hits_mediana": 5.05,
+   "regular_mediana": 4.72,
+   "hits_n": 18,
+   "regular_n": 53,
+   "efeito": 0.006289308176100629,
+   "ic": [
+    -0.25157232704402516,
+    0.2851153039832285
+   ],
+   "p": 0.9736372161285388,
+   "perfis": [],
+   "consistentes": 0,
+   "n_perfis": 0,
+   "q": 0.9736372161285388
+  }
+ ],
+ "molde": [
+  {
+   "feature": "duracao",
+   "rotulo": "Duração (s)",
+   "tipo": "numerica",
+   "hits": 23.884999999999998,
+   "regular": 24.57
+  },
+  {
+   "feature": "n_planos",
+   "rotulo": "Nº de planos",
+   "tipo": "numerica",
+   "hits": 9.5,
+   "regular": 10.0
+  },
+  {
+   "feature": "cortes_por_10s",
+   "rotulo": "Cortes por 10 s",
+   "tipo": "numerica",
+   "hits": 3.5949999999999998,
+   "regular": 3.28
+  },
+  {
+   "feature": "corte_medio_s",
+   "rotulo": "Plano médio (s)",
+   "tipo": "numerica",
+   "hits": 2.49,
+   "regular": 2.75
+  },
+  {
+   "feature": "primeiro_corte_s",
+   "rotulo": "Primeiro corte (s)",
+   "tipo": "numerica",
+   "hits": 2.37,
+   "regular": 2.06
+  },
+  {
+   "feature": "planos_3s",
+   "rotulo": "Cortes nos 3 primeiros s",
+   "tipo": "numerica",
+   "hits": 1.0,
+   "regular": 1.0
+  },
+  {
+   "feature": "plano_mais_longo_s",
+   "rotulo": "Plano mais longo (s)",
+   "tipo": "numerica",
+   "hits": 5.05,
+   "regular": 4.72
+  },
+  {
+   "feature": "pct_falando",
+   "rotulo": "Tempo com pessoa falando",
+   "tipo": "numerica",
+   "hits": 0.5335000000000001,
+   "regular": 0.393
+  },
+  {
+   "feature": "pct_ilustrativo",
+   "rotulo": "Tempo com imagens ilustrativas",
+   "tipo": "numerica",
+   "hits": 0.3415,
+   "regular": 0.573
+  },
+  {
+   "feature": "pct_documento",
+   "rotulo": "Tempo com documentos",
+   "tipo": "numerica",
+   "hits": 0.0,
+   "regular": 0.0
+  },
+  {
+   "feature": "pct_split",
+   "rotulo": "Tempo em tela dividida",
+   "tipo": "numerica",
+   "hits": 0.063,
+   "regular": 0.0
+  },
+  {
+   "feature": "pct_tela",
+   "rotulo": "Tempo em tela/gravação",
+   "tipo": "numerica",
+   "hits": 0.0,
+   "regular": 0.0
+  },
+  {
+   "feature": "pct_cartao",
+   "rotulo": "Tempo em cartão de texto",
+   "tipo": "numerica",
+   "hits": 0.0,
+   "regular": 0.0
+  },
+  {
+   "feature": "pct_close",
+   "rotulo": "Tempo em plano fechado",
+   "tipo": "numerica",
+   "hits": 0.9375,
+   "regular": 0.868
+  },
+  {
+   "feature": "face_h_medio",
+   "rotulo": "Rosto no quadro (altura da face)",
+   "tipo": "numerica",
+   "hits": 0.309,
+   "regular": 0.2105
+  },
+  {
+   "feature": "pct_camera_fixo",
+   "rotulo": "Tempo com câmera fixa",
+   "tipo": "numerica",
+   "hits": 0.4185,
+   "regular": 0.197
+  },
+  {
+   "feature": "pct_jump",
+   "rotulo": "Cortes em salto (jump cut)",
+   "tipo": "numerica",
+   "hits": 0.127,
+   "regular": 0.049
+  },
+  {
+   "feature": "pct_plano_ia",
+   "rotulo": "Planos com aparência de IA",
+   "tipo": "numerica",
+   "hits": 0.1195,
+   "regular": 0.254
+  },
+  {
+   "feature": "pct_live",
+   "rotulo": "Produção: filmado (fusão)",
+   "tipo": "numerica",
+   "hits": 0.6255,
+   "regular": 0.199
+  },
+  {
+   "feature": "pct_ai",
+   "rotulo": "Produção: IA (fusão)",
+   "tipo": "numerica",
+   "hits": 0.2235,
+   "regular": 0.516
+  },
+  {
+   "feature": "pct_still",
+   "rotulo": "Produção: foto/estática (fusão)",
+   "tipo": "numerica",
+   "hits": 0.0,
+   "regular": 0.0
+  },
+  {
+   "feature": "linhas_por_10s",
+   "rotulo": "Linhas de legenda por 10 s",
+   "tipo": "numerica",
+   "hits": 9.71,
+   "regular": 0.0
+  },
+  {
+   "feature": "palavras_por_10s",
+   "rotulo": "Palavras na tela por 10 s",
+   "tipo": "numerica",
+   "hits": 25.6,
+   "regular": 0.0
+  },
+  {
+   "feature": "altura_legenda",
+   "rotulo": "Altura da legenda (fração da tela)",
+   "tipo": "numerica",
+   "hits": 0.028,
+   "regular": 0.029
+  },
+  {
+   "feature": "texto_estilizado",
+   "rotulo": "Textos estilizados (nº)",
+   "tipo": "numerica",
+   "hits": 0.0,
+   "regular": 1.0
+  },
+  {
+   "feature": "rotulos",
+   "rotulo": "Rótulos de texto (nº)",
+   "tipo": "numerica",
+   "hits": 20.5,
+   "regular": 15.0
+  },
+  {
+   "feature": "voz_ratio",
+   "rotulo": "Tempo com voz",
+   "tipo": "numerica",
+   "hits": 0.705,
+   "regular": 0.669
+  },
+  {
+   "feature": "musica_ratio",
+   "rotulo": "Tempo com música",
+   "tipo": "numerica",
+   "hits": 0.6615,
+   "regular": 0.228
+  },
+  {
+   "feature": "bpm",
+   "rotulo": "BPM da música",
+   "tipo": "numerica",
+   "hits": 124.5,
+   "regular": 133.35
+  },
+  {
+   "feature": "ppm",
+   "rotulo": "Palavras faladas por minuto",
+   "tipo": "numerica",
+   "hits": 195.5,
+   "regular": 197.5
+  },
+  {
+   "feature": "likes_1k",
+   "rotulo": "Curtidas por 1 mil views",
+   "tipo": "numerica",
+   "hits": 10.35,
+   "regular": 25.4
+  },
+  {
+   "feature": "comentarios_1k",
+   "rotulo": "Comentários por 1 mil views",
+   "tipo": "numerica",
+   "hits": 0.165,
+   "regular": 0.44
+  },
+  {
+   "feature": "gancho_tipo_plano",
+   "rotulo": "Tipo de plano no 2º frame",
+   "tipo": "categorica",
+   "valor": "Pessoa falando",
+   "hits": 0.556,
+   "regular": 0.66,
+   "distrib_hits": {
+    "Pessoa falando": 0.556,
+    "Tela dividida": 0.444
+   }
+  },
+  {
+   "feature": "gancho_cor",
+   "rotulo": "Cor da legenda no gancho",
+   "tipo": "categorica",
+   "valor": "Amarela",
+   "hits": 0.833,
+   "regular": 0.491,
+   "distrib_hits": {
+    "Amarela": 0.833,
+    "Sem legenda": 0.056,
+    "red": 0.056,
+    "Branca": 0.056
+   }
+  },
+  {
+   "feature": "gancho_pos",
+   "rotulo": "Posição da legenda no gancho",
+   "tipo": "categorica",
+   "valor": "Meio",
+   "hits": 0.889,
+   "regular": 0.528,
+   "distrib_hits": {
+    "Meio": 0.889,
+    "Sem legenda": 0.056,
+    "Terço inferior": 0.056
+   }
+  },
+  {
+   "feature": "cor_legenda",
+   "rotulo": "Cor dominante da legenda",
+   "tipo": "categorica",
+   "valor": "Amarela",
+   "hits": 0.889,
+   "regular": 0.547,
+   "distrib_hits": {
+    "Amarela": 0.889,
+    "Sem legenda": 0.056,
+    "Branca": 0.056
+   }
+  },
+  {
+   "feature": "faixa_legenda",
+   "rotulo": "Faixa da legenda",
+   "tipo": "categorica",
+   "valor": "Meio",
+   "hits": 0.778,
+   "regular": 0.358,
+   "distrib_hits": {
+    "Meio": 0.778
+   }
+  },
+  {
+   "feature": "estilo_legenda",
+   "rotulo": "Estilo da legenda",
+   "tipo": "categorica",
+   "valor": "Cor única",
+   "hits": 0.889,
+   "regular": 0.585,
+   "distrib_hits": {
+    "Cor única": 0.889,
+    "none": 0.056,
+    "Palavra em caixa": 0.056
+   }
+  },
+  {
+   "feature": "hook_type",
+   "rotulo": "Tipo de gancho (Jev)",
+   "tipo": "categorica",
+   "valor": "Afirmação chocante",
+   "hits": 0.5,
+   "regular": 0.245,
+   "distrib_hits": {
+    "Afirmação chocante": 0.5,
+    "Pergunta": 0.333,
+    "História/caso": 0.056,
+    "Número": 0.056,
+    "Notícia": 0.056
+   }
+  },
+  {
+   "feature": "topic",
+   "rotulo": "Tema (Jev)",
+   "tipo": "categorica",
+   "valor": "Direito do consumidor",
+   "hits": 0.5,
+   "regular": 0.057,
+   "distrib_hits": {
+    "Direito do consumidor": 0.5,
+    "Dinheiro/investimento": 0.278,
+    "Imóveis/aluguel": 0.167,
+    "Outro": 0.056
+   }
+  },
+  {
+   "feature": "gancho_split",
+   "rotulo": "Gancho em tela dividida",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.444,
+   "regular": 0.019
+  },
+  {
+   "feature": "gancho_fala",
+   "rotulo": "Gancho com pessoa falando",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.944,
+   "regular": 0.679
+  },
+  {
+   "feature": "gancho_texto",
+   "rotulo": "Gancho já com texto na tela",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.944,
+   "regular": 0.679
+  },
+  {
+   "feature": "tem_legenda",
+   "rotulo": "Legenda queimada detectada",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.778,
+   "regular": 0.453
+  },
+  {
+   "feature": "voz",
+   "rotulo": "Tem voz",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 1.0,
+   "regular": 0.811
+  },
+  {
+   "feature": "musica",
+   "rotulo": "Tem música",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.889,
+   "regular": 0.491
+  },
+  {
+   "feature": "beat_sync",
+   "rotulo": "Cortes no beat",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.0,
+   "regular": 0.0
+  },
+  {
+   "feature": "promises_money",
+   "rotulo": "Gancho promete dinheiro/benefício",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.278,
+   "regular": 0.0
+  },
+  {
+   "feature": "binary_question",
+   "rotulo": "Gancho é pergunta binária",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.333,
+   "regular": 0.094
+  },
+  {
+   "feature": "addresses_viewer",
+   "rotulo": "Gancho fala com você",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.556,
+   "regular": 0.283
+  },
+  {
+   "feature": "tells_case",
+   "rotulo": "Gancho conta um caso",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.056,
+   "regular": 0.208
+  },
+  {
+   "feature": "cites_number",
+   "rotulo": "Gancho cita número",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.611,
+   "regular": 0.377
+  },
+  {
+   "feature": "fear_loss",
+   "rotulo": "Gancho de medo de perda",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.389,
+   "regular": 0.283
+  },
+  {
+   "feature": "unknown_right",
+   "rotulo": "Gancho revela direito desconhecido",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.722,
+   "regular": 0.321
+  },
+  {
+   "feature": "cta_comment",
+   "rotulo": "Legenda pede comentário",
+   "tipo": "categorica",
+   "valor": "sim",
+   "hits": 0.667,
+   "regular": 0.038
+  },
+  {
+   "feature": "collab",
+   "rotulo": "É colaboração",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.056,
+   "regular": 0.0
+  },
+  {
+   "feature": "pinned",
+   "rotulo": "É fixado",
+   "tipo": "categorica",
+   "valor": "não",
+   "hits": 0.333,
+   "regular": 0.0
+  }
+ ],
+ "regras": {
+  "arvore": "|--- topic <= 2.5\n|   |--- ppm <= 126.0\n|   |   |--- class: 0\n|   |--- ppm >  126.0\n|   |   |--- class: 1\n|--- topic >  2.5\n|   |--- pct_falando <= 0.6\n|   |   |--- class: 0\n|   |--- pct_falando >  0.6\n|   |   |--- class: 0\n",
+  "folhas": [
+   {
+    "n": 22,
+    "hits": 17,
+    "taxa": 0.773
+   }
+  ],
+  "features": [
+   "duracao",
+   "cortes_por_10s",
+   "primeiro_corte_s",
+   "pct_falando",
+   "pct_ilustrativo",
+   "linhas_por_10s",
+   "gancho_split",
+   "gancho_texto",
+   "cor_legenda",
+   "faixa_legenda",
+   "hook_type",
+   "topic",
+   "musica",
+   "ppm",
+   "binary_question",
+   "fear_loss",
+   "unknown_right",
+   "cites_number",
+   "promises_money"
+  ],
+  "regras": [
+   {
+    "n": 22,
+    "hits": 17,
+    "taxa": 0.773,
+    "texto": "Tema de bolso do consumidor (direito do consumidor, dinheiro ou imóvel) e Palavras faladas por minuto > 126 palavras/min"
+   }
+  ]
+ },
+ "taxas": {
+  "topic": [
+   {
+    "nivel": "money",
+    "n": 6,
+    "hits": 5,
+    "taxa": 0.833,
+    "mediana": 190000.0,
+    "p90": 270000.0,
+    "n_recente": 2,
+    "hits_recente": 1,
+    "de": "2026-07",
+    "ate": "2026-10",
+    "perfis": {
+     "_gusttavoleal": 3,
+     "eu.tenho.direito": 1,
+     "lucianopope": 2
+    }
+   },
+   {
+    "nivel": "consumer_rights",
+    "n": 12,
+    "hits": 9,
+    "taxa": 0.75,
+    "mediana": 166500.0,
+    "p90": 1974500.0000000005,
+    "n_recente": 3,
+    "hits_recente": 0,
+    "de": "2023-12",
+    "ate": "2026-10",
+    "perfis": {
+     "eu.tenho.direito": 12
+    }
+   },
+   {
+    "nivel": "real_estate",
+    "n": 5,
+    "hits": 3,
+    "taxa": 0.6,
+    "mediana": 206000.0,
+    "p90": 706400.0,
+    "n_recente": 2,
+    "hits_recente": 0,
+    "de": "2026-01",
+    "ate": "2026-11",
+    "perfis": {
+     "m.escanhoela": 5
+    }
+   },
+   {
+    "nivel": "other",
+    "n": 7,
+    "hits": 1,
+    "taxa": 0.143,
+    "mediana": 3106.0,
+    "p90": 110488.0000000001,
+    "n_recente": 6,
+    "hits_recente": 0,
+    "de": "2026-08",
+    "ate": "2026-11",
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "lucianopope": 6
+    }
+   },
+   {
+    "nivel": "saas_tech",
+    "n": 15,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 2522.0,
+    "p90": 4515.0,
+    "n_recente": 15,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-10",
+    "perfis": {
+     "lucianopope": 15
+    }
+   },
+   {
+    "nivel": "news_opinion",
+    "n": 9,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 2668.0,
+    "p90": 11340.0,
+    "n_recente": 9,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-12",
+    "perfis": {
+     "lucianopope": 7,
+     "_gusttavoleal": 1,
+     "m.escanhoela": 1
+    }
+   },
+   {
+    "nivel": "promo",
+    "n": 6,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 3070.0,
+    "p90": 3390.0,
+    "n_recente": 6,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-10",
+    "perfis": {
+     "lucianopope": 6
+    }
+   },
+   {
+    "nivel": "personal",
+    "n": 4,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 2284.5,
+    "p90": 3248.1000000000004,
+    "n_recente": 4,
+    "hits_recente": 0,
+    "de": "2026-10",
+    "ate": "2026-11",
+    "perfis": {
+     "lucianopope": 3,
+     "_gusttavoleal": 1
+    }
+   }
+  ],
+  "hook_type": [
+   {
+    "nivel": "question",
+    "n": 12,
+    "hits": 6,
+    "taxa": 0.5,
+    "mediana": 56635.5,
+    "p90": 781300.0000000002,
+    "n_recente": 6,
+    "hits_recente": 0,
+    "de": "2025-05",
+    "ate": "2026-10",
+    "perfis": {
+     "eu.tenho.direito": 3,
+     "m.escanhoela": 2,
+     "_gusttavoleal": 1,
+     "lucianopope": 6
+    }
+   },
+   {
+    "nivel": "news",
+    "n": 2,
+    "hits": 1,
+    "taxa": 0.5,
+    "mediana": 146255.0,
+    "p90": 261251.0,
+    "n_recente": 2,
+    "hits_recente": 1,
+    "de": "2026-10",
+    "ate": "2026-12",
+    "perfis": {
+     "lucianopope": 2
+    }
+   },
+   {
+    "nivel": "shock",
+    "n": 22,
+    "hits": 9,
+    "taxa": 0.409,
+    "mediana": 10107.0,
+    "p90": 460900.00000000047,
+    "n_recente": 13,
+    "hits_recente": 0,
+    "de": "2023-12",
+    "ate": "2026-11",
+    "perfis": {
+     "eu.tenho.direito": 8,
+     "m.escanhoela": 2,
+     "_gusttavoleal": 3,
+     "lucianopope": 9
+    }
+   },
+   {
+    "nivel": "number",
+    "n": 6,
+    "hits": 1,
+    "taxa": 0.167,
+    "mediana": 3558.5,
+    "p90": 74779.5,
+    "n_recente": 5,
+    "hits_recente": 0,
+    "de": "2026-08",
+    "ate": "2026-10",
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "lucianopope": 5
+    }
+   },
+   {
+    "nivel": "story",
+    "n": 8,
+    "hits": 1,
+    "taxa": 0.125,
+    "mediana": 2647.0,
+    "p90": 167273.5999999999,
+    "n_recente": 7,
+    "hits_recente": 0,
+    "de": "2024-03",
+    "ate": "2026-12",
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "lucianopope": 7
+    }
+   },
+   {
+    "nivel": "myth",
+    "n": 6,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 2190.5,
+    "p90": 3051.5,
+    "n_recente": 6,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-10",
+    "perfis": {
+     "lucianopope": 6
+    }
+   },
+   {
+    "nivel": "none",
+    "n": 6,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 2377.5,
+    "p90": 3166.5,
+    "n_recente": 6,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-11",
+    "perfis": {
+     "lucianopope": 4,
+     "_gusttavoleal": 1,
+     "m.escanhoela": 1
+    }
+   },
+   {
+    "nivel": "command",
+    "n": 2,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 11916.5,
+    "p90": 15743.3,
+    "n_recente": 2,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-11",
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "m.escanhoela": 1
+    }
+   }
+  ],
+  "combinacoes": [
+   {
+    "tema_massa": true,
+    "gancho_perda": true,
+    "n": 14,
+    "hits": 11,
+    "taxa": 0.786,
+    "mediana": 160500.0,
+    "p90": 852700.0,
+    "n_recente": 3,
+    "hits_recente": 0,
+    "de": "2025-05",
+    "ate": "2026-10",
+    "perfis": {
+     "eu.tenho.direito": 9,
+     "m.escanhoela": 3,
+     "_gusttavoleal": 2
+    }
+   },
+   {
+    "tema_massa": true,
+    "gancho_perda": false,
+    "n": 9,
+    "hits": 6,
+    "taxa": 0.667,
+    "mediana": 204000.0,
+    "p90": 860000.0000000002,
+    "n_recente": 4,
+    "hits_recente": 1,
+    "de": "2023-12",
+    "ate": "2026-11",
+    "perfis": {
+     "eu.tenho.direito": 4,
+     "lucianopope": 2,
+     "_gusttavoleal": 1,
+     "m.escanhoela": 2
+    }
+   },
+   {
+    "tema_massa": false,
+    "gancho_perda": true,
+    "n": 14,
+    "hits": 1,
+    "taxa": 0.071,
+    "mediana": 3020.5,
+    "p90": 4250.9000000000015,
+    "n_recente": 13,
+    "hits_recente": 0,
+    "de": "2026-08",
+    "ate": "2026-10",
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "lucianopope": 13
+    }
+   },
+   {
+    "tema_massa": false,
+    "gancho_perda": false,
+    "n": 34,
+    "hits": 0,
+    "taxa": 0.0,
+    "mediana": 2675.0,
+    "p90": 4347.9,
+    "n_recente": 34,
+    "hits_recente": 0,
+    "de": "2026-09",
+    "ate": "2026-12",
+    "perfis": {
+     "lucianopope": 30,
+     "_gusttavoleal": 3,
+     "m.escanhoela": 1
+    }
+   }
+  ],
+  "por_perfil": {
+   "_gusttavoleal": [
+    {
+     "nivel": "money",
+     "n": 3,
+     "hits": 3,
+     "taxa": 1.0,
+     "mediana": 176000.0,
+     "p90": 235200.0,
+     "n_recente": 0,
+     "hits_recente": 0,
+     "de": "2026-07",
+     "ate": "2026-09",
+     "perfis": {
+      "_gusttavoleal": 3
+     }
+    },
+    {
+     "nivel": "news_opinion",
+     "n": 1,
+     "hits": 0,
+     "taxa": 0.0,
+     "mediana": 10400.0,
+     "p90": 10400.0,
+     "n_recente": 1,
+     "hits_recente": 0,
+     "de": "2026-09",
+     "ate": "2026-09",
+     "perfis": {
+      "_gusttavoleal": 1
+     }
+    },
+    {
+     "nivel": "personal",
+     "n": 1,
+     "hits": 0,
+     "taxa": 0.0,
+     "mediana": 2261.0,
+     "p90": 2261.0,
+     "n_recente": 1,
+     "hits_recente": 0,
+     "de": "2026-10",
+     "ate": "2026-10",
+     "perfis": {
+      "_gusttavoleal": 1
+     }
+    }
+   ],
+   "eu.tenho.direito": [
+    {
+     "nivel": "consumer_rights",
+     "n": 12,
+     "hits": 9,
+     "taxa": 0.75,
+     "mediana": 166500.0,
+     "p90": 1974500.0000000005,
+     "n_recente": 3,
+     "hits_recente": 0,
+     "de": "2023-12",
+     "ate": "2026-10",
+     "perfis": {
+      "eu.tenho.direito": 12
+     }
+    },
+    {
+     "nivel": "money",
+     "n": 1,
+     "hits": 1,
+     "taxa": 1.0,
+     "mediana": 204000.0,
+     "p90": 204000.0,
+     "n_recente": 0,
+     "hits_recente": 0,
+     "de": "2026-08",
+     "ate": "2026-08",
+     "perfis": {
+      "eu.tenho.direito": 1
+     }
+    },
+    {
+     "nivel": "other",
+     "n": 1,
+     "hits": 1,
+     "taxa": 1.0,
+     "mediana": 271000.0,
+     "p90": 271000.0,
+     "n_recente": 0,
+     "hits_recente": 0,
+     "de": "2026-08",
+     "ate": "2026-08",
+     "perfis": {
+      "eu.tenho.direito": 1
+     }
+    }
+   ],
+   "m.escanhoela": [
+    {
+     "nivel": "news_opinion",
+     "n": 1,
+     "hits": 0,
+     "taxa": 0.0,
+     "mediana": 15100.0,
+     "p90": 15100.0,
+     "n_recente": 1,
+     "hits_recente": 0,
+     "de": "2026-11",
+     "ate": "2026-11",
+     "perfis": {
+      "m.escanhoela": 1
+     }
+    },
+    {
+     "nivel": "real_estate",
+     "n": 5,
+     "hits": 3,
+     "taxa": 0.6,
+     "mediana": 206000.0,
+     "p90": 706400.0,
+     "n_recente": 2,
+     "hits_recente": 0,
+     "de": "2026-01",
+     "ate": "2026-11",
+     "perfis": {
+      "m.escanhoela": 5
+     }
+    }
+   ]
+  }
+ },
+ "taxas_catalogo": {
+  "tema": [
+   {
+    "nivel": "consumer_rights",
+    "n": 38,
+    "hits": 9,
+    "taxa": 0.237,
+    "super": 2,
+    "mediana": 6798.5,
+    "p90": 310600.00000000146,
+    "de": "2023-12",
+    "ate": "2026-10",
+    "decompostos": 11,
+    "perfis": {
+     "eu.tenho.direito": 38
+    }
+   },
+   {
+    "nivel": "money",
+    "n": 30,
+    "hits": 4,
+    "taxa": 0.133,
+    "super": 0,
+    "mediana": 2792.0,
+    "p90": 110300.0000000001,
+    "de": "2026-01",
+    "ate": "2026-12",
+    "decompostos": 9,
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "_gusttavoleal": 17,
+     "m.escanhoela": 2,
+     "lucianopope": 10
+    }
+   },
+   {
+    "nivel": "other",
+    "n": 28,
+    "hits": 2,
+    "taxa": 0.071,
+    "super": 0,
+    "mediana": 2697.0,
+    "p90": 60970.00000000003,
+    "de": "2024-12",
+    "ate": "2026-12",
+    "decompostos": 8,
+    "perfis": {
+     "eu.tenho.direito": 4,
+     "_gusttavoleal": 9,
+     "m.escanhoela": 4,
+     "lucianopope": 11
+    }
+   },
+   {
+    "nivel": "real_estate",
+    "n": 61,
+    "hits": 3,
+    "taxa": 0.049,
+    "super": 0,
+    "mediana": 1055.0,
+    "p90": 5063.0,
+    "de": "2025-01",
+    "ate": "2026-12",
+    "decompostos": 6,
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "_gusttavoleal": 2,
+     "m.escanhoela": 58
+    }
+   },
+   {
+    "nivel": "saas_tech",
+    "n": 82,
+    "hits": 0,
+    "taxa": 0.0,
+    "super": 0,
+    "mediana": 1407.5,
+    "p90": 2520.8,
+    "de": "2026-07",
+    "ate": "2026-12",
+    "decompostos": 18,
+    "perfis": {
+     "_gusttavoleal": 2,
+     "lucianopope": 80
+    }
+   },
+   {
+    "nivel": "news_opinion",
+    "n": 26,
+    "hits": 0,
+    "taxa": 0.0,
+    "super": 0,
+    "mediana": 1055.0,
+    "p90": 3465.0,
+    "de": "2025-02",
+    "ate": "2026-12",
+    "decompostos": 6,
+    "perfis": {
+     "eu.tenho.direito": 2,
+     "_gusttavoleal": 2,
+     "m.escanhoela": 1,
+     "lucianopope": 21
+    }
+   },
+   {
+    "nivel": "personal",
+    "n": 25,
+    "hits": 0,
+    "taxa": 0.0,
+    "super": 0,
+    "mediana": 1993.0,
+    "p90": 3463.8000000000006,
+    "de": "2025-11",
+    "ate": "2026-12",
+    "decompostos": 7,
+    "perfis": {
+     "_gusttavoleal": 10,
+     "m.escanhoela": 2,
+     "lucianopope": 13
+    }
+   },
+   {
+    "nivel": "promo",
+    "n": 24,
+    "hits": 0,
+    "taxa": 0.0,
+    "super": 0,
+    "mediana": 1429.5,
+    "p90": 2775.0999999999995,
+    "de": "2026-07",
+    "ate": "2026-12",
+    "decompostos": 6,
+    "perfis": {
+     "eu.tenho.direito": 1,
+     "_gusttavoleal": 2,
+     "m.escanhoela": 2,
+     "lucianopope": 19
+    }
+   }
+  ],
+  "perfil": {
+   "_gusttavoleal": [
+    {
+     "nivel": "money",
+     "n": 17,
+     "hits": 3,
+     "taxa": 0.176,
+     "super": 0,
+     "mediana": 10400.0,
+     "p90": 132200.00000000003,
+     "de": "2026-01",
+     "ate": "2026-12",
+     "decompostos": 4,
+     "perfis": {
+      "_gusttavoleal": 17
+     }
+    },
+    {
+     "nivel": "other",
+     "n": 9,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 2663.0,
+     "p90": 57180.00000000001,
+     "de": "2024-12",
+     "ate": "2026-12",
+     "decompostos": 0,
+     "perfis": {
+      "_gusttavoleal": 9
+     }
+    },
+    {
+     "nivel": "personal",
+     "n": 10,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 1886.5,
+     "p90": 5011.599999999998,
+     "de": "2025-11",
+     "ate": "2026-12",
+     "decompostos": 2,
+     "perfis": {
+      "_gusttavoleal": 10
+     }
+    }
+   ],
+   "eu.tenho.direito": [
+    {
+     "nivel": "consumer_rights",
+     "n": 38,
+     "hits": 9,
+     "taxa": 0.237,
+     "super": 2,
+     "mediana": 6798.5,
+     "p90": 310600.00000000146,
+     "de": "2023-12",
+     "ate": "2026-10",
+     "decompostos": 11,
+     "perfis": {
+      "eu.tenho.direito": 38
+     }
+    },
+    {
+     "nivel": "other",
+     "n": 4,
+     "hits": 2,
+     "taxa": 0.5,
+     "super": 0,
+     "mediana": 117350.0,
+     "p90": 250900.0,
+     "de": "2024-12",
+     "ate": "2026-08",
+     "decompostos": 2,
+     "perfis": {
+      "eu.tenho.direito": 4
+     }
+    }
+   ],
+   "lucianopope": [
+    {
+     "nivel": "money",
+     "n": 10,
+     "hits": 1,
+     "taxa": 0.1,
+     "super": 0,
+     "mediana": 1481.5,
+     "p90": 32178.799999999897,
+     "de": "2026-09",
+     "ate": "2026-11",
+     "decompostos": 4,
+     "perfis": {
+      "lucianopope": 10
+     }
+    },
+    {
+     "nivel": "news_opinion",
+     "n": 21,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 997.0,
+     "p90": 2692.0,
+     "de": "2026-09",
+     "ate": "2026-12",
+     "decompostos": 6,
+     "perfis": {
+      "lucianopope": 21
+     }
+    },
+    {
+     "nivel": "other",
+     "n": 11,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 2931.0,
+     "p90": 3411.0,
+     "de": "2026-09",
+     "ate": "2026-11",
+     "decompostos": 6,
+     "perfis": {
+      "lucianopope": 11
+     }
+    },
+    {
+     "nivel": "personal",
+     "n": 13,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 2142.0,
+     "p90": 3082.8,
+     "de": "2026-09",
+     "ate": "2026-12",
+     "decompostos": 5,
+     "perfis": {
+      "lucianopope": 13
+     }
+    },
+    {
+     "nivel": "promo",
+     "n": 19,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 1497.0,
+     "p90": 2518.5999999999995,
+     "de": "2026-09",
+     "ate": "2026-12",
+     "decompostos": 6,
+     "perfis": {
+      "lucianopope": 19
+     }
+    },
+    {
+     "nivel": "saas_tech",
+     "n": 80,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 1390.0,
+     "p90": 2555.600000000003,
+     "de": "2026-09",
+     "ate": "2026-12",
+     "decompostos": 18,
+     "perfis": {
+      "lucianopope": 80
+     }
+    }
+   ],
+   "m.escanhoela": [
+    {
+     "nivel": "other",
+     "n": 4,
+     "hits": 0,
+     "taxa": 0.0,
+     "super": 0,
+     "mediana": 801.0,
+     "p90": 882.2,
+     "de": "2026-09",
+     "ate": "2026-10",
+     "decompostos": 0,
+     "perfis": {
+      "m.escanhoela": 4
+     }
+    },
+    {
+     "nivel": "real_estate",
+     "n": 58,
+     "hits": 3,
+     "taxa": 0.052,
+     "super": 0,
+     "mediana": 1032.0,
+     "p90": 2029.2000000000019,
+     "de": "2026-01",
+     "ate": "2026-12",
+     "decompostos": 6,
+     "perfis": {
+      "m.escanhoela": 58
+     }
+    }
+   ]
+  }
+ },
+ "concordancia_tema": {
+  "n": 64,
+  "ok": 47,
+  "acerto": 0.734,
+  "bolso_ok": 59,
+  "bolso_acerto": 0.922
+ },
+ "regime": {
+  "_gusttavoleal": [
+   {
+    "periodo": "ate_jun",
+    "n": 5,
+    "hits": 0,
+    "mediana": 4324.0,
+    "maximo": 49600
+   },
+   {
+    "periodo": "2026-07",
+    "n": 21,
+    "hits": 2,
+    "mediana": 2731.0,
+    "maximo": 176000
+   },
+   {
+    "periodo": "2026-08",
+    "n": 4,
+    "hits": 0,
+    "mediana": 30150.0,
+    "maximo": 78600
+   },
+   {
+    "periodo": "2026-09",
+    "n": 4,
+    "hits": 1,
+    "mediana": 55700.0,
+    "maximo": 250000
+   },
+   {
+    "periodo": "2026-10",
+    "n": 3,
+    "hits": 0,
+    "mediana": 2261.0,
+    "maximo": 2794
+   },
+   {
+    "periodo": "2026-11",
+    "n": 4,
+    "hits": 0,
+    "mediana": 1128.0,
+    "maximo": 1512
+   },
+   {
+    "periodo": "2026-12",
+    "n": 4,
+    "hits": 0,
+    "mediana": 962.0,
+    "maximo": 1346
+   }
+  ],
+  "eu.tenho.direito": [
+   {
+    "periodo": "ate_jun",
+    "n": 18,
+    "hits": 3,
+    "mediana": 5660.0,
+    "maximo": 2100000
+   },
+   {
+    "periodo": "2026-07",
+    "n": 6,
+    "hits": 1,
+    "mediana": 8272.0,
+    "maximo": 188000
+   },
+   {
+    "periodo": "2026-08",
+    "n": 13,
+    "hits": 7,
+    "mediana": 110000.0,
+    "maximo": 9800000
+   },
+   {
+    "periodo": "2026-09",
+    "n": 7,
+    "hits": 0,
+    "mediana": 5669.0,
+    "maximo": 11200
+   },
+   {
+    "periodo": "2026-10",
+    "n": 2,
+    "hits": 0,
+    "mediana": 6072.5,
+    "maximo": 9814
+   },
+   {
+    "periodo": "2026-12",
+    "n": 1,
+    "hits": 0,
+    "mediana": 622.0,
+    "maximo": 622
+   },
+   {
+    "periodo": "sem data",
+    "n": 1,
+    "hits": 0,
+    "mediana": 8106.0,
+    "maximo": 8106
+   }
+  ],
+  "lucianopope": [
+   {
+    "periodo": "2026-09",
+    "n": 35,
+    "hits": 0,
+    "mediana": 1979.0,
+    "maximo": 4559
+   },
+   {
+    "periodo": "2026-10",
+    "n": 63,
+    "hits": 1,
+    "mediana": 1908.0,
+    "maximo": 290000
+   },
+   {
+    "periodo": "2026-11",
+    "n": 46,
+    "hits": 0,
+    "mediana": 555.0,
+    "maximo": 3651
+   },
+   {
+    "periodo": "2026-12",
+    "n": 12,
+    "hits": 0,
+    "mediana": 539.5,
+    "maximo": 2510
+   }
+  ],
+  "m.escanhoela": [
+   {
+    "periodo": "ate_jun",
+    "n": 3,
+    "hits": 3,
+    "mediana": 482000.0,
+    "maximo": 856000
+   },
+   {
+    "periodo": "2026-09",
+    "n": 16,
+    "hits": 0,
+    "mediana": 1183.0,
+    "maximo": 1893
+   },
+   {
+    "periodo": "2026-10",
+    "n": 26,
+    "hits": 0,
+    "mediana": 1004.0,
+    "maximo": 2347
+   },
+   {
+    "periodo": "2026-11",
+    "n": 16,
+    "hits": 0,
+    "mediana": 826.0,
+    "maximo": 16700
+   },
+   {
+    "periodo": "2026-12",
+    "n": 8,
+    "hits": 0,
+    "mediana": 693.5,
+    "maximo": 1096
+   }
+  ]
+ },
+ "garantia": [
+  {
+   "cenario": "Tema de bolso · catálogo completo",
+   "n": 129,
+   "n_hit": 16,
+   "n_super": 2,
+   "hit": {
+    "p": 0.124,
+    "n90": 18,
+    "n95": 23,
+    "n99": 35,
+    "limite_super95": null
+   },
+   "super": {
+    "p": 0.0155,
+    "n90": 148,
+    "n95": 192,
+    "n99": 295,
+    "limite_super95": null
+   }
+  },
+  {
+   "cenario": "Qualquer tema · catálogo completo",
+   "n": 318,
+   "n_hit": 18,
+   "n_super": 2,
+   "hit": {
+    "p": 0.0566,
+    "n90": 40,
+    "n95": 52,
+    "n99": 80,
+    "limite_super95": null
+   },
+   "super": {
+    "p": 0.0063,
+    "n90": 365,
+    "n95": 475,
+    "n99": 730,
+    "limite_super95": null
+   }
+  },
+  {
+   "cenario": "Últimos 90 dias · qualquer tema",
+   "n": 229,
+   "n_hit": 1,
+   "n_super": 0,
+   "hit": {
+    "p": 0.0044,
+    "n90": 527,
+    "n95": 685,
+    "n99": 1053,
+    "limite_super95": null
+   },
+   "super": {
+    "p": 0.0,
+    "n90": null,
+    "n95": null,
+    "n99": null,
+    "limite_super95": 0.013
+   }
+  },
+  {
+   "cenario": "Últimos 90 dias · sem colaborações",
+   "n": 228,
+   "n_hit": 0,
+   "n_super": 0,
+   "hit": {
+    "p": 0.0,
+    "n90": null,
+    "n95": null,
+    "n99": null,
+    "limite_super95": 0.0131
+   },
+   "super": {
+    "p": 0.0,
+    "n90": null,
+    "n95": null,
+    "n99": null,
+    "limite_super95": 0.0131
+   }
+  }
+ ],
+ "volume": {
+  "_gusttavoleal": {
+   "total": {
+    "p_1m": 0.99825,
+    "p_hit": 0.9985,
+    "mediana": 2128640.5,
+    "p90": 2750256.2,
+    "n_base": 45,
+    "media": 23908.955555555556,
+    "videos_1m": 42
+   },
+   "recente": {
+    "p_1m": 0.0,
+    "p_hit": 0.0,
+    "mediana": 185767.5,
+    "p90": 218612.4,
+    "n_base": 12,
+    "media": 2074.0,
+    "videos_1m": 483
+   },
+   "recente30": {
+    "p_1m": 0.0,
+    "p_hit": 0.0,
+    "mediana": 309385.0,
+    "p90": 354302.1,
+    "n_base": 5,
+    "media": 3443.6,
+    "videos_1m": 291
+   },
+   "mediana_views": 2731.0,
+   "mediana_recente": 1143.5,
+   "n": 45,
+   "n_recente": 12,
+   "n_recente30": 5,
+   "n_hits": 3,
+   "n_recente_hits": 0,
+   "views_recente": 24888,
+   "top1": 0.232,
+   "top3": 0.492
+  },
+  "eu.tenho.direito": {
+   "total": {
+    "p_1m": 1.0,
+    "p_hit": 1.0,
+    "mediana": 27162938.0,
+    "p90": 47200140.1,
+    "n_base": 48,
+    "media": 309303.25,
+    "videos_1m": 4
+   },
+   "recente": null,
+   "recente30": null,
+   "mediana_views": 6850.0,
+   "mediana_recente": 4732.0,
+   "n": 48,
+   "n_recente": 4,
+   "n_recente30": 3,
+   "n_hits": 11,
+   "n_recente_hits": 0,
+   "views_recente": 19900,
+   "top1": 0.66,
+   "top3": 0.858
+  },
+  "lucianopope": {
+   "total": {
+    "p_1m": 0.01725,
+    "p_hit": 0.44,
+    "mediana": 154492.0,
+    "p90": 706157.6,
+    "n_base": 156,
+    "media": 3419.2948717948716,
+    "videos_1m": 293
+   },
+   "recente": {
+    "p_1m": 0.01725,
+    "p_hit": 0.44125,
+    "mediana": 154978.5,
+    "p90": 710536.3,
+    "n_base": 152,
+    "media": 3455.5789473684213,
+    "videos_1m": 290
+   },
+   "recente30": {
+    "p_1m": 0.03575,
+    "p_hit": 0.507,
+    "mediana": 426726.5,
+    "p90": 731561.0,
+    "n_base": 125,
+    "media": 4024.528,
+    "videos_1m": 249
+   },
+   "mediana_views": 1497.5,
+   "mediana_recente": 1433.0,
+   "n": 156,
+   "n_recente": 152,
+   "n_recente30": 125,
+   "n_hits": 1,
+   "n_recente_hits": 1,
+   "views_recente": 525248,
+   "top1": 0.544,
+   "top3": 0.562
+  },
+  "m.escanhoela": {
+   "total": {
+    "p_1m": 0.8515,
+    "p_hit": 0.98625,
+    "mediana": 2020931.0,
+    "p90": 3692569.0999999996,
+    "n_base": 69,
+    "media": 23778.057971014492,
+    "videos_1m": 43
+   },
+   "recente": {
+    "p_1m": 0.0,
+    "p_hit": 0.0,
+    "mediana": 131708.0,
+    "p90": 168137.1,
+    "n_base": 61,
+    "media": 1483.4590163934427,
+    "videos_1m": 675
+   },
+   "recente30": {
+    "p_1m": 0.0,
+    "p_hit": 0.0,
+    "mediana": 94827.0,
+    "p90": 99887.5,
+    "n_base": 46,
+    "media": 1054.2608695652175,
+    "videos_1m": 949
+   },
+   "mediana_views": 1007.0,
+   "mediana_recente": 998.0,
+   "n": 69,
+   "n_recente": 61,
+   "n_recente30": 46,
+   "n_hits": 3,
+   "n_recente_hits": 0,
+   "views_recente": 90491,
+   "top1": 0.522,
+   "top3": 0.941
+  }
+ },
+ "bolso": {
+  "n_hits": 17,
+  "n_regular": 6,
+  "testes": [],
+  "regras": null
+ },
+ "concentracao": {
+  "top1": 0.542,
+  "top3": 0.705,
+  "top10": 0.865,
+  "top1_codigo": "DbtTan-zxD6",
+  "top1_views": 9800000.0
+ },
+ "limites": [
+  "Hits são quase todos históricos (17 de 18) e 11 vêm de um único perfil: o contraste mede também nicho, tamanho de conta e tempo de acumulação de views.",
+  "Views são contagens públicas acumuladas até 18/12/2026; não mostram retenção, origem orgânica nem alcance de não seguidores.",
+  "Rótulo filmado × IA vem da fusão ferramenta + Jev e é incerto em b-roll de estoque (concordância manual 76% em 34 planos).",
+  "Com 18 hits, efeitos são exploratórios: servem para escolher hipóteses a testar, não para prometer resultado."
+ ]
+}

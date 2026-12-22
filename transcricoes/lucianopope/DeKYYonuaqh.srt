@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,220
+Você perde dinheiro toda vez que seu servidor piska e você nem sabe quanto.
+
+2
+00:00:03,220 --> 00:00:06,480
+Cada minuto que o sistema fica fora, tem gente parada ganhando para não produzir,
+
+3
+00:00:06,480 --> 00:00:08,700
+cliente esperando resposta e fechamento atrasando.
+
+4
+00:00:08,700 --> 00:00:11,380
+O servidor na nuvem resolve isso, funciona de qualquer lugar.
+
+5
+00:00:11,380 --> 00:00:13,360
+Não depende de uma máquina física no seu escritório.
+
+6
+00:00:13,360 --> 00:00:15,400
+E quando um equipamento falha, outro assume na hora.
+
+7
+00:00:15,400 --> 00:00:16,100
+Ninguém percebe.
+
+8
+00:00:16,100 --> 00:00:20,240
+Quem ainda acha que servidor local é mais seguro, nunca calculou o prejuízo de uma manhã parada.

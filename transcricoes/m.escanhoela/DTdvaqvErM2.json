@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DTdvaqvErM2.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.68,
+      "text": "Se você mora de Luguel e o dono vender seu imóvel, você receberá uma notificação"
+    },
+    {
+      "start": 4.68,
+      "end": 7.22,
+      "text": "para que desocupe esse imóvel em 90 dias."
+    },
+    {
+      "start": 7.54,
+      "end": 13.22,
+      "text": "O proprietário novo locador tem 90 dias para denunciar esse contrato e você terá"
+    },
+    {
+      "start": 13.22,
+      "end": 15.12,
+      "text": "mais 90 dias para desocupar."
+    },
+    {
+      "start": 15.24,
+      "end": 20.08,
+      "text": "Ou seja, se ele adquiriu o imóvel, registrou e notificou no dia seguinte, os seus 90"
+    },
+    {
+      "start": 20.08,
+      "end": 22.74,
+      "text": "dias estão previamente notificado."
+    }
+  ]
+}

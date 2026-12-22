@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DayMEJXJpIN.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Você já reparou, casa de rico tem móvel antigo? Não é falta de dinheiro para trocar."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "É que rico entende uma coisa que pobre não entende. Móvel de verdade valoriza com o tempo."
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "Móvel de loja perde metade do valor no dia que sai da caixa."
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "Enquanto um restaura uma poutrona da família, o outro está financiando estante em 10 vezes sem juros,"
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "text": "que já veio com defeito de fábrica. Rico compra uma vez, pobre compra a vida inteira."
+    }
+  ]
+}

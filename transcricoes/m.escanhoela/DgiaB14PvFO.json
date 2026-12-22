@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgiaB14PvFO.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": "A gente vem acompanhando a sustentabilidade do mercado."
+    },
+    {
+      "start": 3.72,
+      "end": 6.72,
+      "text": "Então, desde as obras, elas são sustentáveis."
+    },
+    {
+      "start": 6.72,
+      "end": 10.24,
+      "text": "Nos empreendimentos também, a gente tem uma pegada muito sustentável."
+    },
+    {
+      "start": 10.24,
+      "end": 16.32,
+      "text": "Então, nos nossos empreendimentos, nós temos reúso de águas pluriais, elevadores regenerativos,"
+    },
+    {
+      "start": 16.32,
+      "end": 20.48,
+      "text": "placas fotovoltaicas, tudo isso que tem dois lados."
+    },
+    {
+      "start": 20.48,
+      "end": 26.12,
+      "text": "Primeiro, para o mundo, o ecossistema, generação de energia, enfim, a água, reúso de água."
+    },
+    {
+      "start": 26.12,
+      "end": 31.12,
+      "text": "E segundo, para o morador, que é assim, uma economia de água, uma economia diante de energia,"
+    },
+    {
+      "start": 31.12,
+      "end": 34.92,
+      "text": "acaba se voltando para ele como um condomínio de valor acessível."
+    },
+    {
+      "start": 34.92,
+      "end": 38.48,
+      "text": "Então hoje eu falo para você com toda certeza que nossos condomínios são as taxas,"
+    },
+    {
+      "start": 38.48,
+      "end": 42.84,
+      "text": "as mais baixas do mercado que desrocava para os empreendimentos de alto padrão que nós temos."
+    }
+  ]
+}

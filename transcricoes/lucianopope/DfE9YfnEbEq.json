@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfE9YfnEbEq.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.66,
+      "text": "Fala turma, já estamos aqui no primeiro dia de G4 Valley, o maior evento para empresários do Brasil."
+    },
+    {
+      "start": 5.66,
+      "end": 10.08,
+      "text": "Serão três dias de muito networking, conexão estratégica e inovação"
+    },
+    {
+      "start": 10.08,
+      "end": 13.56,
+      "text": "para empresários que querem atingir o próximo patamar na sua empresa."
+    },
+    {
+      "start": 13.56,
+      "end": 16.28,
+      "text": "E é claro que a Times Money não poderia ficar de fora."
+    },
+    {
+      "start": 16.28,
+      "end": 19.42,
+      "text": "Estamos aqui como patrocinadores master do evento."
+    },
+    {
+      "start": 19.42,
+      "end": 24.0,
+      "text": "Venha conhecer o primeiro software de gestão de produtividade autônomo do mundo."
+    },
+    {
+      "start": 24.0,
+      "end": 28.3,
+      "text": "Então se você está por aqui, venha conhecer o nosso stand e bora construir o Brasil."
+    }
+  ]
+}

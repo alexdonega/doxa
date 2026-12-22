@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfaTxuAPeL9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.44,
+      "text": "Existem limitações, existem situações em que eu como operador de venda"
+    },
+    {
+      "start": 4.44,
+      "end": 8.32,
+      "text": "chamo lá o meu comprador e falo assim, ó, chama de seu advogado, eu não quero mais"
+    },
+    {
+      "start": 8.32,
+      "end": 12.72,
+      "text": "intervir a operação, porque eu quero uma opinião de um terceiro, porque eu estou ali"
+    },
+    {
+      "start": 12.72,
+      "end": 16.0,
+      "text": "de certa forma comprometido porque eu quero fazer a realização do negócio."
+    },
+    {
+      "start": 16.0,
+      "end": 19.6,
+      "text": "Eu vou barrar o negócio, vou deixar de ganhar porque eu sou profissional,"
+    },
+    {
+      "start": 19.6,
+      "end": 21.5,
+      "text": "porque a pessoa está tendo primeiro contato às vezes comigo,"
+    },
+    {
+      "start": 21.5,
+      "end": 24.72,
+      "text": "então eu prefiro trazer um outro profissional, mesmo sendo profissional"
+    },
+    {
+      "start": 24.72,
+      "end": 27.76,
+      "text": "da área, às vezes dominando muito mais do que aquele outro profissional"
+    },
+    {
+      "start": 27.76,
+      "end": 31.48,
+      "text": "na ponta, dividir a responsabilidade em ambos como profissionais."
+    }
+  ]
+}

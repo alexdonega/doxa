@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/De9qMq1STBX.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.44,
+      "text": "É assim, um orgulho muito grande você trabalhar com seu filho."
+    },
+    {
+      "start": 2.44,
+      "end": 5.68,
+      "text": "Eu tenho a oportunidade de trabalhar no majestão que eu trabalhei com meu pai, como eu já disse."
+    },
+    {
+      "start": 5.68,
+      "end": 7.24,
+      "text": "E vim trabalhar com o meu filho."
+    },
+    {
+      "start": 7.24,
+      "end": 10.34,
+      "text": "Tudo aquilo que eventualmente eu errei lá com a gestão do meu pai,"
+    },
+    {
+      "start": 10.34,
+      "end": 11.94,
+      "text": "eu tento acertar e arroto as coisas."
+    },
+    {
+      "start": 11.94,
+      "end": 13.04,
+      "text": "Com certeza absoluta."
+    },
+    {
+      "start": 13.04,
+      "end": 15.08,
+      "text": "Meu filho tá hoje há três anos comigo na operação."
+    },
+    {
+      "start": 15.08,
+      "end": 17.08,
+      "text": "Graças a Deus é mais inteligente do que eu."
+    },
+    {
+      "start": 17.08,
+      "end": 19.98,
+      "text": "É um orgulho muito grande porque com 18, ele fala assim,"
+    },
+    {
+      "start": 19.98,
+      "end": 21.48,
+      "text": "pai, quero trabalhar com você."
+    },
+    {
+      "start": 21.48,
+      "end": 23.48,
+      "text": "É sinal que eu sei em cara, meu caminho tá bom."
+    },
+    {
+      "start": 23.48,
+      "end": 26.48,
+      "text": "Plantei uma semente daquilo que eu acredito como verdadeiro"
+    },
+    {
+      "start": 26.48,
+      "end": 27.98,
+      "text": "dentro de um mercado que é difícil."
+    },
+    {
+      "start": 27.98,
+      "end": 29.98,
+      "text": "Ninguém tá aqui pra ser o tópico e falar assim, não."
+    },
+    {
+      "start": 29.98,
+      "end": 31.98,
+      "text": "Mercado de mobiliário é fácil."
+    }
+  ]
+}

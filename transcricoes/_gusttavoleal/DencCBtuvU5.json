@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DencCBtuvU5.mp4",
+  "segments": [
+    {
+      "start": 0.56,
+      "end": 2.56,
+      "text": "Você tem um amigo em mim!"
+    },
+    {
+      "start": 2.56,
+      "end": 6.03,
+      "text": "Você tem um amigo em mim!"
+    },
+    {
+      "start": 6.03,
+      "end": 9.79,
+      "text": "Você tem problemas!"
+    },
+    {
+      "start": 9.79,
+      "end": 11.79,
+      "text": "Eu tenho um também!"
+    },
+    {
+      "start": 11.79,
+      "end": 15.79,
+      "text": "Não há nada que eu não veria!"
+    },
+    {
+      "start": 15.79,
+      "end": 20.83,
+      "text": "Vê-lo!"
+    },
+    {
+      "start": 20.83,
+      "end": 26.45,
+      "text": "Porque você tem um amigo!"
+    }
+  ]
+}

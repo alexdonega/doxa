@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeKYYonuaqh.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.22,
+      "text": "Você perde dinheiro toda vez que seu servidor piska e você nem sabe quanto."
+    },
+    {
+      "start": 3.22,
+      "end": 6.48,
+      "text": "Cada minuto que o sistema fica fora, tem gente parada ganhando para não produzir,"
+    },
+    {
+      "start": 6.48,
+      "end": 8.7,
+      "text": "cliente esperando resposta e fechamento atrasando."
+    },
+    {
+      "start": 8.7,
+      "end": 11.38,
+      "text": "O servidor na nuvem resolve isso, funciona de qualquer lugar."
+    },
+    {
+      "start": 11.38,
+      "end": 13.36,
+      "text": "Não depende de uma máquina física no seu escritório."
+    },
+    {
+      "start": 13.36,
+      "end": 15.4,
+      "text": "E quando um equipamento falha, outro assume na hora."
+    },
+    {
+      "start": 15.4,
+      "end": 16.1,
+      "text": "Ninguém percebe."
+    },
+    {
+      "start": 16.1,
+      "end": 20.24,
+      "text": "Quem ainda acha que servidor local é mais seguro, nunca calculou o prejuízo de uma manhã parada."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[00:00:00.000 – 00:00:06.500] Se eu tenho todos os processos rasiados, se eu tenho todas as telas de todos os funcionários,
+[00:00:06.500 – 00:00:12.040] de todos os critórios, de toda a empresa, nós fizemos uma coisa que está salvando muita
+[00:00:12.040 – 00:00:13.040] gente.
+[00:00:13.040 – 00:00:16.480] O controle do certificado digital.
+[00:00:16.480 – 00:00:18.680] Quem usou o certificado digital?
+[00:00:18.680 – 00:00:20.960] Quem usou o meu certificado digital?
+[00:00:20.960 – 00:00:23.440] Quando usava o meu certificado digital?
+[00:00:23.440 – 00:00:26.680] Em que site usou o meu certificado digital?
+[00:00:26.680 – 00:00:32.840] É o funcionário que usou o meu certificado digital de qual cliente em que site?
+[00:00:32.840 – 00:00:38.800] O time scenario, como ele grava as telas dos funcionários, ele consegue identificar o certificado
+[00:00:38.800 – 00:00:40.840] digital e guarda por dois anos.
+[00:00:40.840 – 00:00:42.320] Daqui a dois anos.
+[00:00:42.320 – 00:00:49.240] Se você quiser saber quem usou o meu certificado digital, quem usou o certificado do meu cliente
+[00:00:49.240 – 00:00:53.640] e o que ele fez e qual site que ele usou, você vai ter guardado no time scenario e
+[00:00:53.640 – 00:00:57.720] também dentro do sistema para você consultar e proteger.

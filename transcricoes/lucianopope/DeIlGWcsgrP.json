@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeIlGWcsgrP.mp4",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 7.05,
+      "text": "Luciano fazendo um desafio aqui ó, Luciano fazendo um desafio, o mesmo que ele consegue."
+    },
+    {
+      "start": 8.05,
+      "end": 34.38,
+      "text": "Se ele conseguir eu resolvo o problema dele."
+    },
+    {
+      "start": 55.01,
+      "end": 61.49,
+      "text": "Woohoo!"
+    }
+  ]
+}

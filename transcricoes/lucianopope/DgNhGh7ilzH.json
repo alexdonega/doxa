@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgNhGh7ilzH.mp4",
+  "segments": [
+    {
+      "start": 0.27,
+      "end": 4.51,
+      "text": "Dois empresários, mesma empresa, só um joga com dados."
+    },
+    {
+      "start": 4.51,
+      "end": 6.29,
+      "text": "Fase 1, quem entrega?"
+    },
+    {
+      "start": 6.29,
+      "end": 9.83,
+      "text": "Um mede o time pelo que vê, o outro pelo que a entregue."
+    },
+    {
+      "start": 9.83,
+      "end": 11.55,
+      "text": "Fase 2, a equipe."
+    },
+    {
+      "start": 11.55,
+      "end": 15.55,
+      "text": "Um acha que o time está produtivo, o outro sabe onde está o gargalo."
+    },
+    {
+      "start": 15.55,
+      "end": 17.37,
+      "text": "Fase 3, a campanha."
+    },
+    {
+      "start": 17.37,
+      "end": 20.79,
+      "text": "Um gasta pra todo lado, o outro mirem quem compra."
+    },
+    {
+      "start": 20.79,
+      "end": 23.35,
+      "text": "No fim do ano, o placar não perdoa."
+    },
+    {
+      "start": 23.35,
+      "end": 24.35,
+      "text": "E a boa notícia?"
+    },
+    {
+      "start": 24.35,
+      "end": 25.99,
+      "text": "Dá pra trocar de controle."
+    },
+    {
+      "start": 26.03,
+      "end": 27.71,
+      "text": "A produtividade não é axismo."
+    },
+    {
+      "start": 27.71,
+      "end": 28.83,
+      "text": "Time is money."
+    }
+  ]
+}

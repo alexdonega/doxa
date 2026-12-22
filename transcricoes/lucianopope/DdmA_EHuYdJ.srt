@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,460
+Você paga 8 horas por dia e recebe em média 5, um colaborador de R$4 mil entrega na prática R$2.500
+
+2
+00:00:06,460 --> 00:00:10,720
+E aí vem a demissão por baixa produtividade, sem um relatório, sem um print
+
+3
+00:00:10,720 --> 00:00:16,080
+Sem saberem quais aplicativos a pessoa passou o dia, quanto tempo ficou ociosa, quanto tempo ficou sobrecarregada
+
+4
+00:00:16,080 --> 00:00:18,720
+Só o axismo do gestor contra o axismo do funcionário
+
+5
+00:00:18,720 --> 00:00:23,720
+Nessa briga quem perde é sempre a empresa, porque a decisão pode estar demitindo justamente quem segurava na operação
+
+6
+00:00:23,720 --> 00:00:27,120
+O time's money troca esse axismo por dado medido, é o fim da demissão no escuro

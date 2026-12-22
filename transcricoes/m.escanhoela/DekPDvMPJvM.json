@@ -1,0 +1,108 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DekPDvMPJvM.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Como estar na rotina todo dia e conseguir passar esse conhecimento"
+    },
+    {
+      "start": 3.44,
+      "end": 6.12,
+      "text": "Porque por muitas vezes a gente não consegue estar sentado junto"
+    },
+    {
+      "start": 6.12,
+      "end": 9.38,
+      "text": "E acontece coisas que você já viveu várias vezes e eu ainda não vivi"
+    },
+    {
+      "start": 9.38,
+      "end": 10.64,
+      "text": "Na principal ainda é parte administrativa"
+    },
+    {
+      "start": 10.64,
+      "end": 13.08,
+      "text": "Essa parte que é o parte mais difícil de trazer conhecimento"
+    },
+    {
+      "start": 13.08,
+      "end": 14.9,
+      "text": "É o que a gente não está vivendo em conjunto"
+    },
+    {
+      "start": 14.9,
+      "end": 17.04,
+      "text": "Mas sim quando você está tendo uma dificuldade"
+    },
+    {
+      "start": 17.04,
+      "end": 18.42,
+      "text": "E você tenta buscar essa solução"
+    },
+    {
+      "start": 18.42,
+      "end": 21.12,
+      "text": "Então acho que esse ensinamento é o mais difícil que a gente conseguir transmitir"
+    },
+    {
+      "start": 21.12,
+      "end": 23.34,
+      "text": "Especialmente acho que para você por conta de estar na rotina"
+    },
+    {
+      "start": 23.34,
+      "end": 24.28,
+      "text": "Às vezes não dá tempo"
+    },
+    {
+      "start": 24.28,
+      "end": 28.02,
+      "text": "Às vezes quando tem algum imprevisto a gente não consegue conversar sobre aquele aspecto que aconteceu"
+    },
+    {
+      "start": 28.02,
+      "end": 29.24,
+      "text": "Mas eu acho que é organico"
+    },
+    {
+      "start": 29.24,
+      "end": 31.24,
+      "text": "No dia a dia nosso que eu percebo é"
+    },
+    {
+      "start": 31.24,
+      "end": 34.52,
+      "text": "Quando não é uma área que você está inserido e você está com tempo disponível"
+    },
+    {
+      "start": 34.52,
+      "end": 38.26,
+      "text": "Eu como gestor ou como a pessoa que está sucedendo"
+    },
+    {
+      "start": 38.26,
+      "end": 39.26,
+      "text": "Passando bastão"
+    },
+    {
+      "start": 39.26,
+      "end": 40.6,
+      "text": "É chamar você lá para reunião"
+    },
+    {
+      "start": 40.6,
+      "end": 41.82,
+      "text": "Para você estar presente"
+    },
+    {
+      "start": 41.82,
+      "end": 43.42,
+      "text": "Estar presente e estar aprendendo"
+    }
+  ]
+}

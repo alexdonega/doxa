@@ -1,0 +1,7 @@
+{
+  "status": "sem_fala_identificada",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfZiO-Vk2ex.mp4",
+  "segments": []
+}

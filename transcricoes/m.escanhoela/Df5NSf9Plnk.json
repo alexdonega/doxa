@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Df5NSf9Plnk.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Você, comprador, sempre compre com corretor,"
+    },
+    {
+      "start": 2.98,
+      "end": 6.68,
+      "text": "porque ele está munido das leis, das regras do mercado"
+    },
+    {
+      "start": 6.68,
+      "end": 10.36,
+      "text": "e pelo financiamento, porque tem o jurídico do banco por trás disso."
+    },
+    {
+      "start": 10.48,
+      "end": 12.36,
+      "text": "Então sim, é uma segurança para a pessoa."
+    },
+    {
+      "start": 12.48,
+      "end": 15.02,
+      "text": "Primeiro que o corretor vai fazer um análise daquele móvel que ele está comprando."
+    },
+    {
+      "start": 15.18,
+      "end": 18.24,
+      "text": "O que acontece às vezes do comprador ir atrás do próprio cliente?"
+    },
+    {
+      "start": 18.3,
+      "end": 19.2,
+      "text": "Só que ele não sabe."
+    },
+    {
+      "start": 19.38,
+      "end": 21.88,
+      "text": "Eu já peguei caso que ele comprou o imóvel à vista"
+    },
+    {
+      "start": 21.88,
+      "end": 24.8,
+      "text": "e tinha uma ação judicial e ele não sabia."
+    },
+    {
+      "start": 25.38,
+      "end": 28.94,
+      "text": "Agora, se ele vai para o corretor, o corretor já consegue fazer essa análise."
+    },
+    {
+      "start": 28.94,
+      "end": 31.98,
+      "text": "Porque as imobiliárias são munidas de todas essas leis, essas regras."
+    },
+    {
+      "start": 32.12,
+      "end": 33.18,
+      "text": "Tem a cresce para isso."
+    },
+    {
+      "start": 33.38,
+      "end": 36.9,
+      "text": "E o banco, juridicamente, ele vai dar respaldo para os dois."
+    }
+  ]
+}

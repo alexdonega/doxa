@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfFv9pdNUWi.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.56,
+      "text": "Oi pessoal, hoje eu estou aqui para falar um pouquinho do nosso servidor na nuvem, que é"
+    },
+    {
+      "start": 5.56,
+      "end": 10.4,
+      "text": "servidor na nuvem mesmo, dos motivos principais por que a gente usa o servidor na nuvem."
+    },
+    {
+      "start": 10.4,
+      "end": 15.12,
+      "text": "Nós usamos muita inteligência artificial lá no escritório, então mediante ao uso da"
+    },
+    {
+      "start": 15.12,
+      "end": 20.52,
+      "text": "inteligência artificial a gente consegue conectar direto no banco de dados do nosso sistema,"
+    },
+    {
+      "start": 20.52,
+      "end": 24.24,
+      "text": "que no caso a gente usa o alterdata, mas pode conectar em qualquer sistema."
+    },
+    {
+      "start": 24.24,
+      "end": 28.32,
+      "text": "Então isso facilita muito para que a gente consiga pegar as informações direto"
+    },
+    {
+      "start": 28.32,
+      "end": 29.84,
+      "text": "do nosso banco de dados."
+    },
+    {
+      "start": 29.84,
+      "end": 33.84,
+      "text": "Então não são todos os servidores na nuvens que você consegue fazer esse tipo de API"
+    },
+    {
+      "start": 33.84,
+      "end": 36.84,
+      "text": "para poder avançar com a inteligência artificial no seu escritório."
+    },
+    {
+      "start": 36.84,
+      "end": 40.24,
+      "text": "Então se você está pensando em avançar com inteligência artificial,"
+    },
+    {
+      "start": 40.24,
+      "end": 44.56,
+      "text": "você precisa ter acesso ao seu banco de dados e aqui no servidor na nuvem a gente"
+    },
+    {
+      "start": 44.56,
+      "end": 49.0,
+      "text": "consegue acessar o nosso banco de dados com proteção, porque tem backup,"
+    },
+    {
+      "start": 49.0,
+      "end": 53.44,
+      "text": "porque tem toda a segurança de dados e ainda assim avançar com a inteligência artificial"
+    },
+    {
+      "start": 53.44,
+      "end": 57.24,
+      "text": "e conseguir resultados extraordinários nos nossos negócios."
+    }
+  ]
+}

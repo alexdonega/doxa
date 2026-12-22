@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgNRtoauAyh.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.68,
+      "text": "A Toyota parou 14 fábricas no Japão por causa de um computador."
+    },
+    {
+      "start": 4.68,
+      "end": 9.6,
+      "text": "Não era um computador da Toyota, era de uma fornecedora que foi atacada por um hacker em"
+    },
+    {
+      "start": 9.6,
+      "end": 11.16,
+      "text": "2022."
+    },
+    {
+      "start": 11.16,
+      "end": 12.64,
+      "text": "Os sistemas travaram."
+    },
+    {
+      "start": 12.64,
+      "end": 16.68,
+      "text": "A Toyota parou 28 linhas de produção num único dia."
+    },
+    {
+      "start": 16.68,
+      "end": 19.78,
+      "text": "13 mil carros deixaram de sair da fábrica."
+    },
+    {
+      "start": 19.78,
+      "end": 24.48,
+      "text": "5% da produção mensal perdida em 24 horas."
+    },
+    {
+      "start": 24.48,
+      "end": 29.2,
+      "text": "Se um computador lá fora derruba a Toyota, imagino que os computadores aí dentro"
+    },
+    {
+      "start": 29.2,
+      "end": 30.52,
+      "text": "estão fazendo com seu lucro."
+    }
+  ]
+}

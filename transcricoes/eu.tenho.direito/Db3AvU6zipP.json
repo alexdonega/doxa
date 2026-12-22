@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/Db3AvU6zipP.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "dona de casa aposentada sem nunca ter trabalhado registrada."
+    },
+    {
+      "start": 3.6,
+      "end": 8.28,
+      "text": "Existe um benefício do governo que paga um salário mínimo por mês para o resto da vida,"
+    },
+    {
+      "start": 8.28,
+      "end": 12.92,
+      "text": "para mulheres com 60 anos ou mais que nunca contribuíram com o INSS."
+    },
+    {
+      "start": 12.92,
+      "end": 14.4,
+      "text": "Chama BPC Loas."
+    },
+    {
+      "start": 14.4,
+      "end": 18.76,
+      "text": "A família precisa ter renda baixa e ela nunca precisou ter carteira assinada na vida."
+    },
+    {
+      "start": 18.76,
+      "end": 22.96,
+      "text": "Tem milhares de mulheres que passaram a vida inteira cuidando de casa e filhos,"
+    },
+    {
+      "start": 22.96,
+      "end": 24.68,
+      "text": "achando que não tem direito a nada."
+    },
+    {
+      "start": 24.68,
+      "end": 25.84,
+      "text": "Tem sim, só ninguém contou."
+    }
+  ]
+}

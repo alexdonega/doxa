@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/Db8KRqkTiSg.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "A empresa demite doente e finge que não sabe."
+    },
+    {
+      "start": 2.7,
+      "end": 7.68,
+      "text": "Trabalhador que pegou tendinite, problema de coluna ou surdez no serviço não pode ser"
+    },
+    {
+      "start": 7.68,
+      "end": 9.04,
+      "text": "mandado embora assim."
+    },
+    {
+      "start": 9.04,
+      "end": 11.16,
+      "text": "A lei garante três coisas ao mesmo tempo."
+    },
+    {
+      "start": 11.16,
+      "end": 16.0,
+      "text": "O emprego de volta, uma indenização paga pela empresa e aposentadoria por invalidez"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "pelo INSS."
+    },
+    {
+      "start": 17.0,
+      "end": 18.96,
+      "text": "Tudo junto, no mesmo processo."
+    },
+    {
+      "start": 18.96,
+      "end": 21.64,
+      "text": "Quem foi embora calado achando que perdeu não perdeu."
+    },
+    {
+      "start": 21.64,
+      "end": 22.52,
+      "text": "Só não sabe ainda."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Df5NTToJ6R-.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.76,
+      "text": "Hoje eu estou aqui no Alfa Ville 9 esplanada 3, com essa vista incrível aqui de frente"
+    },
+    {
+      "start": 5.76,
+      "end": 13.44,
+      "text": "pra praça e essa casa maravilhosa que entrou pra gente, totalmente clean, com 454 metros"
+    },
+    {
+      "start": 13.44,
+      "end": 19.96,
+      "text": "de área construída e 5 suítes, olha esse diferencial, uma casa totalmente clean, uma"
+    },
+    {
+      "start": 19.96,
+      "end": 26.28,
+      "text": "suíte aqui no piso inferior com lavabo e essa integração aqui, total com a cozinha"
+    },
+    {
+      "start": 26.28,
+      "end": 32.16,
+      "text": "no espaço gourmet e essa privacidade que nós temos aqui também e outra coisa, outro diferencial"
+    },
+    {
+      "start": 32.16,
+      "end": 39.36,
+      "text": "nós temos aqui essa entrada que vem da garagem, olha que bacana, eu vou mostrar pra vocês o piso"
+    },
+    {
+      "start": 39.36,
+      "end": 47.44,
+      "text": "superior, estão as quatro suítes, acompanha aqui o vídeo que vocês vão ver que vista que tem lá de"
+    },
+    {
+      "start": 47.44,
+      "end": 55.76,
+      "text": "cima também, eu vou entrar aqui na suíte principal do casal que tem esse closet gigante ou closet"
+    },
+    {
+      "start": 55.76,
+      "end": 68.12,
+      "text": "pra ele e pra ela, olha só, temos esse closet e esse outro closet aqui, e aqui o quarto e o banheiro"
+    },
+    {
+      "start": 68.12,
+      "end": 76.88,
+      "text": "super amplo, agora acompanha aqui que eu vou mostrar esse banheiro com duas cubas, dois"
+    },
+    {
+      "start": 76.88,
+      "end": 83.28,
+      "text": "banheiros super espaçosos e aqui está tudo preparado, energia fotoroll time"
+    }
+  ]
+}

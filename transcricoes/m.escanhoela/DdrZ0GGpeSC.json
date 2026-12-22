@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdrZ0GGpeSC.mp4",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.3,
+      "text": "Oi, você quer saber como é morar aqui no condomínio Terraz-Alfa?"
+    },
+    {
+      "start": 5.3,
+      "end": 11.3,
+      "text": "Aqui na zona sul, entre Votorantim e Sorocaba, eu vou apresentar pra vocês"
+    },
+    {
+      "start": 11.3,
+      "end": 17.3,
+      "text": "É padrão alfavili próximo de tudo do shopping e guatemí, das melhores escolas"
+    },
+    {
+      "start": 17.3,
+      "end": 24.3,
+      "text": "Laseir completíssimo e acompanhe aqui esse vídeo pra vocês verem que casa especial"
+    },
+    {
+      "start": 24.3,
+      "end": 36.5,
+      "text": "Sejam muito bem-vindos nessa casa maravilhosa, super moderno"
+    },
+    {
+      "start": 36.5,
+      "end": 42.5,
+      "text": "Com aquecimento solar, ela tem quatro suíte, nós temos aqui uma suíte"
+    },
+    {
+      "start": 42.5,
+      "end": 50.5,
+      "text": "Super confortável, um lavabo e toda essa integração com esse pé direito alto"
+    },
+    {
+      "start": 50.5,
+      "end": 58.5,
+      "text": "Com essa luminosidade e olha aqui, tudo integrado, o gourmet, com a cozinha e a churrasqueira"
+    },
+    {
+      "start": 58.5,
+      "end": 66.5,
+      "text": "E você acordar todos os dias com essa vista aqui do paisagismo com esse céu maravilhoso"
+    }
+  ]
+}

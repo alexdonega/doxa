@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd6YJuguJAi.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.28,
+      "text": "Você acha que tem backup porque o HD está ali do lado?"
+    },
+    {
+      "start": 2.28,
+      "end": 6.52,
+      "text": "Só que 89% das empresas atingidas por hackers em 2025"
+    },
+    {
+      "start": 6.52,
+      "end": 10.8,
+      "text": "descobriram tarde demais que o repositório de backup foi atacado junto com o servidor."
+    },
+    {
+      "start": 10.8,
+      "end": 14.72,
+      "text": "O criminoso entra, criptografa o sistema e apaga a cópia no mesmo movimento."
+    },
+    {
+      "start": 14.72,
+      "end": 17.52,
+      "text": "Aquele HD do lado do servidor não é plano B, é o mesmo alvo."
+    },
+    {
+      "start": 17.52,
+      "end": 22.32,
+      "text": "O servidor na nuvem resolve isso com backup duplo, sete cópias redundantes e imutabilidade del."
+    },
+    {
+      "start": 22.32,
+      "end": 24.56,
+      "text": "Se faz sentido para sua operação, vale conhecer."
+    }
+  ]
+}

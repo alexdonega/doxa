@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DejxhJTOTay.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.58,
+      "text": "Você acha que o maior risco da sua empresa é perder cliente?"
+    },
+    {
+      "start": 2.58,
+      "end": 3.08,
+      "text": "Não é."
+    },
+    {
+      "start": 3.08,
+      "end": 6.88,
+      "text": "O maior risco é acordar numa segunda-feira, ligar o computador e descobrir que não existe"
+    },
+    {
+      "start": 6.88,
+      "end": 8.08,
+      "text": "mais nada dentro dele."
+    },
+    {
+      "start": 8.08,
+      "end": 10.44,
+      "text": "Foi o que aconteceu com a JBS em 2021."
+    },
+    {
+      "start": 10.44,
+      "end": 14.26,
+      "text": "Pararam a operação nos Estados Unidos, Canadá e Austrália e pagaram 11 milhões"
+    },
+    {
+      "start": 14.26,
+      "end": 16.8,
+      "text": "de dólares de resgate para ter os próprios dados de volta."
+    },
+    {
+      "start": 16.8,
+      "end": 19.96,
+      "text": "Se você ainda guarda tudo numa máquina embaixo da mesa, você não tem empresa."
+    },
+    {
+      "start": 19.96,
+      "end": 20.64,
+      "text": "Você tem sorte."
+    }
+  ]
+}

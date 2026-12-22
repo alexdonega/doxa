@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfK853Tirvm.mp4",
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 2.34,
+      "text": "Eu sou a Jequim, tudo valeu!"
+    }
+  ]
+}

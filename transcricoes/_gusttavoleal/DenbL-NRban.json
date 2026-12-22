@@ -1,0 +1,18 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DenbL-NRban.mp4",
+  "segments": [
+    {
+      "start": 3.98,
+      "end": 15.73,
+      "text": "Que o Senhor te apê e faça brilhar"
+    },
+    {
+      "start": 15.73,
+      "end": 17.73,
+      "text": "Teu rosto"
+    }
+  ]
+}

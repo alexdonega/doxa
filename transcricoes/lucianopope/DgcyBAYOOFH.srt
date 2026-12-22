@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:03,760
+A Meta instalou um software que grava a tela dos funcionários.
+
+2
+00:00:03,760 --> 00:00:08,160
+Ele registra cada clique, cada tecla, cada movimento do mouse.
+
+3
+00:00:08,160 --> 00:00:11,160
+Zuckerberg diz que é para treinar inteligência artificial.
+
+4
+00:00:11,160 --> 00:00:15,760
+Mas se a maior empresa de tecnologia do mundo está fazendo isso, por que você ainda paga
+
+5
+00:00:15,760 --> 00:00:19,160
+8 horas de salário sem saber se seu time trabalha?
+
+6
+00:00:19,160 --> 00:00:23,180
+Enquanto você decide sem saber, a Meta já decide com o W.
+
+7
+00:00:23,180 --> 00:00:24,760
+Quem fica para trás é você.

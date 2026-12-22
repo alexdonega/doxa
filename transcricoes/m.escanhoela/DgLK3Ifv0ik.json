@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgLK3Ifv0ik.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.26,
+      "text": "Muitas pessoas às vezes não reconhecem que se ela tem um imóvel, às vezes ela acha que ela ter um imóvel, ela não tem possibilidade de usar o FGTS para adquirir um outro imóvel."
+    },
+    {
+      "start": 9.26,
+      "end": 10.98,
+      "text": "Mas existe uma possibilidade sim."
+    },
+    {
+      "start": 10.98,
+      "end": 16.7,
+      "text": "Ela conseguiria comprar um imóvel em outra cidade usando o FGTS, logicamente se ela não causou, né?"
+    },
+    {
+      "start": 16.7,
+      "end": 19.94,
+      "text": "Eu vou falar de algumas coisas, por exemplo, que barro o FGTS."
+    },
+    {
+      "start": 19.94,
+      "end": 25.78,
+      "text": "Se a pessoa usa saque aniversário, isso acaba barrando um pouco a liberação de um FGTS."
+    },
+    {
+      "start": 25.78,
+      "end": 29.42,
+      "text": "Ela precisa comprovar a moradia, pelo menos três meses, né?"
+    },
+    {
+      "start": 29.42,
+      "end": 33.92,
+      "text": "Uma conta de água, luz, telefone, consumo na cidade que ela mora, né?"
+    },
+    {
+      "start": 33.92,
+      "end": 36.86,
+      "text": "Ela comprovando isso, ela também já consegue a liberação do FGTS."
+    }
+  ]
+}

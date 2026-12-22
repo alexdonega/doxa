@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DecfhaSuCAD.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Contratar mais gente não vai resolver o problema da sua empresa."
+    },
+    {
+      "start": 2.4,
+      "end": 5.52,
+      "text": "Em 2024, as horas trabalhadas no Brasil subiram 3%."
+    },
+    {
+      "start": 5.52,
+      "end": 7.56,
+      "text": "A produção subiu 3,1%."
+    },
+    {
+      "start": 7.56,
+      "end": 10.16,
+      "text": "A produtividade por hora cresceu 0,1%."
+    },
+    {
+      "start": 10.16,
+      "end": 14.16,
+      "text": "Isso quer dizer que colocar mais corpo na operação não aumenta o resultado, aumenta a folha."
+    },
+    {
+      "start": 14.16,
+      "end": 18.24,
+      "text": "Você está pagando 8 horas por dia e não sabe quantas dessas horas viram entrega de verdade."
+    },
+    {
+      "start": 18.24,
+      "end": 23.44,
+      "text": "Enquanto você acha que precisa de mais gente, o concorrente já descobriu quem da equipe dele produz 2 horas e cobra 8."
+    }
+  ]
+}

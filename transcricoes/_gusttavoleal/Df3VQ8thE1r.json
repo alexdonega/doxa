@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/Df3VQ8thE1r.mp4",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.66,
+      "text": "Me motiva todos os dias"
+    },
+    {
+      "start": 4.66,
+      "end": 9.38,
+      "text": "O que é venida"
+    },
+    {
+      "start": 9.38,
+      "end": 13.2,
+      "text": "Do senso esquece a correr"
+    },
+    {
+      "start": 13.2,
+      "end": 25.66,
+      "text": "Me motiva toda pra guerra"
+    },
+    {
+      "start": 25.66,
+      "end": 31.6,
+      "text": "Por meu sucesso esquece a correr"
+    }
+  ]
+}

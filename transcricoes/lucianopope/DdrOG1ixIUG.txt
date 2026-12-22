@@ -1,0 +1,10 @@
+[00:00:00.000 – 00:00:05.320] 92% das empresas dizem ter backup, mas 31% falham na hora de recuperar os dados quando
+[00:00:05.320 – 00:00:06.640] o Hanson airbat na porta.
+[00:00:06.640 – 00:00:10.320] Ou seja, o dono dorme tranquilo achando que está protegido e só descobre a verdade no
+[00:00:10.320 – 00:00:11.480] dia que a operação para.
+[00:00:11.480 – 00:00:14.800] E o tempo médio de inatividade depois de um ataque desses é de 24 dias.
+[00:00:14.800 – 00:00:18.120] 24 dias sem faturar, sem atender cliente, sem sistema rodando.
+[00:00:18.120 – 00:00:21.200] E o pior, 89% dos ataques miram o backup direto.
+[00:00:21.200 – 00:00:22.800] É por isso que o servidor na nuvem existe.
+[00:00:22.800 – 00:00:26.640] Backup duplo diário com auditoria humana, 7 cópias redundantes, a maior nuvem contábil
+[00:00:26.640 – 00:00:29.960] do Brasil, com quase 2 mil empresas confiando os dados todos os dias.

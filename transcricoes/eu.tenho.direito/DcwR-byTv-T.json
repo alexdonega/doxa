@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DcwR-byTv-T.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Empresa que te negativou errado te deve uma indenização."
+    },
+    {
+      "start": 3.4,
+      "end": 9.2,
+      "text": "Se você pagou uma dívida e o seu nome continuou sujo, no SPC ou serasa, isso é dano moral."
+    },
+    {
+      "start": 9.2,
+      "end": 14.28,
+      "text": "A lei entende que manter alguém negativado indevidamente destrói o crédito, o emocional"
+    },
+    {
+      "start": 14.28,
+      "end": 15.96,
+      "text": "e a vida financeira da pessoa."
+    },
+    {
+      "start": 15.96,
+      "end": 20.16,
+      "text": "Quem foi negativado errado e ficou quieto, está deixando dinheiro na mesa que é seu"
+    },
+    {
+      "start": 20.16,
+      "end": 20.88,
+      "text": "por direito."
+    }
+  ]
+}

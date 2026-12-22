@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,380
+O inquilino é obrigado a pintar imóvel a devolver?
+
+2
+00:00:02,540 --> 00:00:03,940
+A chave depende.
+
+3
+00:00:04,320 --> 00:00:08,120
+Os desgastes de uso não são de responsabilidade do locatário.
+
+4
+00:00:08,220 --> 00:00:13,600
+Porém, furos na parede, pregos, riscos, são considerados mausos.
+
+5
+00:00:13,680 --> 00:00:16,160
+E se existe um contrato previamente ajustado,
+
+6
+00:00:16,240 --> 00:00:20,440
+e a obrigação dele é devolver pintado conforme o cláusula contratual,
+
+7
+00:00:20,540 --> 00:00:23,460
+ele é obrigado a devolver imóvel pintado nas cores
+
+8
+00:00:23,460 --> 00:00:28,020
+previamente ajustados no contrato, de locação e no termo de vistoria.

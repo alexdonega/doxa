@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/De1T-FXuZDP.mp4",
+  "segments": [
+    {
+      "start": 0.21,
+      "end": 9.01,
+      "text": "Bom, aqui meu parceiro, a 26 anos, uma empresa noiteita de produto somente."
+    },
+    {
+      "start": 9.01,
+      "end": 14.61,
+      "text": "Eu tenho que acreditar em pessoas, pessoas que acreditam em seus sonhos, pessoas que"
+    },
+    {
+      "start": 14.61,
+      "end": 20.41,
+      "text": "acreditam em seus propósitos, quando está comida a fíteis, trabalha com a louça,"
+    },
+    {
+      "start": 20.41,
+      "end": 26.21,
+      "text": "falou parceira a 26 anos, esse ano eu vou fazer um presente especial para ele."
+    },
+    {
+      "start": 26.21,
+      "end": 36.21,
+      "text": "Vai ele, faz as coisas, e o filho de seis anos, Beto Carrero-Wart, um avião, pago para os três,"
+    },
+    {
+      "start": 36.21,
+      "end": 44.21,
+      "text": "hotel pago para os três, e o parque pago para os três, é o mais cara do ano que é Jardim."
+    },
+    {
+      "start": 44.21,
+      "end": 51.21,
+      "text": "Você merece, você é um parceirão, cara, que nem o que deu trabalho, nem o que deu problema."
+    },
+    {
+      "start": 51.21,
+      "end": 58.21,
+      "text": "Você era um mesmo 26 anos, uma vida, merece me muito orgulho de ter você na empresa,"
+    },
+    {
+      "start": 58.21,
+      "end": 64.21,
+      "text": "muito orgulho de ter você comigo, muito orgulho de ter você acreditando em meus sonhos,"
+    },
+    {
+      "start": 64.21,
+      "end": 69.21,
+      "text": "defendendo os nossos propósitos, nossos valores. Obrigado, Leandro, você é uma grandeza."
+    },
+    {
+      "start": 69.21,
+      "end": 73.21,
+      "text": "Um prazo, isso é felicidade, eu vou te mandar esse vídeo."
+    },
+    {
+      "start": 73.21,
+      "end": 76.21,
+      "text": "Vamos comemorar, vamos chegar aí no sintuco."
+    },
+    {
+      "start": 76.21,
+      "end": 78.21,
+      "text": "Valeu."
+    }
+  ]
+}

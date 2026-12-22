@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,000
+Servidor físico não é investimento, é mensalidade disfarçada.
+
+2
+00:00:03,000 --> 00:00:06,360
+O dono assina a nota, bota na conta de ativo imobilizado e dorme tranquilo.
+
+3
+00:00:06,360 --> 00:00:11,900
+Só que entre R$ 44.000 e R$ 105.000 escorrem em 3 anos só com hardware, licença Windows,
+
+4
+00:00:11,900 --> 00:00:14,600
+manutenção preventiva, energia e suporte dedicado.
+
+5
+00:00:14,600 --> 00:00:15,860
+Isso está nos relatórios do mercado.
+
+6
+00:00:15,860 --> 00:00:16,940
+Não é mensalidade de nuvem.
+
+7
+00:00:16,940 --> 00:00:19,200
+É mensalidade de servidor físico que ninguém te mostrou.
+
+8
+00:00:19,200 --> 00:00:22,260
+Quem acha que servidor na mesa é mais barato nunca somou a conta até o fim.

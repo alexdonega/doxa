@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Ddri8OduWfd.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.02,
+      "text": "Uma empresa de serviço cobra o honorário fixo, mas o custo de atender cada cliente é variável e invisível."
+    },
+    {
+      "start": 5.02,
+      "end": 8.46,
+      "text": "Aí acontece o seguinte, cliente pequeno consome mais hora que cliente grande."
+    },
+    {
+      "start": 8.46,
+      "end": 11.84,
+      "text": "Reajuste é feito no chute e o dono segue com a carteira inteira por anos,"
+    },
+    {
+      "start": 11.84,
+      "end": 14.4,
+      "text": "sem saber quem sustenta o resultado e quem está puxando para baixo."
+    },
+    {
+      "start": 14.4,
+      "end": 17.96,
+      "text": "No fim do mês fecha no total, mas ninguém sabe de onde veio o lucro nem de onde veio o buraco."
+    },
+    {
+      "start": 17.96,
+      "end": 20.18,
+      "text": "É exatamente esse problema que o cliente balance resolve."
+    },
+    {
+      "start": 20.18,
+      "end": 21.04,
+      "text": "Saiba quem dá lucro."
+    }
+  ]
+}

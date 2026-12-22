@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DePf--aEQIN.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.42,
+      "text": "Como o produto se sustenta dentro da lei LGPD?"
+    },
+    {
+      "start": 3.42,
+      "end": 6.08,
+      "text": "Então o Time's Money é para atender o LGPD."
+    },
+    {
+      "start": 6.08,
+      "end": 11.56,
+      "text": "Sem Time's Money, sem o software que monitora tudo o que acontece numa empresa, você não"
+    },
+    {
+      "start": 11.56,
+      "end": 13.06,
+      "text": "atende o LGPD."
+    },
+    {
+      "start": 13.06,
+      "end": 17.96,
+      "text": "Porque se tiver um vazamento de dados da sua empresa, você tem que dizer quem vazou"
+    },
+    {
+      "start": 17.96,
+      "end": 23.2,
+      "text": "o dado, quando vazou o dado, para onde vazou o dado, de que máquina, qual funcionário,"
+    },
+    {
+      "start": 23.2,
+      "end": 24.76,
+      "text": "de que forma que foi vazado."
+    },
+    {
+      "start": 24.76,
+      "end": 27.6,
+      "text": "Se você não tem a filmagem das telas dos funcionários, você não tem essa"
+    },
+    {
+      "start": 27.6,
+      "end": 28.6,
+      "text": "informação."
+    },
+    {
+      "start": 28.6,
+      "end": 32.04,
+      "text": "O que se sente a Mismanem é sem atender o LGPD."
+    }
+  ]
+}

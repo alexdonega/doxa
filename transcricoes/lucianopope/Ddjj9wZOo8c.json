@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Ddjj9wZOo8c.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.94,
+      "text": "Em 2025, 30% das empresas já espionam quem trabalha em home office."
+    },
+    {
+      "start": 3.94,
+      "end": 5.66,
+      "text": "Isso é um relatório real de 2025."
+    },
+    {
+      "start": 5.66,
+      "end": 9.76,
+      "text": "Bosware, o software dono, está instalado no computador de 1 a cada 3 funcionários remotos."
+    },
+    {
+      "start": 9.76,
+      "end": 11.88,
+      "text": "Ele grava a tela, registra o que a pessoa digita,"
+    },
+    {
+      "start": 11.88,
+      "end": 13.84,
+      "text": "mede quantas horas do dia ela realmente produziu."
+    },
+    {
+      "start": 13.84,
+      "end": 15.18,
+      "text": "E manda tudo pro chefe no WhatsApp."
+    },
+    {
+      "start": 15.18,
+      "end": 18.18,
+      "text": "Se você tem gente em casa e ainda não usa isso, seu concorrente já usa."
+    },
+    {
+      "start": 18.18,
+      "end": 20.58,
+      "text": "E ele sabe algo sobre a produtividade que você não sabe."
+    }
+  ]
+}

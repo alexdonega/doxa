@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Ddoo-qVucXV.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.78,
+      "text": "Você está perdendo seu melhor funcionário agora e nem percebeu."
+    },
+    {
+      "start": 2.78,
+      "end": 6.28,
+      "text": "Enquanto você está reunido pela terceira vez com o cara que não bate meta, o que bate"
+    },
+    {
+      "start": 6.28,
+      "end": 8.22,
+      "text": "está calado na mesa dele, olhando para o linkedin."
+    },
+    {
+      "start": 8.22,
+      "end": 10.94,
+      "text": "Ele vê você recompensando o esforço fingido com atenção."
+    },
+    {
+      "start": 10.94,
+      "end": 13.94,
+      "text": "Ele produz 8 horas, o outro produz 2 e os dois ganham igual."
+    },
+    {
+      "start": 13.94,
+      "end": 15.3,
+      "text": "Adivinha qual dos dois sai primeiro."
+    },
+    {
+      "start": 15.3,
+      "end": 17.8,
+      "text": "Empresa que decide no axismo perde o bom e segura o ruim."
+    },
+    {
+      "start": 17.8,
+      "end": 18.3,
+      "text": "Todo mês."
+    }
+  ]
+}

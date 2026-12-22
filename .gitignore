@@ -1,0 +1,16 @@
+# Segredos e ambiente
+.env
+.venv/
+
+# Mídia pesada (arquivos acima do limite do GitHub / desnecessários no repo)
+videos/
+rea/
+.tools/
+
+# Sistema / local
+.DS_Store
+.zcode/
+
+# Python
+__pycache__/
+*.pyc

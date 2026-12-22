@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Ddo6S6IhX8u.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.68,
+      "text": "procura uma casa térrea com ótimo custo-benefício, olha o que encontrei pra você aqui no Terra"
+    },
+    {
+      "start": 5.68,
+      "end": 53.19,
+      "text": "de São Francisco."
+    },
+    {
+      "start": 53.19,
+      "end": 57.63,
+      "text": "Imagine você e sua família desfrutando dessa área de lazer."
+    },
+    {
+      "start": 57.63,
+      "end": 60.27,
+      "text": "Entre em contato comigo para mais informações."
+    }
+  ]
+}

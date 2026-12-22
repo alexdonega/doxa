@@ -1,0 +1,117 @@
+{
+ "shots": {
+  "kind": {
+   "n": 36,
+   "ok": 35,
+   "acerto": 0.972
+  },
+  "setting": {
+   "n": 36,
+   "ok": 22,
+   "acerto": 0.611
+  },
+  "people": {
+   "n": 36,
+   "ok": 31,
+   "acerto": 0.861
+  },
+  "speaking": {
+   "n": 36,
+   "ok": 32,
+   "acerto": 0.889
+  },
+  "face": {
+   "n": 36,
+   "ok": 36,
+   "acerto": 1.0
+  },
+  "looks_ai": {
+   "n": 30,
+   "ok": 27,
+   "acerto": 0.9
+  },
+  "text_color": {
+   "n": 35,
+   "ok": 35,
+   "acerto": 1.0
+  },
+  "text_position": {
+   "n": 35,
+   "ok": 32,
+   "acerto": 0.914
+  },
+  "text_style": {
+   "n": 35,
+   "ok": 34,
+   "acerto": 0.971
+  },
+  "has_text": {
+   "n": 35,
+   "ok": 35,
+   "acerto": 1.0
+  }
+ },
+ "hooks": {
+  "hook_type": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "topic": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "promises_money": {
+   "n": 14,
+   "ok": 13,
+   "acerto": 0.929
+  },
+  "binary_question": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "addresses_viewer": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "tells_case": {
+   "n": 14,
+   "ok": 13,
+   "acerto": 0.929
+  },
+  "cites_number": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "unknown_right": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "cta_comment": {
+   "n": 14,
+   "ok": 14,
+   "acerto": 1.0
+  },
+  "fear_loss": {
+   "n": 14,
+   "ok": 13,
+   "acerto": 0.929
+  }
+ },
+ "discordancias": [
+  "eu.tenho.direito/DbtTan-zxD6/shot_001 rea_label manual=live_action jev=ai_video {'ai_video': 0.46, 'live_action': 0.39, 'avatar': 0.11}",
+  "eu.tenho.direito/DbtTan-zxD6/shot_007 rea_label manual=live_action jev=still_motion {'still_motion': 0.4, 'live_action': 0.25, 'ai_video': 0.19}",
+  "eu.tenho.direito/DbtTan-zxD6/shot_012 rea_label manual=live_action jev=ai_video {'ai_video': 0.71, 'live_action': 0.22, 'avatar': 0.04}",
+  "eu.tenho.direito/DbtTan-zxD6/shot_012 kind manual=illustrative jev=person_talking {'person_talking': 0.85, 'illustrative': 0.15, 'document': 0.0}",
+  "eu.tenho.direito/DbtTan-zxD6/shot_013 rea_label manual=live_action jev=ai_video {'ai_video': 0.59, 'live_action': 0.19, 'cg_3d': 0.14}",
+  "eu.tenho.direito/DbtTan-zxD6/shot_014 rea_label manual=None jev=cg_3d {'cg_3d': 0.36, 'stop_motion': 0.24, 'live_action': 0.23}",
+  "m.escanhoela/DTTNGY7jkiO/shot_002 rea_label manual=live_action jev=ai_video {'ai_video': 0.46, 'live_action': 0.33, 'still_motion': 0.12}",
+  "m.escanhoela/DTTNGY7jkiO/shot_005 rea_label manual=live_action jev=still_motion {'still_motion': 0.54, 'live_action': 0.25, 'ai_video': 0.19}",
+  "eu.tenho.direito/Db9BqCnTxzo/shot_005 rea_label manual=None jev=live_action {'live_action': 0.77, 'ai_video': 0.17, 'still_motion': 0.06}"
+ ]
+}

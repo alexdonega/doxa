@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DcTUsO_TCj0.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "foi cobrado errado, você recebe o dobro de volta."
+    },
+    {
+      "start": 2.56,
+      "end": 7.28,
+      "text": "A lei do consumidor é clara, qualquer valor cobrado indevidamente na sua conta de luz,"
+    },
+    {
+      "start": 7.28,
+      "end": 11.88,
+      "text": "plano de saúde ou passagem aérea tem que ser devolvido em dobro, com correção, multa"
+    },
+    {
+      "start": 11.88,
+      "end": 16.76,
+      "text": "de desvio de energia que você não fez, aumento abusivo do plano, taxa escondida da companhia"
+    },
+    {
+      "start": 16.76,
+      "end": 21.0,
+      "text": "aérea, tudo isso entra na regra, quem paga calado está financiando o erro da empresa,"
+    },
+    {
+      "start": 21.0,
+      "end": 22.6,
+      "text": "quem processa recebe duas vezes."
+    }
+  ]
+}

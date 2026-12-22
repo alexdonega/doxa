@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Dd_aeCjBOZg.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.14,
+      "text": "Se você procura um sobrado com três suites, um escritório na parte inferior,"
+    },
+    {
+      "start": 5.14,
+      "end": 9.64,
+      "text": "você acabou de achar essa casa aqui no condomínio Mont Blanc, na zona sul de Sorocaba,"
+    },
+    {
+      "start": 9.64,
+      "end": 13.72,
+      "text": "próximo das melhores escolas, restaurantes e supermercados."
+    }
+  ]
+}

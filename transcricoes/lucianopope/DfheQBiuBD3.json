@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfheQBiuBD3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.64,
+      "text": "Elon Musk deu 48 horas para justificar o próprio trabalho."
+    },
+    {
+      "start": 3.64,
+      "end": 8.96,
+      "text": "Em setembro de 2025, os funcionários da XAI tiveram que entregar uma página, o que fizeram"
+    },
+    {
+      "start": 8.96,
+      "end": 12.4,
+      "text": "nas últimas quatro semanas, o que vão fazer nas próximas quatro."
+    },
+    {
+      "start": 12.4,
+      "end": 15.2,
+      "text": "Do papel, assinado até o meio-dia de quinta."
+    },
+    {
+      "start": 15.2,
+      "end": 19.8,
+      "text": "E você, dono de empresa, consegue olhar para o seu time agora e dizer pessoa por pessoa"
+    },
+    {
+      "start": 19.8,
+      "end": 21.96,
+      "text": "o que cada um entregou no último mês?"
+    },
+    {
+      "start": 21.96,
+      "end": 24.0,
+      "text": "Se não consegue, você está liderando no escuro."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DgVMRP1xYog.mp4",
+  "segments": [
+    {
+      "start": 0.78,
+      "end": 2.78,
+      "text": "É lindo do papai"
+    },
+    {
+      "start": 2.78,
+      "end": 4.78,
+      "text": "Dá o outro papai"
+    },
+    {
+      "start": 4.78,
+      "end": 6.78,
+      "text": "Dá"
+    },
+    {
+      "start": 6.78,
+      "end": 8.78,
+      "text": "Dá"
+    },
+    {
+      "start": 8.78,
+      "end": 10.78,
+      "text": "Dá eu vou"
+    },
+    {
+      "start": 14.61,
+      "end": 16.61,
+      "text": "É que lindo"
+    },
+    {
+      "start": 39.5,
+      "end": 41.5,
+      "text": "Você gosta de rígios do papai?"
+    },
+    {
+      "start": 41.5,
+      "end": 46.9,
+      "text": "Eu vou"
+    },
+    {
+      "start": 46.9,
+      "end": 52.38,
+      "text": "Eu vou papai"
+    },
+    {
+      "start": 52.38,
+      "end": 54.38,
+      "text": "Se muito sorridente"
+    },
+    {
+      "start": 54.38,
+      "end": 56.38,
+      "text": "Igual o papai"
+    },
+    {
+      "start": 59.82,
+      "end": 61.82,
+      "text": "Você vai"
+    },
+    {
+      "start": 65.82,
+      "end": 67.82,
+      "text": "Não vou papai"
+    },
+    {
+      "start": 67.82,
+      "end": 69.82,
+      "text": "Se muito sorridente"
+    },
+    {
+      "start": 69.82,
+      "end": 71.82,
+      "text": "Igual o papai"
+    },
+    {
+      "start": 71.82,
+      "end": 73.82,
+      "text": "Papai"
+    }
+  ]
+}

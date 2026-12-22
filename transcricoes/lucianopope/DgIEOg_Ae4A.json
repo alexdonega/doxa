@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgIEOg_Ae4A.mp4",
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.02,
+      "text": "Dia de fechamento de folha."
+    },
+    {
+      "start": 2.02,
+      "end": 5.02,
+      "text": "Todo mundo no sistema ao mesmo tempo."
+    },
+    {
+      "start": 5.02,
+      "end": 8.02,
+      "text": "E é aí que o servidor comum trava."
+    },
+    {
+      "start": 8.02,
+      "end": 12.02,
+      "text": "Lentidão, chamado aberto, e conta extra para aumentar a máquina."
+    },
+    {
+      "start": 12.02,
+      "end": 16.02,
+      "text": "No servidor na nuvem tem processamento elástico."
+    },
+    {
+      "start": 16.02,
+      "end": 21.02,
+      "text": "Quando a demanda sobe, o sistema percebe sozinho e aumenta o processamento na hora."
+    },
+    {
+      "start": 21.02,
+      "end": 24.02,
+      "text": "Quando a demanda cai, ele volta ao normal."
+    },
+    {
+      "start": 24.02,
+      "end": 27.02,
+      "text": "Sem pedir, sem esperar, sem pagar a mais."
+    },
+    {
+      "start": 27.02,
+      "end": 29.02,
+      "text": "Tá tudo incluso."
+    },
+    {
+      "start": 30.02,
+      "end": 32.02,
+      "text": "Folha, espede, fim de mês."
+    },
+    {
+      "start": 32.02,
+      "end": 34.02,
+      "text": "Seu escritório não para."
+    },
+    {
+      "start": 34.02,
+      "end": 38.02,
+      "text": "Servidor na nuvem. A maior nuvem contábil do Brasil."
+    }
+  ]
+}

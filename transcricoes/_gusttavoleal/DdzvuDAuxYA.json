@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DdzvuDAuxYA.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.58,
+      "text": "Eu já senti com uns caras que eram dores de casa de aposta, tem cara fazendo 70 milhões por dia."
+    },
+    {
+      "start": 4.84,
+      "end": 10.64,
+      "text": "É uma drenagem de cérebro e de alma que eu nunca imaginei que ia haver nas minhas vidas."
+    },
+    {
+      "start": 10.7,
+      "end": 15.76,
+      "text": "Se não fizer alguma coisa urgente por isso, a gente não sei se você sabe, mas um terço da nação está jogando."
+    },
+    {
+      "start": 16.14,
+      "end": 23.42,
+      "text": "E o mecanismo de aposta é o mecanismo com falência mesmo, ele é desenhado para tomar o dinheiro da pessoa."
+    },
+    {
+      "start": 23.76,
+      "end": 28.1,
+      "text": "Se você pegasse uma roleta direitinho e apostasse na sorte, a sorte é uma coisa agora pela amor de Deus."
+    },
+    {
+      "start": 28.1,
+      "end": 36.0,
+      "text": "Vocês estão apostando no algoritmo que tem falha para dar para 20% o dinheiro e 80% é para roubar o recurso."
+    },
+    {
+      "start": 36.02,
+      "end": 39.4,
+      "text": "Vai fazer você ganhar as primeiras vezes para te dar uma recompensa do apó minérgica."
+    },
+    {
+      "start": 39.8,
+      "end": 43.2,
+      "text": "Depois de acabar a recompensa do apó minérgica, ela vai te entregar uma corda."
+    },
+    {
+      "start": 43.3,
+      "end": 44.26,
+      "text": "A corda precisa enforcar."
+    }
+  ]
+}

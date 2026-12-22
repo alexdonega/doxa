@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DdXMWQ7za7b.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.26,
+      "text": "Você está pagando um seguro no seu financiamento há anos e nem sabe, o nome dele é seguro"
+    },
+    {
+      "start": 5.26,
+      "end": 6.26,
+      "text": "pré-stamista."
+    },
+    {
+      "start": 6.26,
+      "end": 11.5,
+      "text": "O banco coloca dentro da parcela do financiamento do carro ou do imóvel, sem destacar, sem"
+    },
+    {
+      "start": 11.5,
+      "end": 14.28,
+      "text": "perguntar, sem oferecer opção de recusar."
+    },
+    {
+      "start": 14.28,
+      "end": 17.82,
+      "text": "Se você não assinou pedindo esse seguro, é venda casada."
+    },
+    {
+      "start": 17.82,
+      "end": 22.62,
+      "text": "E venda casada é ilegal, você pode cancelar hoje e pedir de volta tudo que pagou nos"
+    },
+    {
+      "start": 22.62,
+      "end": 23.62,
+      "text": "últimos anos."
+    },
+    {
+      "start": 23.62,
+      "end": 27.46,
+      "text": "O banco conta com uma coisa só, que você nunca valer o próprio contrato."
+    }
+  ]
+}

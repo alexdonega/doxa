@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DcO48pNzJbw.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.62,
+      "text": "Trabalhador doente e o INSS disse que você pode trabalhar?"
+    },
+    {
+      "start": 3.62,
+      "end": 8.88,
+      "text": "O perito olha na sua cara por 5 minutos e ignora seu laudo médico e escreve que você"
+    },
+    {
+      "start": 8.88,
+      "end": 9.88,
+      "text": "está apto."
+    },
+    {
+      "start": 9.88,
+      "end": 11.98,
+      "text": "Isso não é decisão final, é o começo."
+    },
+    {
+      "start": 11.98,
+      "end": 13.36,
+      "text": "Você tem prazo para recorrer."
+    },
+    {
+      "start": 13.36,
+      "end": 16.4,
+      "text": "E na justiça, o juiz analisa os documentos de verdade."
+    },
+    {
+      "start": 16.4,
+      "end": 19.12,
+      "text": "A maioria ganha e recebe tudo que ficou para trás."
+    },
+    {
+      "start": 19.12,
+      "end": 24.0,
+      "text": "Aceitar a primeira negativa do INSS é o erro mais caro que o trabalhador brasileiro"
+    },
+    {
+      "start": 24.0,
+      "end": 24.5,
+      "text": "comete."
+    }
+  ]
+}

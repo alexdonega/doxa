@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DefFbZdPih9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.72,
+      "text": "A gente ainda tem campo ainda para explorar na cidade, então acho que tem áreas aí para crescer"
+    },
+    {
+      "start": 4.72,
+      "end": 8.28,
+      "text": "e as nossas áreas não é um pontinho isolado no meio do nada, né?"
+    },
+    {
+      "start": 8.28,
+      "end": 13.56,
+      "text": "Você vê que nossos empreendimentos são construídos em locais nobres, vias de acesso boas,"
+    },
+    {
+      "start": 13.56,
+      "end": 18.24,
+      "text": "então acho que tudo isso fomenta para que a planeta seja o que é hoje, né?"
+    },
+    {
+      "start": 18.24,
+      "end": 22.08,
+      "text": "Então a gente enxerga esse crescimento da cidade e a gente tenta acompanhar ele junto,"
+    },
+    {
+      "start": 22.08,
+      "end": 25.08,
+      "text": "porque é mercado de muita migração de gente vindo para Sorocaba,"
+    },
+    {
+      "start": 25.08,
+      "end": 27.72,
+      "text": "mesmo nas cidades aqui da nossa região metropolitana também,"
+    },
+    {
+      "start": 27.76,
+      "end": 30.84,
+      "text": "então acho que tudo isso juntado, vira a planeta até hoje,"
+    },
+    {
+      "start": 30.84,
+      "end": 32.52,
+      "text": "que é que Sorocaba está se tornando também."
+    }
+  ]
+}

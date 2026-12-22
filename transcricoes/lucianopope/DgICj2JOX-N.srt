@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,000
+Uma em cada quatro empresas brasileiras foi atacada no último ano.
+
+2
+00:00:04,000 --> 00:00:07,400
+Isso é dado do E7 Security Report de 2025.
+
+3
+00:00:07,400 --> 00:00:13,400
+E o pior, uma em cada cinco vítimas teve operação parada, contrato quebrado ou processo judicial.
+
+4
+00:00:13,400 --> 00:00:19,400
+Enquanto isso, 73% das empresas no Brasil não tem seguro nenhum para esse tipo de incidente.
+
+5
+00:00:19,400 --> 00:00:22,100
+O dono acha que não vai acontecer com ele, até acontecer.
+
+6
+00:00:22,100 --> 00:00:27,600
+Quem ainda guarda dado em computador no escritório, está apostando a empresa inteira num cara ou coroa.

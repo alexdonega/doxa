@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdkH3LPvReo.mp4",
+  "segments": [
+    {
+      "start": 4.91,
+      "end": 10.95,
+      "text": "Nós estamos aqui na parte superior da casa, desse sobrado, e nós temos três suítes."
+    },
+    {
+      "start": 10.95,
+      "end": 14.75,
+      "text": "E uma das três suítes eu vou mostrar pra vocês."
+    },
+    {
+      "start": 14.75,
+      "end": 19.47,
+      "text": "Eu fiquei assim, não sei nem falar pra você o que é."
+    },
+    {
+      "start": 19.47,
+      "end": 23.75,
+      "text": "Achei assim, espetacular, uma surpresa que eu vou mostrar aqui pra vocês."
+    },
+    {
+      "start": 23.75,
+      "end": 27.99,
+      "text": "Mas antes, eu vou mostrar aqui essa varanda que nós temos aqui ao lado,"
+    },
+    {
+      "start": 27.99,
+      "end": 32.83,
+      "text": "que é uma varanda que dá pra fazer uma sala de TV, uma academia,"
+    },
+    {
+      "start": 32.83,
+      "end": 41.39,
+      "text": "e nós temos essa vista aqui pra piscina, tem uma privacidade total aqui, bem bacana."
+    },
+    {
+      "start": 41.39,
+      "end": 43.63,
+      "text": "E agora eu vou mostrar a cereja do bolo."
+    },
+    {
+      "start": 44.35,
+      "end": 47.55,
+      "text": "Olha o tamanho desse closet, gente."
+    },
+    {
+      "start": 47.55,
+      "end": 50.15,
+      "text": "É sensacional!"
+    },
+    {
+      "start": 50.15,
+      "end": 56.07,
+      "text": "Eu amo essa parte, vou até aproveitar e olhar aqui nesse espelho."
+    },
+    {
+      "start": 56.07,
+      "end": 59.63,
+      "text": "E essa casa fica aqui no Grand Jodelo Linda,"
+    },
+    {
+      "start": 59.71,
+      "end": 64.35,
+      "text": "aqui no condomínio próximo aqui da Raposo, próximo ao Nemed,"
+    },
+    {
+      "start": 64.35,
+      "end": 69.43,
+      "text": "muito bem localizada com esse lazer espetacular que eu amei."
+    },
+    {
+      "start": 69.43,
+      "end": 76.87,
+      "text": "Tem a churrasqueira, a sala, a cozinha, um banheiro aqui que atende as visitas, totalmente integrado."
+    }
+  ]
+}

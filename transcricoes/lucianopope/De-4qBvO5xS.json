@@ -1,0 +1,98 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/De-4qBvO5xS.mp4",
+  "segments": [
+    {
+      "start": 0.56,
+      "end": 4.56,
+      "text": "Ando de bagagem, porque já tive praça"
+    },
+    {
+      "start": 4.56,
+      "end": 9.06,
+      "text": "Leve-se só pra isso que já chorei em uma"
+    },
+    {
+      "start": 9.06,
+      "end": 21.39,
+      "text": "Só me passa certeza, e que muito bom eu sei"
+    },
+    {
+      "start": 21.39,
+      "end": 23.39,
+      "text": "Eu na passei"
+    },
+    {
+      "start": 23.39,
+      "end": 29.5,
+      "text": "Conhecer as manhas e as manhas"
+    },
+    {
+      "start": 29.5,
+      "end": 34.0,
+      "text": "Com o sabor das marças e das maçãs"
+    },
+    {
+      "start": 34.0,
+      "end": 40.09,
+      "text": "É preciso amor pra poder pulsar"
+    },
+    {
+      "start": 40.09,
+      "end": 43.59,
+      "text": "É preciso paz pra poder sorrir"
+    },
+    {
+      "start": 43.59,
+      "end": 47.59,
+      "text": "É preciso a chuva para proir"
+    },
+    {
+      "start": 47.59,
+      "end": 54.59,
+      "text": "Priravzir, a cerca simplesmente"
+    },
+    {
+      "start": 54.59,
+      "end": 56.59,
+      "text": "De compreender a marcha"
+    },
+    {
+      "start": 56.59,
+      "end": 62.12,
+      "text": "Edocar de frente"
+    },
+    {
+      "start": 62.12,
+      "end": 66.12,
+      "text": "Velho boiadeiro levanta boiado"
+    },
+    {
+      "start": 66.12,
+      "end": 67.62,
+      "text": "Eu vou tocando os dias"
+    },
+    {
+      "start": 67.62,
+      "end": 69.62,
+      "text": "Ela é longa e estranha"
+    },
+    {
+      "start": 69.62,
+      "end": 79.59,
+      "text": "Manhas e as manhas"
+    },
+    {
+      "start": 79.59,
+      "end": 83.59,
+      "text": "Com o sabor das marças e das maçãs"
+    },
+    {
+      "start": 83.59,
+      "end": 88.98,
+      "text": "É preciso amor pra..."
+    }
+  ]
+}

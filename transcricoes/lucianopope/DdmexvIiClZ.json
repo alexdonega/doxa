@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdmexvIiClZ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.62,
+      "text": "A gente tem uma estatística a Long Time's Money com quase 16 mil usuários já usando"
+    },
+    {
+      "start": 4.62,
+      "end": 10.48,
+      "text": "a Long Time's Money, que de 8 horas de trabalho só 5 viram horas produtivas."
+    },
+    {
+      "start": 10.48,
+      "end": 15.92,
+      "text": "Ou seja, você paga o colaborador trabalhar às 8 horas e no final do dia ele só produz"
+    },
+    {
+      "start": 15.92,
+      "end": 18.0,
+      "text": "4 horas e meia, 5 horas."
+    },
+    {
+      "start": 18.0,
+      "end": 21.84,
+      "text": "Porque o resto está distribuído em cafezinho que era para ficar 15 minutos e ele ficou"
+    },
+    {
+      "start": 21.84,
+      "end": 22.84,
+      "text": "uma hora e 15."
+    },
+    {
+      "start": 22.84,
+      "end": 27.0,
+      "text": "E pessoas rolando o celular, gastando horas no banheiro, no celular, gastando com"
+    },
+    {
+      "start": 27.0,
+      "end": 33.2,
+      "text": "TikTok, com Bet, Instagram, redes sociais e um empresário suando para poder pagar aquela"
+    },
+    {
+      "start": 33.2,
+      "end": 35.08,
+      "text": "folha de pagamento aonde ele tem."
+    },
+    {
+      "start": 35.08,
+      "end": 40.12,
+      "text": "Na melhoras hipóteses que a gente encontra aqui, no máximo 50% de produtividade."
+    },
+    {
+      "start": 40.12,
+      "end": 42.32,
+      "text": "Paga 100, mas só tem 50 de volta."
+    }
+  ]
+}

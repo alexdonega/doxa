@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgLcExXulX2.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "Em 1998, a Pixar quase perdeu o Toy Story 2 inteiro."
+    },
+    {
+      "start": 5.4,
+      "end": 11.12,
+      "text": "Alguém digitou um comando errado no servidor e apagou 90% dos arquivos do filme."
+    },
+    {
+      "start": 11.12,
+      "end": 15.0,
+      "text": "O backup da Pixar vinha falhando em silêncio a vias semanas."
+    },
+    {
+      "start": 15.0,
+      "end": 16.3,
+      "text": "Ninguém sabia."
+    },
+    {
+      "start": 16.3,
+      "end": 22.06,
+      "text": "O filme só foi salvo porque uma diretora técnica, a Gailin Sussman, tinha uma copa em casa."
+    },
+    {
+      "start": 22.06,
+      "end": 25.08,
+      "text": "Ela trabalhava remoto porque tinha acabado de ter filho."
+    },
+    {
+      "start": 25.08,
+      "end": 28.44,
+      "text": "A Pixar quase perdeu o Toy Story 2 por sorte."
+    },
+    {
+      "start": 28.44,
+      "end": 30.52,
+      "text": "Sua empresa confia em que hoje."
+    }
+  ]
+}

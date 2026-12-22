@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfCxDyzN84R.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Você ainda está na idade da pedra onde tem um servidor físico no seu escritório?"
+    },
+    {
+      "start": 3.84,
+      "end": 9.04,
+      "text": "Você ainda deixa o seu servidor ligado usando NDS, que te enviou para acessar o seu servidor?"
+    },
+    {
+      "start": 9.04,
+      "end": 11.0,
+      "text": "Com o servidor na nuvem você não precisa disso."
+    },
+    {
+      "start": 11.0,
+      "end": 14.08,
+      "text": "Não mantenha mais nenhum equipamento ligado no seu escritório"
+    },
+    {
+      "start": 14.08,
+      "end": 16.96,
+      "text": "e tenha acesso aos seus dados de qualquer lugar do mundo."
+    },
+    {
+      "start": 16.96,
+      "end": 19.96,
+      "text": "Venha para o servidor na nuvem, a maior nuvem contábil do Brasil."
+    }
+  ]
+}

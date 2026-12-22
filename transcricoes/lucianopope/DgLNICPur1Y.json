@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgLNICPur1Y.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "Sua folha de pagamento virou aposta."
+    },
+    {
+      "start": 2.56,
+      "end": 11.36,
+      "text": "No Brasil, entre 1981 e 2024, a produtividade por hora trabalhada cresceu em média 0,6%"
+    },
+    {
+      "start": 11.36,
+      "end": 12.36,
+      "text": "ao ano."
+    },
+    {
+      "start": 12.36,
+      "end": 15.2,
+      "text": "Em quatro décadas, a gente quase não saiu do lugar."
+    },
+    {
+      "start": 15.2,
+      "end": 20.32,
+      "text": "E o dono continua assinando folha todo dia 5 sem saber quem rende, quem enrola, em"
+    },
+    {
+      "start": 20.32,
+      "end": 23.04,
+      "text": "qual setor sobra a gente e em qual falta."
+    },
+    {
+      "start": 23.04,
+      "end": 25.32,
+      "text": "Decisão de empresa virou chute."
+    },
+    {
+      "start": 25.32,
+      "end": 27.76,
+      "text": "Enquanto você acha, seu concorrente mede."
+    }
+  ]
+}

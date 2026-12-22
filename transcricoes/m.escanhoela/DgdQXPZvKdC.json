@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DgdQXPZvKdC.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.04,
+      "text": "Mas a questão das faixas, você liberou o valor do imóvel da faixa 4, por exemplo, era até"
+    },
+    {
+      "start": 5.04,
+      "end": 6.76,
+      "text": "8 mil salários da pessoa."
+    },
+    {
+      "start": 6.76,
+      "end": 9.52,
+      "text": "Hoje já está com 13 mil, então isso melhorou para as pessoas."
+    },
+    {
+      "start": 9.52,
+      "end": 16.04,
+      "text": "E consequentemente a faixa 3 subiu para 6 mil, a faixa 2 subiu para 4 mil e a faixa 1"
+    },
+    {
+      "start": 16.04,
+      "end": 17.24,
+      "text": "que é 3 mil reais."
+    },
+    {
+      "start": 17.24,
+      "end": 22.04,
+      "text": "E isso abriu o campo para muitas pessoas, até porque a atualização da média salarial"
+    },
+    {
+      "start": 22.04,
+      "end": 25.52,
+      "text": "do Brasil subiu um pouco, por mais que não subiu gradativamente, mais subiu"
+    },
+    {
+      "start": 25.52,
+      "end": 25.8,
+      "text": "um pouco."
+    }
+  ]
+}

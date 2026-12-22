@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfZr5XOHBHh.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Se o seu servidor tem massa hoje, se o HD parasse, se ficasse sem energia,"
+    },
+    {
+      "start": 5.0,
+      "end": 7.24,
+      "text": "enquanto tempo você recuperaria seus dados."
+    },
+    {
+      "start": 7.24,
+      "end": 11.44,
+      "text": "Você testa seus B-Cups aqui no Servidor da Núvem e você não precisa se preocupar com isso."
+    },
+    {
+      "start": 11.44,
+      "end": 15.2,
+      "text": "De qualquer lugar que tenha internet você consegue acessar o seu servidor."
+    },
+    {
+      "start": 15.2,
+      "end": 18.32,
+      "text": "A gente faz os seus B-Cups, nós testamos os seus B-Cups,"
+    },
+    {
+      "start": 18.32,
+      "end": 23.92,
+      "text": "garantimos que ele funciona e te entregamos a melhor e maior segurança possível."
+    },
+    {
+      "start": 23.92,
+      "end": 26.48,
+      "text": "Venha ser seguro aqui no Servidor da Núvem."
+    }
+  ]
+}

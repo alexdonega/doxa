@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd1fixJOs5P.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.94,
+      "text": "Empresa de serviço tem dois números que quase nunca conversam."
+    },
+    {
+      "start": 2.94,
+      "end": 6.34,
+      "text": "O honorário fixo que entra e o custo variável de atender cada cliente."
+    },
+    {
+      "start": 6.34,
+      "end": 9.54,
+      "text": "Um cliente pequeno pode consumir mais horas da sua equipe do que um cliente grande."
+    },
+    {
+      "start": 9.54,
+      "end": 12.42,
+      "text": "E ninguém percebe, porque no fim do mês o total fecha positivo."
+    },
+    {
+      "start": 12.42,
+      "end": 16.54,
+      "text": "Aí você reajusta no chute, mantém quem devia sair e sobrecarrega quem devia ser priorizado."
+    },
+    {
+      "start": 16.54,
+      "end": 19.82,
+      "text": "O lucro existe mas escondido, misturado com o prejuízo de quem come ele."
+    },
+    {
+      "start": 19.82,
+      "end": 24.58,
+      "text": "O cliente balance cruza horas trabalhadas, custo real da mão de obra e honorário cobrado, assinatura."
+    },
+    {
+      "start": 24.58,
+      "end": 25.58,
+      "text": "Saiba quem dá lucro."
+    }
+  ]
+}

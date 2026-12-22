@@ -1,0 +1,133 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DdbYe4BAvX9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "eu tomei as providências em defesa do direito ao consumidor."
+    },
+    {
+      "start": 4.0,
+      "end": 9.3,
+      "text": "A decisão que vocês vão receber, ela trata de duas coisas."
+    },
+    {
+      "start": 9.3,
+      "end": 16.3,
+      "text": "Primeiro, paralisação imediata da troca dos cabos de cobre por alumínio,"
+    },
+    {
+      "start": 16.3,
+      "end": 22.0,
+      "text": "que estava acontecendo e que muitos acreditam que esses cabos"
+    },
+    {
+      "start": 22.0,
+      "end": 27.7,
+      "text": "estavam superaquecendo e provocando os incêndios que estavam acontecendo"
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "em vários pontos da cidade."
+    },
+    {
+      "start": 29.7,
+      "end": 36.5,
+      "text": "Portanto, a partir de hoje está proibido por decisão legal,"
+    },
+    {
+      "start": 36.5,
+      "end": 39.5,
+      "text": "está proibida a substituição de qualquer cabo,"
+    },
+    {
+      "start": 39.5,
+      "end": 45.5,
+      "text": "até que a anel e as autoridades competentes comprovem"
+    },
+    {
+      "start": 45.5,
+      "end": 49.5,
+      "text": "de que tecnicamente esses cabos podem ser substituídos."
+    },
+    {
+      "start": 49.5,
+      "end": 55.0,
+      "text": "A suspensão da blindagem, que muitos dos senhores talvez nem saibam"
+    },
+    {
+      "start": 55.0,
+      "end": 60.8,
+      "text": "que existem, mas eu descobri que no termo aditivo número 3"
+    },
+    {
+      "start": 60.8,
+      "end": 64.8,
+      "text": "do contrato da anel com a âmbar energia,"
+    },
+    {
+      "start": 64.8,
+      "end": 70.8,
+      "text": "foi criada uma blindagem que proibia a anel durante 5 ou 6 anos,"
+    },
+    {
+      "start": 70.8,
+      "end": 76.8,
+      "text": "durante 5 anos de multar a âmbar por qualquer infração"
+    },
+    {
+      "start": 76.8,
+      "end": 79.3,
+      "text": "que ela cometeu se contra o consumidor amazônes."
+    },
+    {
+      "start": 79.3,
+      "end": 80.8,
+      "text": "Veja que absurdo."
+    },
+    {
+      "start": 80.8,
+      "end": 85.1,
+      "text": "Pois bem, nós acabamos de derrubar essa blindagem na justiça."
+    },
+    {
+      "start": 85.1,
+      "end": 88.9,
+      "text": "E a partir de hoje a anel volta a ter competência"
+    },
+    {
+      "start": 88.9,
+      "end": 93.4,
+      "text": "para poder multar a amazônes energia em todos os casos"
+    },
+    {
+      "start": 93.4,
+      "end": 97.5,
+      "text": "em que ela encurra em descomprimento do direito do consumidor."
+    },
+    {
+      "start": 97.5,
+      "end": 102.5,
+      "text": "Foi estabelecido uma multa de 1 milhão de jáu por dia"
+    },
+    {
+      "start": 102.5,
+      "end": 107.7,
+      "text": "e demais sanções caso descumpram a decisão judicial."
+    },
+    {
+      "start": 107.8,
+      "end": 109.2,
+      "text": "Acabou a brincadeira."
+    },
+    {
+      "start": 109.2,
+      "end": 112.3,
+      "text": "Agora é decisão da justiça federal."
+    }
+  ]
+}

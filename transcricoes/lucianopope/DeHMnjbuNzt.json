@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DeHMnjbuNzt.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "Tem um software que seu funcionário reza pra você nunca descobrir."
+    },
+    {
+      "start": 2.76,
+      "end": 6.92,
+      "text": "Ele grava a tela, registra tudo o que a pessoa digita e manda no seu WhatsApp um relatório"
+    },
+    {
+      "start": 6.92,
+      "end": 10.16,
+      "text": "da IA mostrando quem produz 2 horas das 8 que você paga."
+    },
+    {
+      "start": 10.16,
+      "end": 11.92,
+      "text": "Mostra em reais o prejuízo do mês."
+    },
+    {
+      "start": 11.92,
+      "end": 14.4,
+      "text": "Mostra qual setor tá sobrando gente e qual tá afogado."
+    },
+    {
+      "start": 14.4,
+      "end": 18.12,
+      "text": "Em 2026 já são mais de 550 ferramentas assim no mercado."
+    },
+    {
+      "start": 18.12,
+      "end": 20.28,
+      "text": "Quem decide demissão no axismo demite o errado."
+    },
+    {
+      "start": 20.28,
+      "end": 20.84,
+      "text": "Sempre."
+    }
+  ]
+}

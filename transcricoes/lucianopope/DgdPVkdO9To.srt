@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:05,740
+Em novembro de 2026, o Porto de Santos ficou sem internet e sem telefone depois de um
+
+2
+00:00:05,740 --> 00:00:07,240
+ataque hacker.
+
+3
+00:00:07,240 --> 00:00:11,160
+Uma semana depois, a rede interna ainda voltava devagar.
+
+4
+00:00:11,160 --> 00:00:13,160
+Agora pensa na sua contabilidade.
+
+5
+00:00:13,160 --> 00:00:19,320
+Folha travada, cliente ligando, equipe parada ganhando pra ficar de olho numa tela preta.
+
+6
+00:00:19,320 --> 00:00:23,840
+Dono que nunca calculou quanto vale uma hora parada paga bem caro.
+
+7
+00:00:23,840 --> 00:00:24,840
+E você?
+
+8
+00:00:24,840 --> 00:00:26,040
+Tem segurança pra evitar isso?

@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DJpyPEqy6ED.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.12,
+      "text": "Ei, já aconteceu isso aqui na sua casa?"
+    },
+    {
+      "start": 2.12,
+      "end": 7.24,
+      "text": "Agora você sabia que a inspeção que é concessionária às fases deve ser acompanhada pelo consumidor"
+    },
+    {
+      "start": 7.24,
+      "end": 9.68,
+      "text": "ou por qualquer pessoa que esteja na residência."
+    },
+    {
+      "start": 9.68,
+      "end": 14.52,
+      "text": "E não sou eu que estou dizendo, é o artigo 591 da resolução Mildanel."
+    },
+    {
+      "start": 14.52,
+      "end": 19.72,
+      "text": "Ao emitir o TOI, a distribuidora deve entregar cópia legível ao consumidor ou aquele"
+    },
+    {
+      "start": 19.72,
+      "end": 25.0,
+      "text": "que acompanhar a inspeção mediante recíduo com a assinatura do consumidor ou do acompanhante."
+    },
+    {
+      "start": 25.0,
+      "end": 31.04,
+      "text": "Se você recebeu uma multa por desvio de energia, o famoso gás sem ter feito, essa multa pode"
+    },
+    {
+      "start": 31.04,
+      "end": 32.28,
+      "text": "ser cancelada."
+    },
+    {
+      "start": 32.28,
+      "end": 35.8,
+      "text": "E ainda tem casos que você pode receber dano moral."
+    },
+    {
+      "start": 35.8,
+      "end": 39.56,
+      "text": "Agora que você aprendeu, segue a página e compartilha com seus amigos para ficarem"
+    },
+    {
+      "start": 39.56,
+      "end": 40.52,
+      "text": "bem informados."
+    }
+  ]
+}

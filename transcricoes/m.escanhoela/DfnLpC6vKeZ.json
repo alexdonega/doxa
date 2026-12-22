@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DfnLpC6vKeZ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.6,
+      "text": "E daí, o que tem novos projetos mais? Qual os projetos de JT, negócios imobiliários e outros aí que vagam pra essa cabeça aberta e fora da caixa, como você pode falar?"
+    },
+    {
+      "start": 7.6,
+      "end": 15.24,
+      "text": "A JT é negócio imobiliário em si, já é consolidada, hoje sendo a maior imobiliária em locação e a administração de imóveis no nosso ticket"
+    },
+    {
+      "start": 15.24,
+      "end": 19.88,
+      "text": "A gente tem enfrentado grandes desafios no caminho e cada vez mais a gente poder trazer essa inovação"
+    },
+    {
+      "start": 19.88,
+      "end": 23.96,
+      "text": "A gente já veio com uma equipe nova de locação, que foi mais um dos nossos desafios"
+    },
+    {
+      "start": 23.96,
+      "end": 31.24,
+      "text": "Trazer uma equipe consolidada mais 7, 8, 10 corretores pra trabalhar e trazer outro tipo de produtividade, ter outro pensamento"
+    },
+    {
+      "start": 31.24,
+      "end": 36.84,
+      "text": "Então são corretores que já são também consolidados no mercado, que já vieram de outra imobiliária, querem ser profundas no mercado"
+    },
+    {
+      "start": 36.84,
+      "end": 41.72,
+      "text": "Então acho que um dos nossos principais hoje objetivos é ser cada dia mais dominante realmente nessa locação"
+    }
+  ]
+}

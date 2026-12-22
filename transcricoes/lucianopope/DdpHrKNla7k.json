@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdpHrKNla7k.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Quem usou o meu certificado?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Onde foi usado o meu certificado?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Em que foi usado o meu certificado?"
+    },
+    {
+      "start": 6.0,
+      "end": 10.5,
+      "text": "Essa é uma pergunta que todo mundo que tem certificado digital se preocupa."
+    },
+    {
+      "start": 10.5,
+      "end": 12.0,
+      "text": "Não sabe responder."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Time's Money acaba de resolver esse problema."
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "text": "A partir da próxima semana, nós 3 vão receber uma importante atualização"
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "aonde quando for utilizado o certificado digital,"
+    },
+    {
+      "start": 21.0,
+      "end": 23.5,
+      "text": "automaticamente o Time's Money vai filmar,"
+    },
+    {
+      "start": 23.5,
+      "end": 27.0,
+      "text": "ele vai mostrar onde já ser usado aquele certificado digital."
+    },
+    {
+      "start": 27.0,
+      "end": 32.0,
+      "text": "Quem usou, onde foi usado, qual site que usou e filma a pessoa utilizando."
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Fica gravado isso por 2 anos."
+    },
+    {
+      "start": 34.0,
+      "end": 39.0,
+      "text": "Único sóptil e produtividade do mercado que assegura o uso do certificado digital."
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "Quer conhecer um pouco mais o Time's Money?"
+    },
+    {
+      "start": 41.0,
+      "end": 44.0,
+      "text": "Fica aqui se for mais e marca a demonstração com o nosso time."
+    }
+  ]
+}

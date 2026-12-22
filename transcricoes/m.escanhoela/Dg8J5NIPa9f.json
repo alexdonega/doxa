@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Dg8J5NIPa9f.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "Hoje no meu mercado, felizmente, as pessoas não têm o conhecimento técnico do que é um documento imobiliário, do que é, tá regularizado."
+    },
+    {
+      "start": 6.4,
+      "end": 9.8,
+      "text": "E como eu trabalho muito com imóvel de terceiro, o meu corretorora que vai atender o clã,"
+    },
+    {
+      "start": 9.8,
+      "end": 12.4,
+      "text": "disse assim, viu, mas a documentação do seu imóvel tá em ordem, tá em ordem."
+    },
+    {
+      "start": 12.4,
+      "end": 15.8,
+      "text": "Chega lá pra gente, a documentação, que é uma verbação de construção que não tem,"
+    },
+    {
+      "start": 15.8,
+      "end": 18.2,
+      "text": "ou uma diferença diária que tá acontecendo,"
+    },
+    {
+      "start": 18.2,
+      "end": 21.2,
+      "text": "ou às vezes a gente já chegou a encontrar uma penhora que não tava baixada,"
+    },
+    {
+      "start": 21.2,
+      "end": 25.7,
+      "text": "mas tava em ordem da implementação, era exequível de se concluir a negociação."
+    },
+    {
+      "start": 25.7,
+      "end": 29.1,
+      "text": "Se você não tivesse a proximidade com o teu cliente de afinidade,"
+    },
+    {
+      "start": 29.1,
+      "end": 32.5,
+      "text": "porque é muito chato você chegar com uma pessoa que é leiga em qualquer área,"
+    },
+    {
+      "start": 32.5,
+      "end": 35.3,
+      "text": "e você vai abordar ela e você vai frustrar ela, faz o que é o problema,"
+    },
+    {
+      "start": 35.3,
+      "end": 36.5,
+      "text": "e vai ter que apresentar o que é a solução."
+    },
+    {
+      "start": 36.5,
+      "end": 37.9,
+      "text": "Isso, tá aqui o problema e tá aqui a solução."
+    },
+    {
+      "start": 37.9,
+      "end": 39.9,
+      "text": "Cabe, sim, ser um profissional completo."
+    }
+  ]
+}

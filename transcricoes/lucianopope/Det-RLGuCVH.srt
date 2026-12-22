@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,800
+O funcionário mais caro da sua empresa não é o que ganha mais. É o que passa 8 horas online e produz 3.
+
+2
+00:00:04,800 --> 00:00:09,400
+Você olha para a folha e vê salário de 5 mil, mas ele custa 12 mil, porque o tempo ocioso dele
+
+3
+00:00:09,400 --> 00:00:13,580
+trava o trabalho de mais 3 pessoas do time. A conta real de um funcionário não está no contra-cheque,
+
+4
+00:00:13,580 --> 00:00:17,180
+está no que ele deixa de entregar. Quem acha que corta custo de emitindo está cortando pelo lugar errado.

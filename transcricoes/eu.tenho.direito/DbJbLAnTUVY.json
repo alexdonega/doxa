@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DbJbLAnTUVY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Você já pagou o valor do empréstimo 3 vezes e ainda deve."
+    },
+    {
+      "start": 3.4,
+      "end": 9.2,
+      "text": "O que ninguém te conta, o banco calcula juros sobre juros todo mês, coloca um seguro escondido"
+    },
+    {
+      "start": 9.2,
+      "end": 11.64,
+      "text": "e isso é proibido pela justiça brasileira."
+    },
+    {
+      "start": 11.64,
+      "end": 17.4,
+      "text": "Tem gente conseguindo derrubar 60, 70% da dívida na revisão contratual e ainda recebendo"
+    },
+    {
+      "start": 17.4,
+      "end": 19.32,
+      "text": "de volta o que pagou a mais."
+    },
+    {
+      "start": 19.32,
+      "end": 23.64,
+      "text": "O contrato que parece intocável na verdade tá cheio de cláusula abusiva."
+    },
+    {
+      "start": 23.64,
+      "end": 26.04,
+      "text": "Continuar pagando calado é escolha sua."
+    },
+    {
+      "start": 26.04,
+      "end": 30.52,
+      "text": "Mas saiba, a lei tá do seu lado e o banco conta com seu silêncio pra continuar lucrando."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dgakv4JOOjj.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.16,
+      "text": "Productividade não se mede em reunião. A reunião é justamente onde o funcionário um produtivo brilha."
+    },
+    {
+      "start": 7.16,
+      "end": 11.28,
+      "text": "Ele fala bonito, mostra planilha, promete entrega para sexta."
+    },
+    {
+      "start": 11.28,
+      "end": 17.76,
+      "text": "Enquanto isso, existe software que grava a tela, registra o que foi digitado e manda no seu WhatsApp"
+    },
+    {
+      "start": 17.76,
+      "end": 25.4,
+      "text": "quem trabalhou duas horas das oito que você pagou. Em uma semana você sabe no nome quem entrega e quem enrola."
+    },
+    {
+      "start": 25.4,
+      "end": 30.76,
+      "text": "Quem acha que conhece o próprio time só porque conversa com ele toda segunda não conhece nada."
+    }
+  ]
+}

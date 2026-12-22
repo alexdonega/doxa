@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,760
+Oi, tudo bem? Eu sou... eu sou terapeuta.
+
+2
+00:00:02,760 --> 00:00:04,440
+Eu vou fazer terapia com você.
+
+3
+00:00:04,440 --> 00:00:05,680
+Sem qual terapia?
+
+4
+00:00:05,680 --> 00:00:09,040
+Você tá sentindo o quê? Você tá sentindo tristeza, alegria?
+
+5
+00:00:09,040 --> 00:00:11,040
+Ou você tá... tudo bem?
+
+6
+00:00:11,840 --> 00:00:14,520
+Oi, tudo bem? Eu sou... eu sou terapeuta.
+
+7
+00:00:14,520 --> 00:00:15,520
+Eu vou fazer...

@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdrOG1ixIUG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.32,
+      "text": "92% das empresas dizem ter backup, mas 31% falham na hora de recuperar os dados quando"
+    },
+    {
+      "start": 5.32,
+      "end": 6.64,
+      "text": "o Hanson airbat na porta."
+    },
+    {
+      "start": 6.64,
+      "end": 10.32,
+      "text": "Ou seja, o dono dorme tranquilo achando que está protegido e só descobre a verdade no"
+    },
+    {
+      "start": 10.32,
+      "end": 11.48,
+      "text": "dia que a operação para."
+    },
+    {
+      "start": 11.48,
+      "end": 14.8,
+      "text": "E o tempo médio de inatividade depois de um ataque desses é de 24 dias."
+    },
+    {
+      "start": 14.8,
+      "end": 18.12,
+      "text": "24 dias sem faturar, sem atender cliente, sem sistema rodando."
+    },
+    {
+      "start": 18.12,
+      "end": 21.2,
+      "text": "E o pior, 89% dos ataques miram o backup direto."
+    },
+    {
+      "start": 21.2,
+      "end": 22.8,
+      "text": "É por isso que o servidor na nuvem existe."
+    },
+    {
+      "start": 22.8,
+      "end": 26.64,
+      "text": "Backup duplo diário com auditoria humana, 7 cópias redundantes, a maior nuvem contábil"
+    },
+    {
+      "start": 26.64,
+      "end": 29.96,
+      "text": "do Brasil, com quase 2 mil empresas confiando os dados todos os dias."
+    }
+  ]
+}

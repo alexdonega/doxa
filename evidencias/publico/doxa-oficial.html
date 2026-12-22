@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ─── O QUE O SITE DIZ QUANDO NÃO É O SITE QUE APARECE ─────────────────
+         O funil desta página termina no WhatsApp, e é lá que o link dela vai
+         ser colado. Sem estas linhas, o que chega no aplicativo é uma URL crua:
+         sem título, sem frase, sem nada que explique o que é. A primeira
+         impressão da Doxa, na maioria dos casos, vai ser esta caixinha — e não
+         a primeira dobra que o resto do repositório passou semanas afinando.
+
+         O título é a promessa do topo da página, palavra por palavra. Repetida
+         aqui, ela é a mesma afirmação em outro lugar; reescrita, seriam duas
+         promessas. ATENÇÃO: se `GARANTIA` mudar em `comparacao/config.ts`, esta
+         linha muda no mesmo commit. -->
+    <title>Doxa — Um milhão de views. Ou seu dinheiro de volta.</title>
+    <meta
+      name="description"
+      content="Uma foto e um áudio viram sessenta conteúdos em noventa dias. Um milhão de views somadas, ou seu dinheiro de volta."
+    />
+    <meta name="theme-color" content="#0B0B0B" />
+
+    <!-- PROVISÓRIO: a inicial na tipografia da página. Trocar é substituir o
+         arquivo — ver o comentário dentro dele. -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Doxa" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Um milhão de views. Ou seu dinheiro de volta." />
+    <meta
+      property="og:description"
+      content="Uma foto e um áudio viram sessenta conteúdos em noventa dias."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- A IMAGEM DA PRÉVIA, e o endereço dela. Estas linhas estiveram
+         comentadas por dois pendentes, e os dois caíram.
+
+         O arquivo existe: `public/og.png`, 1200 por 630, PNG. Ele NÃO foi
+         desenhado à mão — sai de `scripts/og-imagem.mjs` (`pnpm og:imagem`),
+         que monta a imagem com a wordmark e as duas frases abaixo, palavra por
+         palavra. Mexeu no `og:title` ou na `og:description` daqui, rode o
+         script no mesmo commit: a imagem carrega uma CÓPIA das duas, e cópia é
+         a única coisa neste `<head>` que não avisa quando envelhece.
+
+         PNG e não AVIF/WebP: boa parte dos leitores de link não decodifica os
+         dois, e o cartão sairia com a moldura vazia.
+
+         As URLs são ABSOLUTAS, e não é preciosismo: `og:image` relativa não é
+         resolvida por leitor de link nenhum. O domínio é `doxaviral.com` —
+         *viral*, com L. Existe um `doxavira.com` sem L que nunca apontou para
+         cá e responde 200 para quem confere errado (ver o CLAUDE.md).
+
+         `og:image:width` / `height` deixam o leitor reservar a caixa antes de a
+         imagem chegar, e é o que evita o cartão pulando de tamanho na conversa. -->
+    <meta property="og:url" content="https://www.doxaviral.com/" />
+    <meta property="og:image" content="https://www.doxaviral.com/og.png" />
+    <meta
+      property="og:image:alt"
+      content="Doxa — um milhão de views. Ou seu dinheiro de volta."
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image" content="https://www.doxaviral.com/og.png" />
+
+    <!-- A forma canônica da home: com `www`, https, barra final única. Ela diz
+         ao buscador qual endereço vale quando o mesmo conteúdo chega por
+         `?utm_source=…`, por `doxaviral.com` sem www ou por http — sem ela, são
+         quatro URLs disputando a mesma posição. As páginas de `/solucoes`,
+         `/guias` e companhia emitem a delas em `src/seo/head.ts`. -->
+    <link rel="canonical" href="https://www.doxaviral.com/" />
+
+    <!-- ─── QUEM É A DOXA, PARA QUEM LÊ MÁQUINA ─────────────────────────────
+         A Organização e o site, declarados UMA VEZ e só aqui: a landing é a
+         raiz do domínio, e a entidade se afirma na raiz. As páginas de conteúdo
+         não repetem estes dois nós — elas apontam para eles por dentro
+         (`WebPage.isPartOf`, `Article.publisher`, em `src/seo/schema.ts`). A
+         mesma entidade afirmada em trinta páginas não fica trinta vezes mais
+         forte; fica trinta vezes mais fácil de divergir.
+
+         ATENÇÃO — ESTE BLOCO É CÓPIA. O original são as funções `organization()`
+         e `webSite()` de `src/seo/schema.ts`, e `schema.test.ts` COMPARA os dois:
+         mexeu aqui sem mexer lá (ou o contrário), o teste reprova. É de
+         propósito — este arquivo é HTML estático e não consegue importar TS.
+
+         Sem `sameAs`: ele lista os perfis oficiais da entidade, e não há um
+         único link de rede social no repositório. Sem `SearchAction`: ele
+         promete uma busca interna que este site não tem. Schema só afirma o que
+         a página sustenta (§46). -->
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@graph":[
+        {"@type":"Organization","name":"Doxa","url":"https://www.doxaviral.com/","logo":{"@type":"ImageObject","url":"https://www.doxaviral.com/og.png","width":1200,"height":630}},
+        {"@type":"WebSite","name":"Doxa","url":"https://www.doxaviral.com/","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"Doxa","url":"https://www.doxaviral.com/"}}
+      ]}
+    </script>
+    <!-- As duas fontes que a primeira dobra desenha: a serifada do título e a
+         sans do corpo. Declaradas aqui porque um `@font-face` dentro do CSS só
+         é descoberto depois de o CSS baixar e o navegador achar o texto que
+         precisa dele — com o preload elas viajam junto com o CSS, e não depois.
+         Só estas duas: precarregar as seis faria as outras quatro competirem
+         por banda com o que está na tela. `crossorigin` é obrigatório mesmo
+         sendo mesma origem, senão o navegador baixa o arquivo duas vezes. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin
+      href="/fonts/InstrumentSerif-400-normal-latin.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin
+      href="/fonts/Almarai-400-normal-latin.woff2" />
+
+    <!-- A foto do primeiro case do hero: é ela que o navegador mede como maior
+         elemento da dobra, e sem isto ele só a descobre depois de baixar,
+         parsear e executar o JS que a monta.
+
+         O `imagesrcset` tem de repetir o `srcSet` do `ClientPhoto` LETRA POR
+         LETRA. Um preload que não bate com o que o componente pede não acelera
+         nada: o navegador busca o arquivo daqui, o React monta a imagem
+         pedindo outro, e o telefone baixa OS DOIS — o preload deixa de ser
+         adiantamento e vira peso extra em cima do LCP que ele existe para
+         proteger. Mexeu num, mexe no outro; ver `midSrc` em `MediaFrame`. -->
+    <link rel="preload" as="image" type="image/avif"
+      imagesrcset="/media/magalu-foto-480.avif 480w, /media/magalu-foto.avif 888w"
+      imagesizes="(min-width: 768px) 21vw, 150px"
+      href="/media/magalu-foto.avif"
+      fetchpriority="high" />
+
+    <!-- ─── A MARCA DA ABERTURA, PEDIDA JUNTO COM O HTML ─────────────────────
+         Na primeira visita, a home abre com a marca se revelando a partir do X
+         (`src/components/abertura/`), e em tela 2x ou mais ela usa o PNG de
+         657 px. Pedido só quando o JavaScript monta a cena, ele entrava na fila
+         atrás das seções `lazy` e, MEDIDO numa rede lenta, chegava um segundo
+         depois da hora da revelação. Pedido daqui, viaja junto com o pacote.
+
+         As portas são as baratas de `abertura/regras.ts` — só a home, sem link
+         profundo, sem `?comunicado`, aba visível, sem menos movimento, sem a
+         marca da sessão (a não ser com `?abertura`), sem rede apertada — e só
+         a partir de 1,5x: em 1x a abertura usa o AVIF que o cabeçalho já
+         baixa. Isto é
+         uma DICA de download, não uma decisão: errar aqui custa um pedido a
+         mais ou a menos, e quem decide se a cena toca é o JavaScript. O
+         endereço é `URL_DA_MARCA_2X` (`abertura/config.ts`); mexeu lá, mexe
+         aqui.
+
+         O preço, MEDIDO na mesma rede lenta em tela 2x: são 13,5 kB que
+         dividem a banda com o pacote e a foto, e os dois terminam ~70 ms mais
+         tarde por causa deles — só na primeira visita da aba, e só onde a cena
+         vai tocar. Prioridade normal (a de imagem): `high` não mudou nada na
+         medição, e não há por que pedir mais do que isso. -->
+    <script>
+      (function () {
+        try {
+          var l = window.location;
+          var busca = l.search.slice(1);
+          var forcada = /(^|&)abertura(=|&|$)/.test(busca);
+          var rede = navigator.connection;
+          // O `main.tsx` só mantém `#forms`/`#faq` numa navegação NOVA
+          // (`fragmento.ts`); no reload ele apaga, e aí a cena pode tocar.
+          var nav = performance.getEntriesByType('navigation')[0];
+          var tipo = nav && nav.type;
+          var fragmentoVale = typeof tipo === 'string' && tipo !== 'reload' && tipo !== 'back_forward';
+          if (l.pathname.replace(/\/+$/, '') !== '') return;
+          if (fragmentoVale && (l.hash === '#forms' || l.hash === '#faq')) return;
+          if (/(^|&)comunicado(=|&|$)/.test(busca)) return;
+          if (document.visibilityState !== 'visible') return;
+          // A mesma régua do `srcSet` da cena (`1x`/`2x`): o navegador troca de
+          // arquivo a partir de ~1,4x; abaixo de 1,5 ele fica no AVIF.
+          if (window.devicePixelRatio < 1.5) return;
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+          if (!forcada && window.sessionStorage.getItem('doxa:abertura') === '1') return;
+          if (!forcada && rede && (rede.saveData || /^(slow-2g|2g|3g)$/.test(rede.effectiveType))) return;
+          var dica = document.createElement('link');
+          dica.rel = 'preload';
+          dica.as = 'image';
+          dica.href = '/brand/doxa-wordmark-white.png';
+          document.head.appendChild(dica);
+        } catch (e) {
+          // Sem armazenamento ou sem `matchMedia`: sem dica. A cena se vira.
+        }
+      })();
+    </script>
+
+    <!-- A MEDIÇÃO (GA4). O texto deste script é `SCRIPT_DO_GA4`, de
+         `src/medicao.ts`, LETRA POR LETRA — `medicao.test.ts` compara os dois,
+         como `schema.test.ts` faz com o JSON-LD acima. Mexeu lá, cole aqui.
+         Ele não mede `/leads`, `/admin`, `/manual-doxa` nem `/conversor`
+         (servidas por este mesmo arquivo) e baixa o `gtag.js` sem bloquear o
+         desenho: a dobra não espera a medição. -->
+    <script>(function(){var p=window.location.pathname;if(/^\/(leads|admin|manual-doxa|conversor)(\/|$)/.test(p))return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-PFP4JS8F7L';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments);};window.gtag('js',new Date());window.gtag('config','G-PFP4JS8F7L');})();</script>
+    <script type="module" crossorigin src="/assets/index-xxI1H7bz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLGSw2pA.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9979d326755748548b31058b4b18583e","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

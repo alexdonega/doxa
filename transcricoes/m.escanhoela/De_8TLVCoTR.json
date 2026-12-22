@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/De_8TLVCoTR.mp4",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 5.32,
+      "text": "Oi, hoje irei apresentar para vocês uma casa aqui no Alphaville 9Splanada."
+    },
+    {
+      "start": 5.32,
+      "end": 10.28,
+      "text": "Ela vai ser entregue toda mobiliada e com modulados."
+    },
+    {
+      "start": 10.28,
+      "end": 13.2,
+      "text": "E ela tem dois diferenciais aqui."
+    },
+    {
+      "start": 13.2,
+      "end": 18.76,
+      "text": "O que seria essa suíte aqui embaixo, bem ampla,"
+    },
+    {
+      "start": 18.76,
+      "end": 25.88,
+      "text": "e nós temos esse elevador que eu quero que vocês me acompanhem aqui para vocês verem."
+    },
+    {
+      "start": 25.88,
+      "end": 31.06,
+      "text": "Estou saindo aqui na parte superior da casa,"
+    },
+    {
+      "start": 31.06,
+      "end": 37.82,
+      "text": "que ela tem quatro suítes, uma na piso inferior e três aqui em cima com close-up."
+    },
+    {
+      "start": 37.82,
+      "end": 46.26,
+      "text": "E olha que maravilha esse espaço todinho aqui de lazer com essa piscina super ampla,"
+    },
+    {
+      "start": 46.26,
+      "end": 53.38,
+      "text": "o banheiro que atende a piscina. Com o diferencial aqui desse fire pit que nos dias de frio,"
+    },
+    {
+      "start": 53.38,
+      "end": 59.66,
+      "text": "você pode curtir com sua família, assar um marshmallow, que delícia, né?"
+    },
+    {
+      "start": 59.78,
+      "end": 65.5,
+      "text": "E vou mostrar para vocês ali a parte que tem a churrasqueira,"
+    },
+    {
+      "start": 65.5,
+      "end": 73.02,
+      "text": "todo integrado ali com a fala e fora privacidade que você tem nessa casa."
+    },
+    {
+      "start": 73.02,
+      "end": 81.06,
+      "text": "Aqui nós temos a lavanderia e uma dispensa totalmente integrado com essa facilidade."
+    },
+    {
+      "start": 81.06,
+      "end": 83.5,
+      "text": "Se você gostou, entre em contato."
+    }
+  ]
+}

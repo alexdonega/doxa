@@ -1,0 +1,108 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Dd14wcXv7ZH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.28,
+      "text": "Olha, Marcio, eu diria que o seguinte, se todo mundo pudesse fazer faculdade direito, eu diria faça."
+    },
+    {
+      "start": 4.28,
+      "end": 8.72,
+      "text": "Qualquer área que você vá atuar, você como arquiteto, eu como empresário,"
+    },
+    {
+      "start": 8.72,
+      "end": 11.88,
+      "text": "porque hoje eu me considero muito mais empresário do que uma advogada,"
+    },
+    {
+      "start": 11.88,
+      "end": 16.52,
+      "text": "embora eu faça e eu exerça direito todos os dias na minha atividade, como você bem falou."
+    },
+    {
+      "start": 16.52,
+      "end": 19.36,
+      "text": "Mas eu acho que a faculdade direito é uma faculdade que ela é necessária"
+    },
+    {
+      "start": 19.36,
+      "end": 22.56,
+      "text": "para toda pessoa que empreende, principalmente no país, como o nosso."
+    },
+    {
+      "start": 22.56,
+      "end": 26.72,
+      "text": "E acima de tudo o que eu percebi em você, e agora nessa situação mais próxima,"
+    },
+    {
+      "start": 26.72,
+      "end": 29.16,
+      "text": "que a gente tá lidando profissionalmente um com o outro,"
+    },
+    {
+      "start": 29.16,
+      "end": 33.64,
+      "text": "agora eu como consumidor e não neste momento eu como fornecedor de serviço,"
+    },
+    {
+      "start": 33.64,
+      "end": 36.68,
+      "text": "o que eu acho que diferencia a gente sempre no mercado é paixão."
+    },
+    {
+      "start": 36.68,
+      "end": 39.48,
+      "text": "Eu sou apaixonada por aquilo que eu faço."
+    },
+    {
+      "start": 39.48,
+      "end": 41.84,
+      "text": "Eu sou apaixonado pelo mercado imobiliário,"
+    },
+    {
+      "start": 41.84,
+      "end": 43.88,
+      "text": "sou apaixonado pelo direito imobiliário."
+    },
+    {
+      "start": 43.88,
+      "end": 46.84,
+      "text": "Então sim, com toda certeza do mundo,"
+    },
+    {
+      "start": 46.84,
+      "end": 51.04,
+      "text": "eu tento dar para o meu cliente a maior excelência no trabalho que eu exerço."
+    },
+    {
+      "start": 51.04,
+      "end": 54.52,
+      "text": "E algumas coisas, infelizmente talvez seja um erro, eu não conseguia abrir mão."
+    },
+    {
+      "start": 54.52,
+      "end": 56.48,
+      "text": "Eu continuo sim na operação,"
+    },
+    {
+      "start": 56.52,
+      "end": 59.56,
+      "text": "eu continuo lá vendo a documentação imobiliária,"
+    },
+    {
+      "start": 59.56,
+      "end": 63.16,
+      "text": "então um cadastro imobiliário que não é um sígrafiança ou uma garantidora,"
+    },
+    {
+      "start": 63.16,
+      "end": 64.6,
+      "text": "ele passa pelas minhas mãos."
+    }
+  ]
+}

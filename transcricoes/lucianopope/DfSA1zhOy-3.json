@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfSA1zhOy-3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Home Office não é o problema. Não enxergar é. Todo dono acha que o estrago do trabalho remoto é o funcionário em casa."
+    },
+    {
+      "start": 7.0,
+      "end": 13.78,
+      "text": "Errado. O estrago é você pagando 8 horas sem ver uma tela, sem saber em qual setor sobra a gente, em qual falta,"
+    },
+    {
+      "start": 13.78,
+      "end": 19.0,
+      "text": "quem carrega a equipe e quem só aparece na reunião. O problema nunca foi o lugar, foi a cegueira."
+    },
+    {
+      "start": 19.0,
+      "end": 25.6,
+      "text": "Quem acha que vai voltar tudo para o escritório e resolver, vai descobrir que o funcionário em produtivo também existe presencialmente."
+    }
+  ]
+}

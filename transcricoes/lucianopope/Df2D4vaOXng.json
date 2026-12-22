@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Df2D4vaOXng.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.86,
+      "text": "Neymar troca de chuteira e ganha 25 milhões de euros por ano."
+    },
+    {
+      "start": 4.86,
+      "end": 10.38,
+      "text": "A Puma assinou esse contrato em 2020 porque mede exatamente o retorno de cada centavo"
+    },
+    {
+      "start": 10.38,
+      "end": 11.46,
+      "text": "investido neve."
+    },
+    {
+      "start": 11.46,
+      "end": 14.18,
+      "text": "Mais que Cristiano Ronaldo, mais que Messi."
+    },
+    {
+      "start": 14.18,
+      "end": 18.66,
+      "text": "Enquanto isso, você assina a folha de pagamento todo mês sem medir nada."
+    },
+    {
+      "start": 18.66,
+      "end": 22.36,
+      "text": "Não sabe quem produz, não sabe quem enrola, não sabe quanto perde."
+    },
+    {
+      "start": 22.36,
+      "end": 24.18,
+      "text": "Multinacional mede tudo."
+    },
+    {
+      "start": 24.18,
+      "end": 28.08,
+      "text": "O empresário brasileiro assina no escuro e chama isso de confiança."
+    }
+  ]
+}

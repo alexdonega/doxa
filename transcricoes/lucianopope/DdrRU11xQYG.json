@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdrRU11xQYG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.88,
+      "text": "Agora imagina-se cada colaborador da sua equipe receber-se todos os dias um direcionamento"
+    },
+    {
+      "start": 4.88,
+      "end": 8.56,
+      "text": "claro de como pode melhorar a sua própria produtividade."
+    },
+    {
+      "start": 8.56,
+      "end": 10.64,
+      "text": "É isso que o Times-Money faz."
+    },
+    {
+      "start": 10.64,
+      "end": 14.88,
+      "text": "Com base na performance do dia anterior, a inteligência artificial já era automaticamente"
+    },
+    {
+      "start": 14.88,
+      "end": 18.72,
+      "text": "um relatório mostrando pontos de atenção e oportunidade de melhoria."
+    },
+    {
+      "start": 18.72,
+      "end": 22.72,
+      "text": "E o mais interessante é que esse relatório não precisa ficar só com o gesto, você"
+    },
+    {
+      "start": 22.72,
+      "end": 27.16,
+      "text": "pode compartilhar com toda a equipe, com o próprio colaborador."
+    },
+    {
+      "start": 27.16,
+      "end": 31.68,
+      "text": "Então assim ele consegue entender melhor sua rotina, identificar onde está perdendo produtividade"
+    },
+    {
+      "start": 31.68,
+      "end": 34.12,
+      "text": "e acompanhar a própria evolução ao longo do tempo."
+    },
+    {
+      "start": 34.12,
+      "end": 39.04,
+      "text": "É praticamente como ter um mentor de produtividade acompanhando cada pessoa da sua equipe todos"
+    },
+    {
+      "start": 39.04,
+      "end": 40.04,
+      "text": "os dias."
+    },
+    {
+      "start": 40.04,
+      "end": 45.36,
+      "text": "Porque produtividade não precisa ser apenas cobrada, ela precisa e pode ser acompanhada,"
+    },
+    {
+      "start": 45.36,
+      "end": 47.24,
+      "text": "desenvolvida e melhorada."
+    },
+    {
+      "start": 47.24,
+      "end": 51.76,
+      "text": "Times-Money transformando dados em evolução para toda a sua equipe."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Dd9Ep6duW_i.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "Monitorar funcionário não é falta de confiança, é gestão. A conta é simples."
+    },
+    {
+      "start": 3.24,
+      "end": 6.48,
+      "text": "Você contratou para trabalhar 8 horas, são para fingir que trabalha 8 horas."
+    },
+    {
+      "start": 6.48,
+      "end": 10.64,
+      "text": "O bosswear mostra em reais quanto você perdeu pagando ocioso, mostra em qual setor sobra"
+    },
+    {
+      "start": 10.64,
+      "end": 13.68,
+      "text": "a gente e em qual falta. Isso não é vigilância, é parar de decidir no escuro."
+    },
+    {
+      "start": 13.68,
+      "end": 16.88,
+      "text": "Quem acha ruim em medir produtividade do time é quem nunca pagou folha de pagamento."
+    }
+  ]
+}

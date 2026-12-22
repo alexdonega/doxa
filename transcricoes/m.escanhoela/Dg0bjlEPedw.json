@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/Dg0bjlEPedw.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.04,
+      "text": "A Planeta ela veio, começou em 1998, lá em Alphenas, ao Seou, no Cargo do Marais."
+    },
+    {
+      "start": 5.04,
+      "end": 9.32,
+      "text": "Ficou por lá por volta de uns quatro anos, em 2002, ele enxergou aqui em Sorocaba,"
+    },
+    {
+      "start": 9.32,
+      "end": 11.48,
+      "text": "uma cidade com grande potencial de crescimento."
+    },
+    {
+      "start": 11.48,
+      "end": 15.96,
+      "text": "Em 2002, começou aquela construtora pudesta, né? Construindo prédios,"
+    },
+    {
+      "start": 15.96,
+      "end": 19.12,
+      "text": "qualidade, mais aqueles prédios mais cintos, de quatro andares, né?"
+    },
+    {
+      "start": 19.12,
+      "end": 20.72,
+      "text": "E aí, a empresa foi crescendo."
+    },
+    {
+      "start": 20.72,
+      "end": 22.4,
+      "text": "E hoje é o que a Planeta é."
+    },
+    {
+      "start": 22.4,
+      "end": 27.08,
+      "text": "É uma história bonita, um case de sucesso. Realmente é um case de sucesso."
+    }
+  ]
+}

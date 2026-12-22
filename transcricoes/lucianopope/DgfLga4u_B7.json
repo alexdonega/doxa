@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgfLga4u_B7.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.14,
+      "text": "Seu funcionário mais caro não é o que ganha mais."
+    },
+    {
+      "start": 3.14,
+      "end": 7.18,
+      "text": "É o que você acha que trabalha 8 horas e trabalha 2."
+    },
+    {
+      "start": 7.18,
+      "end": 12.74,
+      "text": "Você paga salário cheio, encargos, vale, plano e recebe 1 quarto do tempo."
+    },
+    {
+      "start": 12.74,
+      "end": 18.0,
+      "text": "O resto é rede social, conversa paralela, tela aberta sem nada acontecendo."
+    },
+    {
+      "start": 18.0,
+      "end": 21.42,
+      "text": "Sem relatório, você nunca vai saber qual é qual."
+    },
+    {
+      "start": 21.42,
+      "end": 24.9,
+      "text": "Gestor que decide no axismo acha que está sendo bonzinho."
+    },
+    {
+      "start": 24.9,
+      "end": 29.1,
+      "text": "Na verdade, está sendo roubado todo mês e assinando cheques sorrindo."
+    }
+  ]
+}

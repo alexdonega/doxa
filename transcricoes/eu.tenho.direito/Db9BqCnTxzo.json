@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/Db9BqCnTxzo.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "A conta de luz triplicou do dia pra noite?"
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "Não paga."
+    },
+    {
+      "start": 3.8,
+      "end": 8.14,
+      "text": "Toda vez que a concessionária acusa alguém de gato, ela precisa provar na justiça que"
+    },
+    {
+      "start": 8.14,
+      "end": 9.56,
+      "text": "você desviou energia."
+    },
+    {
+      "start": 9.56,
+      "end": 12.28,
+      "text": "E olha, na prática ela quase nunca consegue."
+    },
+    {
+      "start": 12.28,
+      "end": 16.36,
+      "text": "O laudo é feito por ela mesma, sem perito independente, sem você presente."
+    },
+    {
+      "start": 16.36,
+      "end": 17.76,
+      "text": "Isso não vale como prova."
+    },
+    {
+      "start": 17.76,
+      "end": 21.84,
+      "text": "Quem paga essa multa caladinho, tá literalmente financiando o erro da empresa."
+    },
+    {
+      "start": 21.84,
+      "end": 25.84,
+      "text": "Contesta, dez em cada dez casos que chegam no meu escritório, o cliente ganha."
+    }
+  ]
+}

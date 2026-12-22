@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DfX85OoCMMw.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.22,
+      "text": "Amigos, deu intervalo agora nas palestras e eu vim aqui conhecer a feira e parei aqui no"
+    },
+    {
+      "start": 4.22,
+      "end": 5.92,
+      "text": "stand da Times Money."
+    },
+    {
+      "start": 5.92,
+      "end": 9.46,
+      "text": "Estou aqui com o Oceano, ele vai nos explicar como funciona o software deles."
+    },
+    {
+      "start": 9.46,
+      "end": 14.08,
+      "text": "Times Money é o primeiro software de produtividade do Brasil que grava a tela do seu time e"
+    },
+    {
+      "start": 14.08,
+      "end": 19.28,
+      "text": "pega tudo que eles digitam e falam, entrega para um IA e essa IA no final do dia trabalha"
+    },
+    {
+      "start": 19.28,
+      "end": 23.92,
+      "text": "como um personal trainer de produtividade, como um coito de produtividade, dando insights,"
+    },
+    {
+      "start": 23.92,
+      "end": 28.04,
+      "text": "recomendações de como aquele profissional pode ser melhor, como ele pode produzir"
+    },
+    {
+      "start": 28.04,
+      "end": 30.84,
+      "text": "mais das mesmas oito horas de trabalho por dia."
+    },
+    {
+      "start": 30.84,
+      "end": 35.0,
+      "text": "Se você está aqui na feira, não deixe de vim aqui e assiste o demonstração do Times Money."
+    },
+    {
+      "start": 35.0,
+      "end": 38.04,
+      "text": "Maravilha, Lucia, muito obrigada e vem para cá."
+    },
+    {
+      "start": 38.04,
+      "end": 40.28,
+      "text": "Ainda temos hoje e amanhã de eventos."
+    },
+    {
+      "start": 40.28,
+      "end": 41.28,
+      "text": "Exatamente."
+    },
+    {
+      "start": 41.28,
+      "end": 42.28,
+      "text": "Corre para cá."
+    },
+    {
+      "start": 42.28,
+      "end": 42.3,
+      "text": "Valeu."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Det6odoOLwY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Home Office não matou produtividade, matou sua capacidade de enxergar ela."
+    },
+    {
+      "start": 3.4,
+      "end": 6.72,
+      "text": "A Michael Page ouviu 97 líderes em março de 2025."
+    },
+    {
+      "start": 6.72,
+      "end": 9.76,
+      "text": "Quase metade dos profissionais se considera mais produtivo em casa."
+    },
+    {
+      "start": 9.76,
+      "end": 11.44,
+      "text": "O problema nunca foi onde o time trabalha."
+    },
+    {
+      "start": 11.44,
+      "end": 12.48,
+      "text": "É que o dono perdeu o olho."
+    },
+    {
+      "start": 12.48,
+      "end": 13.96,
+      "text": "Antes você andava pela sala e via."
+    },
+    {
+      "start": 13.96,
+      "end": 15.8,
+      "text": "Agora a sina folha olhando para uma tela preta."
+    },
+    {
+      "start": 15.8,
+      "end": 18.32,
+      "text": "Quem acha que o problema é o Home Office está brigando com a parede errada."
+    }
+  ]
+}

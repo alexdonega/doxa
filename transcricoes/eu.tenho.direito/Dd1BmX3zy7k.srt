@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,240
+O banco está ligando para cobrar uma dívida antiga, cuidado antes de negociar.
+
+2
+00:00:04,360 --> 00:00:09,800
+O STJ decidiu que dívida prescrita não pode ser cobrada na justiça, nem fora dela, mas
+
+3
+00:00:09,800 --> 00:00:13,020
+nem toda dívida prescreve automaticamente em 5 anos.
+
+4
+00:00:13,240 --> 00:00:18,020
+É preciso analisar o contrato, o vencimento e eventual interrupção do prazo.
+
+5
+00:00:18,220 --> 00:00:23,240
+Se houver ameaças, constrangimento ou ligações insistentes, guarde as mensagens e grave
+
+6
+00:00:23,240 --> 00:00:23,860
+as chamadas.
+
+7
+00:00:24,100 --> 00:00:26,480
+A cobrança abusiva pode gerar indenização.

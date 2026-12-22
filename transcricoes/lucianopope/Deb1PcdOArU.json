@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/Deb1PcdOArU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Você acha que seu funcionário trabalha 8 horas por dia?"
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "Ele trabalha 2."
+    },
+    {
+      "start": 3.4,
+      "end": 5.28,
+      "text": "A tecnologia que mostra isso já existe."
+    },
+    {
+      "start": 5.28,
+      "end": 6.44,
+      "text": "E tem nome, Bossware."
+    },
+    {
+      "start": 6.44,
+      "end": 10.24,
+      "text": "Ela grava a tela, registra o que o time digita e entrega um relatório para o dono com uma"
+    },
+    {
+      "start": 10.24,
+      "end": 12.24,
+      "text": "análise feita por inteligência artificial."
+    },
+    {
+      "start": 12.24,
+      "end": 16.08,
+      "text": "Mostra quem produz, quem enrola, em qual setor sobra a gente e em qual está faltando."
+    },
+    {
+      "start": 16.08,
+      "end": 18.72,
+      "text": "E mostra em reais quanto você pagou por hora que ninguém trabalhou."
+    },
+    {
+      "start": 18.72,
+      "end": 21.24,
+      "text": "Decidir no achismo é escolher perder dinheiro todo mês."
+    }
+  ]
+}

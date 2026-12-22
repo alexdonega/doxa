@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DgdPVkdO9To.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.74,
+      "text": "Em novembro de 2026, o Porto de Santos ficou sem internet e sem telefone depois de um"
+    },
+    {
+      "start": 5.74,
+      "end": 7.24,
+      "text": "ataque hacker."
+    },
+    {
+      "start": 7.24,
+      "end": 11.16,
+      "text": "Uma semana depois, a rede interna ainda voltava devagar."
+    },
+    {
+      "start": 11.16,
+      "end": 13.16,
+      "text": "Agora pensa na sua contabilidade."
+    },
+    {
+      "start": 13.16,
+      "end": 19.32,
+      "text": "Folha travada, cliente ligando, equipe parada ganhando pra ficar de olho numa tela preta."
+    },
+    {
+      "start": 19.32,
+      "end": 23.84,
+      "text": "Dono que nunca calculou quanto vale uma hora parada paga bem caro."
+    },
+    {
+      "start": 23.84,
+      "end": 24.84,
+      "text": "E você?"
+    },
+    {
+      "start": 24.84,
+      "end": 26.04,
+      "text": "Tem segurança pra evitar isso?"
+    }
+  ]
+}

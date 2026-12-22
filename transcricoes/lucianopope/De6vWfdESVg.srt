@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,700
+Elon Musk sabe o que cada engenheiro da Tesla fez ontem.
+
+2
+00:00:02,700 --> 00:00:03,200
+E você?
+
+3
+00:00:03,200 --> 00:00:07,480
+Ele mandou e-mail às 3 da manhã cobrando entregas da semana inteira, funcionário por funcionário.
+
+4
+00:00:07,480 --> 00:00:09,640
+Quem travou foi demitido em 24 horas.
+
+5
+00:00:09,640 --> 00:00:11,320
+Musk não adivinha a produtividade.
+
+6
+00:00:11,320 --> 00:00:11,820
+Ele mede.
+
+7
+00:00:11,820 --> 00:00:14,720
+Enquanto isso, tem dono de empresa aqui pagando 8 horas de salário
+
+8
+00:00:14,720 --> 00:00:17,080
+e recebendo 2 horas de trabalho sem nem desconfiar.
+
+9
+00:00:17,080 --> 00:00:18,420
+Musk gerencia com dados.
+
+10
+00:00:18,420 --> 00:00:20,920
+A maioria dos gestores brasileiros ainda gerencia no axismo.
