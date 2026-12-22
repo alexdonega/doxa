@@ -16,7 +16,8 @@ rea={j.stem:read(j,{}) or {} for j in sorted((ROOT/'dados/rea').glob('*.json'))}
 padroes=read(ROOT/'dados/padroes.json',{}) or {}
 rea_meta=dict(ferramenta=(next((v.get('rea',{}).get('ferramenta') for v in rea.values() if v.get('rea')),None)),commit='80deb2b',destilados=len(rea),com_jev=sum(1 for v in rea.values() if v.get('status')=='completo'),
     planos=sum(len(v.get('planos') or []) for v in rea.values()),estado=read(ROOT/'dados/rea_estado.json',{}) or {},jev_uso=read(ROOT/'dados/jev_uso.json',{}) or {},calibracao=read(ROOT/'dados/jev_calibracao.json',{}) or {},qa_visual=read(ROOT/'dados/jev_qa_visual.json',{}) or {},
-    erros_lote=[c for c,v in (read(ROOT/'dados/rea_estado.json',{}) or {}).items() if v.get('status')=='erro'])
+    erros_lote=[c for c,v in (read(ROOT/'dados/rea_estado.json',{}) or {}).items() if v.get('status')=='erro']),
+    controles=sum(1 for j in (ROOT/'dados/metadados').glob('*/*.json') if (read(j,{}) or {}).get('controle') and (read(j,{}) or {}).get('status')=='baixado')
 profiles=browser['perfis'];start='2026-09-20';end='2026-12-18'
 rows=[]
 def tags(hook,caption):
