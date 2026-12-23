@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgLBnU-BEDf.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.74,
+      "text": "Miami não tem inverno, tem a melhor primavera do mundo."
+    },
+    {
+      "start": 3.74,
+      "end": 7.3,
+      "text": "Brasileiro vê dezembro em Miami e imagina casaco."
+    },
+    {
+      "start": 7.3,
+      "end": 10.3,
+      "text": "Na realidade, são 25º de máxima média,"
+    },
+    {
+      "start": 10.3,
+      "end": 12.84,
+      "text": "sol o dia inteiro e quase não chove."
+    },
+    {
+      "start": 12.84,
+      "end": 16.6,
+      "text": "É mais seco e mais ameno que qualquer capital brasileiro em dezembro."
+    },
+    {
+      "start": 16.6,
+      "end": 19.9,
+      "text": "Quem acha que precisa de agasalho para passar o fim de ano em Miami"
+    },
+    {
+      "start": 19.9,
+      "end": 21.7,
+      "text": "nunca olhou o clima de verdade."
+    }
+  ]
+}

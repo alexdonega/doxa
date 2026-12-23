@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgpmLRbP7tD.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.68,
+      "text": "Todo mundo acha que inverno é temporada baixa."
+    },
+    {
+      "start": 2.68,
+      "end": 6.44,
+      "text": "Em Miami, inverno é quando o metro quadrado trabalha mais."
+    },
+    {
+      "start": 6.44,
+      "end": 10.72,
+      "text": "A temperatura média fica em 21 graus Celsius entre dezembro e fevereiro."
+    },
+    {
+      "start": 10.72,
+      "end": 14.88,
+      "text": "E é exatamente aí que o Art Basel traz mais de 80 mil pessoas,"
+    },
+    {
+      "start": 14.88,
+      "end": 16.68,
+      "text": "o Boat Show passa de 100 mil"
+    },
+    {
+      "start": 16.68,
+      "end": 21.48,
+      "text": "e o South Beach Wine & Food concentra mais de 105 eventos em 4 dias."
+    },
+    {
+      "start": 21.48,
+      "end": 26.4,
+      "text": "No inverno, Miami vira o palco mundial de arte, gastronomia e negócios."
+    }
+  ]
+}

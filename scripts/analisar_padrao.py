@@ -167,8 +167,8 @@ def volume(cat):
     """Bootstrap: sorteia 90 vídeos da distribuição empírica de views de cada perfil (catálogo completo) e mede P(soma ≥ 1 M) em três regimes."""
     out={}
     for p,g in cat.groupby('profile'):
-        v=g['views'].values.astype(float);recent=g[g['scope']=='recente'];rv=recent['views'].values.astype(float)
-        m30=recent[recent['date'].fillna('')<'2026-11-18']['views'].values.astype(float)  # publicados há 30 dias ou mais na captura de 18/12/2026
+        v=g['views'].dropna().values.astype(float);recent=g[g['scope']=='recente'];rv=recent['views'].dropna().values.astype(float)
+        m30=recent[recent['date'].fillna('')<'2026-11-18']['views'].dropna().values.astype(float)  # publicados há 30 dias ou mais na captura de 18/12/2026
         def sim(arr,n=90):
             if len(arr)<5:return None
             s=np.array([rng.choice(arr,n).sum() for _ in range(B)]);media=float(arr.mean())
@@ -178,8 +178,8 @@ def volume(cat):
 def taxas(data):
     """Taxa de hit por tema e por tipo de gancho entre os vídeos revisados, as quatro combinações de tema de bolso × gancho de pergunta ou perda, e o tema dentro de cada perfil com hits."""
     def linha(g):
-        v=np.array([x['views'] for x in g],float);h=int((v>=HIT).sum());rec=[x for x in g if x['scope']=='recente'];ds=sorted(x['data'] for x in g if x.get('data'))
-        return dict(n=len(g),hits=h,taxa=round(h/len(g),3),mediana=float(np.median(v)),p90=float(np.percentile(v,90)),n_recente=len(rec),hits_recente=sum(1 for x in rec if x['views']>=HIT),de=ds[0][:7] if ds else None,ate=ds[-1][:7] if ds else None,perfis=dict(collections.Counter(x['profile'] for x in g)))
+        v=np.array([x['views'] for x in g if x.get('views') is not None],float);h=int((v>=HIT).sum());rec=[x for x in g if x['scope']=='recente'];ds=sorted(x['data'] for x in g if x.get('data'))
+        return dict(n=len(g),hits=h,taxa=round(h/len(g),3),mediana=float(np.median(v)) if len(v) else None,p90=float(np.percentile(v,90)) if len(v) else None,n_recente=len(rec),hits_recente=sum(1 for x in rec if (x.get('views') or 0)>=HIT),de=ds[0][:7] if ds else None,ate=ds[-1][:7] if ds else None,perfis=dict(collections.Counter(x['profile'] for x in g)))
     out={}
     for k in ('topic','hook_type'):
         out[k]=[dict(nivel=lv,**linha([x for x in data if x.get(k)==lv])) for lv in sorted({x.get(k) for x in data if x.get(k)})]
@@ -191,7 +191,7 @@ def taxas_catalogo(cat,temas):
     """Taxa de hit por tema no catálogo completo, com o tema lido pelo Jev na legenda publicada. É a versão sem viés de seleção: a coleta original só baixou os históricos com 100 mil+, então uma taxa calculada só com vídeos decompostos sai inflada."""
     tema=lambda c:(temas.get(c) or {}).get('choice') if isinstance(temas.get(c),dict) else None
     def linha(g):
-        v=g['views'].values.astype(float);h=int((v>=HIT).sum());ds=sorted(d[:7] for d in g['date'] if isinstance(d,str))
+        g=g[g['views'].notna()];v=g['views'].values.astype(float);h=int((v>=HIT).sum());ds=sorted(d[:7] for d in g['date'] if isinstance(d,str))
         return dict(n=int(len(g)),hits=h,taxa=round(h/len(g),3),super=int((v>=1e6).sum()),mediana=float(np.median(v)),p90=float(np.percentile(v,90)),de=ds[0] if ds else None,ate=ds[-1] if ds else None,decompostos=int(g['code'].map(lambda c:(ROOT/'dados/rea'/(c+'.json')).is_file()).sum()),perfis=dict(collections.Counter(g['profile'])))
     niveis=sorted({tema(c) for c in cat['code'] if tema(c)})
     por=[dict(nivel=lv,**linha(cat[[tema(c)==lv for c in cat['code']]])) for lv in niveis];por.sort(key=lambda r:(-r['taxa'],-r['n']))
@@ -204,7 +204,7 @@ def regime(cat):
         return 'ate_jun' if d<'2026-07' else d[:7]
     ordem=['ate_jun','2026-07','2026-08','2026-09','2026-10','2026-11','2026-12','sem data'];out={}
     for p,g in cat.groupby('profile'):
-        out[p]=[dict(periodo=per,n=int(len(gg)),hits=int((gg['views']>=HIT).sum()),mediana=float(gg['views'].median()),maximo=int(gg['views'].max())) for per in ordem for gg in [g[[periodo(d)==per for d in g['date']]]] if len(gg)]
+        out[p]=[dict(periodo=per,n=int(len(gg)),hits=int((gg['views']>=HIT).sum()),mediana=(lambda m: float(m) if m==m else None)(gg['views'].median()),maximo=(lambda x: int(x) if x==x else None)(gg['views'].max())) for per in ordem for gg in [g[[periodo(d)==per for d in g['date']]]] if len(gg)]
     return out
 def garantia(cat,temas):
     """Vídeos por trimestre que dariam 90%, 95% e 99% de chance de pelo menos um vídeo de 1 M pela taxa observada: 1 − (1 − p)ⁿ. Com zero casos, mostra o limite superior de 95% do intervalo exato (Clopper–Pearson)."""
@@ -221,6 +221,22 @@ def garantia(cat,temas):
             p=k/n;linha[rot]=dict(p=round(p,4),n90=n_para(p,0.90),n95=n_para(p,0.95),n99=n_para(p,0.99),limite_super95=round(1-0.05**(1/n),4) if k==0 else None)
         out.append(linha)
     return out
+def escore(data):
+    """Dentro do assunto de bolso: quantos dos 8 traços do molde cada Reel tem e a taxa de hit por quantidade, por traço, por perfil e por época. Os traços vêm destilados com limiares redondos (destilar_rea.py), não ajustados ao resultado."""
+    ROT={'curto':'Até 30 s','corte_cedo':'Primeiro corte até 2 s','rosto_grande':'Rosto com 1/4 da altura do quadro ou mais','legenda_amarela':'Legenda amarela','legenda_meio':'Legenda no meio da tela','gancho_pergunta':'Gancho em pergunta ou afirmação chocante','direito_desconhecido':'Gancho revela um direito desconhecido','pede_comentario':'Legenda do post pede comentário'}
+    g=[x for x in data if x['tema_massa'] and x.get('tracos') is not None]
+    for x in g:x['n']=len(x['tracos'])
+    def linha(rs):
+        if not rs:return None
+        v=np.array([x['views'] for x in rs],float);h=int((v>=HIT).sum())
+        return dict(n=len(rs),hits=h,taxa=round(h/len(rs),3),super=int((v>=1e6).sum()),mediana=float(np.median(v)))
+    por=lambda rs:[dict(quantidade=k,**linha([x for x in rs if x['n']==k])) for k in range(9) if any(x['n']==k for x in rs)]
+    sel=lambda ks:[x for x in g if x['n'] in ks]
+    return dict(traços=[ROT[k] for k in ROT],por_quantidade=por(g),por_traço=[dict(traco=k,rotulo=ROT[k],com=linha([x for x in g if k in x['tracos']]),sem=linha([x for x in g if k not in x['tracos']])) for k in ROT],
+        ate_2=linha(sel([0,1,2])),de_3_a_5=linha(sel([3,4,5])),de_6_a_8=linha(sel([6,7,8])),sete_mais=linha(sel([7,8])),oito=linha(sel([8])),
+        por_perfil={p:por([x for x in g if x['profile']==p]) for p in sorted({x['profile'] for x in g})},
+        antes_molde=linha([x for x in sel([5,6,7,8]) if x['scope']!='recente']),antes_fora=linha([x for x in sel([0,1,2,3,4]) if x['scope']!='recente']),
+        janela_molde=linha([x for x in sel([5,6,7,8]) if x['scope']=='recente']),janela_fora=linha([x for x in sel([0,1,2,3,4]) if x['scope']=='recente']))
 def main():
     import pandas as pd
     warnings.filterwarnings('ignore')
@@ -243,7 +259,7 @@ def main():
         n=dict(total=len(data),hits=len(H),regular=len(R),super=sum(1 for x in data if x['views']>=1e6),com_jev=sum(1 for x in data if x.get('status')=='completo'),catalogo=int(len(cat)),mp4=int(cat['mediaPath'].notna().sum()) if 'mediaPath' in cat else None,por_perfil={p:dict(hits=len(by[p][0]),regular=len(by[p][1])) for p in profiles}),
         hits=[dict(code=x['code'],profile=x['profile'],views=x['views'],data=x['data'],duracao=x.get('duracao'),n_planos=x.get('n_planos'),topic=x.get('topic'),hook_type=x.get('hook_type'),gancho_tipo_plano=x.get('gancho_tipo_plano')) for x in sorted(H,key=lambda x:-x['views'])],
         testes=tests,molde=molde(H,R),regras=regras(H,R),taxas=taxas(data),taxas_catalogo=taxas_catalogo(cat,temas),concordancia_tema=conc,regime=regime(cat),garantia=garantia(cat,temas),volume=volume(cat),
-        bolso=dict(n_hits=len(Hb),n_regular=len(Rb),testes=tb,regras=regras(Hb,Rb) if tb else None),
+        bolso=dict(n_hits=len(Hb),n_regular=len(Rb),testes=tb,regras=regras(Hb,Rb) if tb else None),escore=escore(data),
         concentracao=dict(top1=round(float(srt[0]/srt.sum()),3),top3=round(float(srt[:3].sum()/srt.sum()),3),top10=round(float(srt[:10].sum()/srt.sum()),3),top1_codigo=str(cat.loc[cat['views'].idxmax(),'code']),top1_views=float(srt[0])),
         limites=[f'Os hits são quase todos anteriores à janela ({sum(1 for x in H if x["scope"]=="histórico")} de {len(H)}): eles pararam em setembro de 2026 nas quatro contas, então o contraste entre hits e demais mede também época e conta, não só edição.',f'{max(len(by[p][0]) for p in profiles)} dos {len(H)} hits vêm de um único perfil e 2 de um único mês: com poucos hits, efeitos são exploratórios e servem para escolher hipóteses a testar, não para prometer resultado.','Views são contagens públicas acumuladas até 18/12/2026; não mostram retenção, origem orgânica nem alcance de não seguidores.','Rótulo filmado × IA vem da fusão ferramenta + Jev e é incerto em b-roll de estoque (concordância manual 76% em 34 planos).',f'O tema lido na legenda concorda com o tema lido na transcrição em {round(100*conc["acerto"])}% dos casos ({conc["n"]} vídeos comparados): a divisão entre assunto de bolso e demais é confiável, a classe exata menos.'])
     out=sem_nan(out)
@@ -254,11 +270,14 @@ def main():
         for r in out['taxas'][k]:print(k,{a:(round(b,3) if isinstance(b,float) else b) for a,b in r.items() if a!='perfis'})
     for p,v in out['volume'].items():print(p,{k:(v[k] if not isinstance(v[k],dict) else {a:round(b,3) if isinstance(b,float) else b for a,b in v[k].items()}) for k in v})
     print('catálogo por tema (legenda):');[print('  ',r['nivel'],{k:v for k,v in r.items() if k not in ('nivel','perfis')}) for r in out['taxas_catalogo']['tema']]
-    for p,rs in out['taxas_catalogo']['perfil'].items():print('  ',p,[(r['nivel'],r['n'],r['hits'],round(r['mediana'])) for r in rs])
-    print('regime:');[print('  ',p,[(x['periodo'],x['n'],x['hits'],round(x['mediana'])) for x in rs]) for p,rs in out['regime'].items()]
+    for p,rs in out['taxas_catalogo']['perfil'].items():print('  ',p,[(r['nivel'],r['n'],r['hits'],round(r['mediana']) if r['mediana'] is not None else None) for r in rs])
+    print('regime:');[print('  ',p,[(x['periodo'],x['n'],x['hits'],round(x['mediana']) if x['mediana'] is not None else None) for x in rs]) for p,rs in out['regime'].items()]
     print('garantia:');[print('  ',g) for g in out['garantia']]
     print('concordância tema legenda×transcrição',out['concordancia_tema']);print('dentro do tema de bolso:',out['bolso']['n_hits'],'hits ×',out['bolso']['n_regular'],'comuns')
     for t in out['bolso']['testes'][:15]:print(f"  {t['rotulo'][:50]:52s} efeito={t['efeito']:+.2f} IC=[{t['ic'][0]},{t['ic'][1]}] q={t['q']:.3g}")
     if out['bolso']['regras']:print(out['bolso']['regras']['arvore']);print(out['bolso']['regras']['regras'])
     print('concentração',out['concentracao']);print(out['regras']['arvore']);print(out['regras']['regras'])
+    E=out['escore'];print('escore por quantidade:',[(r['quantidade'],r['hits'],r['n'],r['taxa']) for r in E['por_quantidade']])
+    print('  antes: molde 5+ ',E['antes_molde'],'| fora',E['antes_fora']);print('  janela: molde 5+ ',E['janela_molde'],'| fora',E['janela_fora'])
+    for p,rs in E['por_perfil'].items():print('  ',p,[(r['quantidade'],r['hits'],r['n']) for r in rs])
 if __name__=='__main__':main()

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dfz2gHDB5-t.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.08,
+      "text": "Isso ou aquilo? Você que tem interesse em investir no mercado aqui nos Estados Unidos,"
+    },
+    {
+      "start": 7.08,
+      "end": 16.08,
+      "text": "especialmente na cidade de Miami, prefere apartamentos prontos aonde você dá uma entrada talvez menor,"
+    },
+    {
+      "start": 16.08,
+      "end": 23.08,
+      "text": "finance o resto e a partir desse momento você começa a ter lucro de alguel ou você prefere"
+    },
+    {
+      "start": 23.08,
+      "end": 28.72,
+      "text": "lançamentos imobiliários. Esses lançamentos onde você vai dando pequenos pagamentos ao"
+    },
+    {
+      "start": 28.72,
+      "end": 35.32,
+      "text": "longo da construção e depois no final você tem esse financiamento. Agora esse isso ou aquilo é mais"
+    },
+    {
+      "start": 35.32,
+      "end": 43.68,
+      "text": "questionativo ainda. Eu quero saber se você sabe a diferença nos custos, no retorno e na estrutura"
+    },
+    {
+      "start": 43.68,
+      "end": 50.4,
+      "text": "entre fazer um investimento e outro. Me manda uma mensagem aqui embaixo dizendo investimento que"
+    },
+    {
+      "start": 50.4,
+      "end": 51.8,
+      "text": "eu vou entrar em contato com você."
+    }
+  ]
+}

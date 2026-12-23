@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeKTAhiBa_b.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.2,
+      "text": "Miami tem se transformado nos últimos 5 anos e não é reforma de prédio velho não, são regiões inteiras sendo renovadas, com marina, praia artificial, torre residencial, de marca de carro de luxo."
+    },
+    {
+      "start": 11.2,
+      "end": 15.56,
+      "text": "O metro quadrado nesses lugares já subiu muito antes mesmo da obra começar."
+    },
+    {
+      "start": 15.56,
+      "end": 22.6,
+      "text": "Quem entra na planta agora paga menos do que vai custar na entrega. Quem espera o bairro ficar pronto, deixa de lucrar com a valorização máxima."
+    }
+  ]
+}

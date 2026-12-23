@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DfuYjHtt6-i.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "pessoal, estou aqui fazendo um amigo secreto com a galera da loja, mas só tem dois nomes aqui"
+    },
+    {
+      "start": 5.0,
+      "end": 9.0,
+      "text": "Paulo e Vinícius, que são os ceiouso da loja, né?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "aí vamos ver que é a reação da galera"
+    },
+    {
+      "start": 11.0,
+      "end": 16.65,
+      "text": "abre"
+    },
+    {
+      "start": 16.65,
+      "end": 20.08,
+      "text": "creto é?"
+    },
+    {
+      "start": 20.08,
+      "end": 21.08,
+      "text": "não pode"
+    },
+    {
+      "start": 33.22,
+      "end": 34.22,
+      "text": "pode ir não, sai isso"
+    },
+    {
+      "start": 36.22,
+      "end": 40.07,
+      "text": "ai, não pode olhar"
+    },
+    {
+      "start": 40.07,
+      "end": 44.34,
+      "text": "vai"
+    },
+    {
+      "start": 45.34,
+      "end": 52.74,
+      "text": "aca, gostei"
+    },
+    {
+      "start": 52.74,
+      "end": 54.74,
+      "text": "é?"
+    },
+    {
+      "start": 54.74,
+      "end": 59.53,
+      "text": "não pode falar quem é?"
+    },
+    {
+      "start": 59.53,
+      "end": 61.53,
+      "text": "meu deus, de novo"
+    },
+    {
+      "start": 63.53,
+      "end": 69.21,
+      "text": "tá feliz?"
+    },
+    {
+      "start": 69.21,
+      "end": 71.21,
+      "text": "com amor"
+    }
+  ]
+}

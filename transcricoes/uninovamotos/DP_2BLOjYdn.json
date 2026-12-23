@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DP_2BLOjYdn.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.38,
+      "text": "A moto mais potente que tem no Brasil hoje é a Honda CBR 1000, modelo Fireblade."
+    },
+    {
+      "start": 6.38,
+      "end": 11.38,
+      "text": "São mais de 216 cavalos de potência num motor de mil cilindradas."
+    },
+    {
+      "start": 11.38,
+      "end": 14.14,
+      "text": "É praticamente uma moto de corrida com placa."
+    },
+    {
+      "start": 14.14,
+      "end": 24.48,
+      "text": "Logo atrás vem a Ducati Panigale V4S, com cerca de 215 cavalos e a BMW S100RR com mais de 210."
+    },
+    {
+      "start": 24.48,
+      "end": 29.68,
+      "text": "É o tipo de máquina que exige respeito, porque potência é fácil de ter."
+    },
+    {
+      "start": 29.68,
+      "end": 31.92,
+      "text": "O difícil é saber controlar."
+    }
+  ]
+}

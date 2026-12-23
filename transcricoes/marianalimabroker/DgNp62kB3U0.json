@@ -1,0 +1,198 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgNp62kB3U0.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "Ninguém muda de endereço fiscal pela praia quando já tem 50 bilhões de dólares."
+    },
+    {
+      "start": 6.4,
+      "end": 10.64,
+      "text": "Dois sinais recentes mostram o motivo real e não foi o clima."
+    },
+    {
+      "start": 10.64,
+      "end": 18.04,
+      "text": "Little Heidi passou mais de uma década esquecido depois que um investidor por trás do projeto"
+    },
+    {
+      "start": 18.04,
+      "end": 19.04,
+      "text": "foi preso."
+    },
+    {
+      "start": 19.04,
+      "end": 24.4,
+      "text": "Bob Sangrilo foi perdoado e voltou com o Magic City Innovation District, um distrito"
+    },
+    {
+      "start": 24.4,
+      "end": 31.4,
+      "text": "de 3 bilhões de dólares, voltado inteiramente para a inteligência artificial, gestão de capital"
+    },
+    {
+      "start": 31.4,
+      "end": 32.4,
+      "text": "e venture capital."
+    },
+    {
+      "start": 32.4,
+      "end": 35.0,
+      "text": "7.800.000 pés quadrados."
+    },
+    {
+      "start": 35.0,
+      "end": 41.4,
+      "text": "A primeira fase já inclui uma torre residencial de 349 apartamentos e 30 milhões de dólares"
+    },
+    {
+      "start": 41.4,
+      "end": 43.4,
+      "text": "comprometidos com o próprio bairro."
+    },
+    {
+      "start": 43.4,
+      "end": 49.76,
+      "text": "Quando o dinheiro de inteligência artificial escolhe o bairro mais esquecido de Miami,"
+    },
+    {
+      "start": 49.76,
+      "end": 56.0,
+      "text": "em vez de mais óbvio, ele está apostando que o mapa inteiro da cidade vai se mover atrás"
+    },
+    {
+      "start": 56.0,
+      "end": 57.0,
+      "text": "dele."
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "text": "2."
+    },
+    {
+      "start": 58.0,
+      "end": 66.36,
+      "text": "Ken Griffin levou 4 anos e mais de 770 milhões de dólares montando um quarteirão inteiro"
+    },
+    {
+      "start": 66.36,
+      "end": 69.36,
+      "text": "na Bricor para erguer a sede do cidadão."
+    },
+    {
+      "start": 69.36,
+      "end": 73.2,
+      "text": "2,5 bilhões de dólares, 54 andares."
+    },
+    {
+      "start": 73.2,
+      "end": 79.72,
+      "text": "No mesmo período, o Google quadruplicou seu escritório em Miami de 10 mil para 45 mil pés"
+    },
+    {
+      "start": 79.72,
+      "end": 80.72,
+      "text": "quadrados."
+    },
+    {
+      "start": 80.72,
+      "end": 88.04,
+      "text": "Pouco depois de Larry Page comprar uma casa de mais de 170 milhões em coconut growth"
+    },
+    {
+      "start": 88.04,
+      "end": 93.56,
+      "text": "e Sergey Brunne comprar uma mansão de 50 milhões na Allison Island, enquanto a"
+    },
+    {
+      "start": 93.56,
+      "end": 99.12,
+      "text": "Califórnia vota um imposto de 5% sobre os bilionários."
+    },
+    {
+      "start": 99.12,
+      "end": 105.88,
+      "text": "2 das maiores fortunas do planeta fazem a mesma aposta na mesma cidade."
+    },
+    {
+      "start": 105.88,
+      "end": 110.12,
+      "text": "Ao mesmo tempo, isso costuma virar preço nos anos seguintes."
+    },
+    {
+      "start": 110.12,
+      "end": 111.12,
+      "text": "3."
+    },
+    {
+      "start": 111.12,
+      "end": 115.48,
+      "text": "O Wodafastoria está apostando duas vezes em Miami ao mesmo tempo."
+    },
+    {
+      "start": 115.48,
+      "end": 123.66,
+      "text": "A torre de 300 bisquem vai ter 100 andares a mais alta da sólida, com financiamento"
+    },
+    {
+      "start": 123.66,
+      "end": 127.24,
+      "text": "recorde de mais de 670 milhões de dólares."
+    },
+    {
+      "start": 127.24,
+      "end": 131.48,
+      "text": "E o antigo W South Beach está virando o Wodafastoria também."
+    },
+    {
+      "start": 131.48,
+      "end": 137.48,
+      "text": "Marca nenhuma faz duas apostas simultaneamente na mesma cidade por coincidência."
+    },
+    {
+      "start": 137.48,
+      "end": 142.8,
+      "text": "1 distrito de inteligência artificial num bairro esquecido."
+    },
+    {
+      "start": 142.8,
+      "end": 149.08,
+      "text": "2 das fortunas mais relevantes do planeta plantando bandeira física na Bricor no"
+    },
+    {
+      "start": 149.08,
+      "end": 150.08,
+      "text": "mesmo período."
+    },
+    {
+      "start": 150.08,
+      "end": 155.58,
+      "text": "1 marca de gosto centenária apostando duas vezes na mesma cidade ao mesmo tempo."
+    },
+    {
+      "start": 155.58,
+      "end": 158.42,
+      "text": "Miami parou de vender estilo de vida."
+    },
+    {
+      "start": 158.42,
+      "end": 159.98,
+      "text": "Passou a vender sed."
+    },
+    {
+      "start": 159.98,
+      "end": 163.98,
+      "text": "Esse é o episódio 7 de Miami em um minuto."
+    },
+    {
+      "start": 163.98,
+      "end": 164.94,
+      "text": "Me segue para o próximo."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DcmM00jirol.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Quer descobrir se existe alguma energia ou bloqueio invisível travando seus caminhos?"
+    },
+    {
+      "start": 4.8,
+      "end": 7.66,
+      "text": "Vou te ensinar um ritual simples para revelar isso."
+    },
+    {
+      "start": 7.66,
+      "end": 8.16,
+      "text": "Faz assim."
+    },
+    {
+      "start": 8.16,
+      "end": 13.2,
+      "text": "Pega um copo de vidro transparente, coloca água, e adiciona 3 colheres de sal grosso."
+    },
+    {
+      "start": 13.2,
+      "end": 18.08,
+      "text": "Depois, escreve seu nome completo em um papel branco e mergulha esse papel na água."
+    },
+    {
+      "start": 18.08,
+      "end": 22.76,
+      "text": "Segura o copo com as duas mãos e diga que toda a energia oculta seja revelada e que"
+    },
+    {
+      "start": 22.76,
+      "end": 26.12,
+      "text": "tudo aquilo que bloqueia meus caminhos comece a se dissolver."
+    },
+    {
+      "start": 26.12,
+      "end": 31.44,
+      "text": "Depois, coloque esse copo em uma janela onde bata a luz do sol e deixe ali por 24 horas."
+    },
+    {
+      "start": 31.44,
+      "end": 36.72,
+      "text": "Depois desse tempo, observe se a água ficar escura ou suja há algo pesado ao seu redor"
+    },
+    {
+      "start": 36.72,
+      "end": 38.32,
+      "text": "que você ainda não percebeu."
+    },
+    {
+      "start": 38.32,
+      "end": 42.8,
+      "text": "Se o papel se desfizer na água, o bloqueio pode estar mais profundo do que parece."
+    },
+    {
+      "start": 42.8,
+      "end": 47.36,
+      "text": "Se a água permanecer limpa e o papel intacto seus caminhos estão abertos."
+    },
+    {
+      "start": 47.36,
+      "end": 52.8,
+      "text": "Depois, descarte a água e o papel fora de casa e observe o que começa a se revelar"
+    },
+    {
+      "start": 52.8,
+      "end": 54.92,
+      "text": "ou destravar na sua vida nos próximos dias."
+    }
+  ]
+}

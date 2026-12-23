@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/C7HBiLCuAj4.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.28,
+      "text": "Vou dar uma dica de um lugar que ninguém conhece em Miami."
+    },
+    {
+      "start": 5.28,
+      "end": 9.52,
+      "text": "Que mais profundo da cidade, completamente fora do circuito."
+    },
+    {
+      "start": 9.52,
+      "end": 11.02,
+      "text": "Que chama Redfish."
+    },
+    {
+      "start": 13.52,
+      "end": 20.97,
+      "text": "É como se fosse uma piscina natural de frente pro mar."
+    },
+    {
+      "start": 22.23,
+      "end": 26.75,
+      "text": "Esse, de verdade, pra mim, é um dos lugares mais incríveis de Miami."
+    },
+    {
+      "start": 26.75,
+      "end": 28.95,
+      "text": "As pessoas vão casar aqui."
+    },
+    {
+      "start": 28.95,
+      "end": 31.75,
+      "text": "Vale super a visita."
+    }
+  ]
+}

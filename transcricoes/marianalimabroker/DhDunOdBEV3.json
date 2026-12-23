@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhDunOdBEV3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.2,
+      "text": "Oportunidades como essa não aparecem todo dia, nem mesmo para quem já está no mercado."
+    },
+    {
+      "start": 7.2,
+      "end": 13.48,
+      "text": "Eu estou aqui no Domus Brickle City Center, que é um projeto localizado há poucos minutos"
+    },
+    {
+      "start": 13.48,
+      "end": 16.0,
+      "text": "do Brickle City Center no coração da Brickle."
+    },
+    {
+      "start": 16.0,
+      "end": 23.36,
+      "text": "Apartamentos de estúdio 1 e 2 doormitórios e o melhor, uma valorização confirmada"
+    },
+    {
+      "start": 23.36,
+      "end": 25.24,
+      "text": "pelo histórico dessa cidade."
+    },
+    {
+      "start": 25.24,
+      "end": 31.2,
+      "text": "Então se você quer entender um pouco melhor do que esse investimento pode representar na sua vida,"
+    },
+    {
+      "start": 31.2,
+      "end": 33.04,
+      "text": "eu prometo que te ajudo."
+    },
+    {
+      "start": 33.04,
+      "end": 39.48,
+      "text": "Tenho 15 anos de experiência aqui no mercado, entendo tudo dessa cidade e estou pronta para dividir com você."
+    },
+    {
+      "start": 39.48,
+      "end": 42.32,
+      "text": "Então não espere me mandar hoje mesmo uma mensagem."
+    }
+  ]
+}

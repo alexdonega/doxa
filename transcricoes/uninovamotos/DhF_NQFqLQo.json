@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhF_NQFqLQo.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.9,
+      "text": "Fala rapaziada, estamos aqui diretamente da Uni Nova Moto, a maior da grande vitória."
+    },
+    {
+      "start": 5.9,
+      "end": 11.0,
+      "text": "Eu quero fazer aquele convite pra você motociclista que passou um ano todo pensando em trocar de"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "moto."
+    },
+    {
+      "start": 12.0,
+      "end": 18.28,
+      "text": "Hoje e amanhã, 18, 19 de dezembro, ação natalina aqui na Uni Nova."
+    },
+    {
+      "start": 18.28,
+      "end": 22.0,
+      "text": "É a última chance do ano pra você adquirir sua motocicleta."
+    },
+    {
+      "start": 22.0,
+      "end": 27.16,
+      "text": "É o melhor pagamento na sua usada, as melhores taxas do financiamento e aquela condição"
+    },
+    {
+      "start": 27.16,
+      "end": 29.48,
+      "text": "especial que você só consegue aqui."
+    },
+    {
+      "start": 29.48,
+      "end": 35.12,
+      "text": "Por exemplo, essa 300 Sara que acabou de entrar pra gente, a gente está com um bônus de 2 mil"
+    },
+    {
+      "start": 35.12,
+      "end": 41.12,
+      "text": "reais e condição única, usada na troca de moto financiado, uma parcela que cabe no"
+    },
+    {
+      "start": 41.12,
+      "end": 44.32,
+      "text": "bolso e um mempradinha, ó, que não vai nem sentir."
+    },
+    {
+      "start": 44.32,
+      "end": 46.44,
+      "text": "Bora entrar a 2027 com pé direito."
+    },
+    {
+      "start": 46.44,
+      "end": 52.96,
+      "text": "Fala rapaziada, ela se prepara e vem daquele jeito."
+    }
+  ]
+}

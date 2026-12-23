@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DdB2v-0RMF2.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.52,
+      "text": "Nova York vendeu uma poltrona brasileira por R$ 380 mil, é a mole do Sergio Rodrigues."
+    },
+    {
+      "start": 5.52,
+      "end": 9.94,
+      "text": "A mesma peça que tem gente do ano pro porteiro quando muda de apartamento achando que é só"
+    },
+    {
+      "start": 9.94,
+      "end": 11.58,
+      "text": "um trambolho velho de madeira escura."
+    },
+    {
+      "start": 11.58,
+      "end": 13.86,
+      "text": "Lá fora colecionador disputa em leilão."
+    },
+    {
+      "start": 13.86,
+      "end": 16.82,
+      "text": "Aqui vai pro lixo porque não combina com a decoração nova."
+    },
+    {
+      "start": 16.82,
+      "end": 21.26,
+      "text": "O brasileiro é o único povo que joga fora obra de arte achando que tá se livrando"
+    },
+    {
+      "start": 21.26,
+      "end": 21.86,
+      "text": "de móvel velho."
+    }
+  ]
+}

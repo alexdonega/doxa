@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DHDrPOeBXN1.mp4",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 3.33,
+      "text": "Te desbate!"
+    }
+  ]
+}

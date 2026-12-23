@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdePKnnx4mC.mp4",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 8.08,
+      "text": "Oi, hoje eu encontrei aquela casa super gostosa, prática, um sobrado aqui no Terra Zalfa,"
+    },
+    {
+      "start": 8.08,
+      "end": 13.08,
+      "text": "em Botorantim, região de Sorocaba, com essa integração total."
+    },
+    {
+      "start": 13.08,
+      "end": 19.08,
+      "text": "E vou mostrar pra vocês que é uma casa de quatro dormitórios."
+    },
+    {
+      "start": 19.08,
+      "end": 26.08,
+      "text": "E olha aqui, um quarto que pode ser um escritório e tem o banheiro,"
+    },
+    {
+      "start": 26.08,
+      "end": 33.08,
+      "text": "então sendo a quarta suíte. E aqui no Pavemento Superior, nós temos as três suítes."
+    },
+    {
+      "start": 33.08,
+      "end": 37.08,
+      "text": "São três suítes bem espaçosas, né?"
+    },
+    {
+      "start": 37.08,
+      "end": 43.08,
+      "text": "Essa aqui é a suíte principal do casal, com esse banheiro super amplo."
+    },
+    {
+      "start": 43.08,
+      "end": 50.08,
+      "text": "Já vem com armário, box. A casa também, ela tem aquecimento solar."
+    },
+    {
+      "start": 50.08,
+      "end": 56.08,
+      "text": "E nós temos aqui essa vista toda pra piscina."
+    },
+    {
+      "start": 56.08,
+      "end": 59.08,
+      "text": "E a piscina também está preparada para o aquecimento."
+    },
+    {
+      "start": 59.08,
+      "end": 65.08,
+      "text": "Olha que delícia você acordar aqui no Terra Zalfa, né?"
+    },
+    {
+      "start": 65.08,
+      "end": 73.08,
+      "text": "Padrão alfavíli e ter essa vista gostosa com essa jardinagem já pronta."
+    },
+    {
+      "start": 74.08,
+      "end": 83.08,
+      "text": "E essa casa, além de persianas automatizadas, nós temos 300 metros de terreno e 214 metros de área construída."
+    },
+    {
+      "start": 83.08,
+      "end": 87.08,
+      "text": "E se você gostou, entre contato."
+    }
+  ]
+}

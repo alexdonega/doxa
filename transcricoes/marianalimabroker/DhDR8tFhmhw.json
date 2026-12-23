@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhDR8tFhmhw.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Um fundo global dolariza seu dinheiro, mas não te dá a chave de nada."
+    },
+    {
+      "start": 3.84,
+      "end": 7.96,
+      "text": "Você aperta três botões no app e tá exposto ao dólar, bonito no papel."
+    },
+    {
+      "start": 7.96,
+      "end": 12.58,
+      "text": "Só que no dia que a família quer passar o verão em Miami Beach, você continua reservando o hotel."
+    },
+    {
+      "start": 12.58,
+      "end": 16.46,
+      "text": "Em Miami tem 114 projetos em pré-construção hoje."
+    },
+    {
+      "start": 16.46,
+      "end": 20.26,
+      "text": "Dólar com endereço, com porta, com chave na sua mão."
+    },
+    {
+      "start": 20.26,
+      "end": 23.28,
+      "text": "Patrimônio de verdade não mora dentro de um aplicativo."
+    },
+    {
+      "start": 23.28,
+      "end": 25.48,
+      "text": "Mora num lugar que você pode visitar."
+    }
+  ]
+}

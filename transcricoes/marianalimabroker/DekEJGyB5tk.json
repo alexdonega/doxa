@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DekEJGyB5tk.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Todo mundo acha que comprar em Miami Beach exige milhões."
+    },
+    {
+      "start": 3.4,
+      "end": 7.1,
+      "text": "Palma Residences começa em 650 mil dólares."
+    },
+    {
+      "start": 7.1,
+      "end": 10.4,
+      "text": "É o mesmo valor de uma cobertura em bairro médio de São Paulo,"
+    },
+    {
+      "start": 10.4,
+      "end": 12.5,
+      "text": "só que num prédio de 14 andares,"
+    },
+    {
+      "start": 12.5,
+      "end": 16.0,
+      "text": "há duas quadras do Baal Harbor com 126 unidades"
+    },
+    {
+      "start": 16.0,
+      "end": 18.1,
+      "text": "e sem restrição de aluguel de temporada."
+    },
+    {
+      "start": 18.1,
+      "end": 21.3,
+      "text": "Ou seja, você usa quando quiser e aluga o resto do ano."
+    },
+    {
+      "start": 21.3,
+      "end": 23.1,
+      "text": "Miami Beach nunca foi para milionário,"
+    },
+    {
+      "start": 23.1,
+      "end": 24.7,
+      "text": "foi para quem soube chegar primeiro."
+    }
+  ]
+}

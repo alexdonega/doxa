@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgKlo5pBYgD.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.58,
+      "text": "O estoque com a maior diversidade do Espírito Santo apresenta a vocês MT-07,"
+    },
+    {
+      "start": 7.58,
+      "end": 12.3,
+      "text": "ano de 2024 com apenas 7 mil quilômetros rodados."
+    },
+    {
+      "start": 12.3,
+      "end": 14.22,
+      "text": "Quer saber mais informações?"
+    },
+    {
+      "start": 14.22,
+      "end": 16.22,
+      "text": "Clica no link abaixo!"
+    }
+  ]
+}

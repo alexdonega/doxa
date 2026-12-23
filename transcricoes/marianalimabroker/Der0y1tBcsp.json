@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Der0y1tBcsp.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.58,
+      "text": "Tem um pedaço de Miami onde nem de carro é simples chegar."
+    },
+    {
+      "start": 5.58,
+      "end": 16.0,
+      "text": "Fisher Island é uma ilha dentro de uma ilha, ou seja, acessível somente por ferry ou helicóptero."
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "text": "E ver o endereço mais caro dos Estados Unidos."
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "text": "Só que Miami não tem um bairro caro só, tem camadas."
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "Fisher Island é a exclusividade estrutural."
+    },
+    {
+      "start": 29.0,
+      "end": 35.0,
+      "text": "South Point, em Miami Beach, virou o símbolo dos ultra luxo a beira-mar."
+    },
+    {
+      "start": 35.0,
+      "end": 40.0,
+      "text": "Brickle já entrou na faixa em que o apartamento novo passa de um milhão."
+    },
+    {
+      "start": 40.0,
+      "end": 43.0,
+      "text": "E Coral Gables foi além da Cfama."
+    },
+    {
+      "start": 43.0,
+      "end": 51.0,
+      "text": "Gables State ultrapassou Beverly Hills e entrou no mapa como novo topo do mercado de altíssimo padrão."
+    },
+    {
+      "start": 51.0,
+      "end": 55.0,
+      "text": "A leitura certa não é qual o bairro mais caro de Miami."
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "text": "É entender que existem várias Miami dentro dessa mesma cidade."
+    },
+    {
+      "start": 60.0,
+      "end": 67.0,
+      "text": "E cada uma cobra um preço diferente por um status, por um acesso e por timing."
+    }
+  ]
+}

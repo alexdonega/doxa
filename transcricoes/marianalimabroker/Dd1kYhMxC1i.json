@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dd1kYhMxC1i.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.12,
+      "text": "Miami tem cinco lugares incríveis que custam menos de 10 dólares."
+    },
+    {
+      "start": 4.12,
+      "end": 9.52,
+      "text": "O Park Madison Hamok tem uma piscina natural de água salgada no meio dos manguizais,"
+    },
+    {
+      "start": 9.52,
+      "end": 11.3,
+      "text": "pelo preço do estacionamento."
+    },
+    {
+      "start": 11.3,
+      "end": 14.62,
+      "text": "Bayfront Park tem yoga gratuito de frente pro mar."
+    },
+    {
+      "start": 14.62,
+      "end": 20.78,
+      "text": "O Perry's Art Museum tem jardim suspenso com balanças de frente pra Bahia que ninguém te conta."
+    },
+    {
+      "start": 20.78,
+      "end": 25.36,
+      "text": "O Metro Mover te leva pra passear pelos arranhas céus sem pagar nada."
+    },
+    {
+      "start": 25.36,
+      "end": 31.52,
+      "text": "E o calçadão de Kibbs Kane te dá a vista mais cinematográfica e limpa do Skyline de downtown."
+    },
+    {
+      "start": 31.52,
+      "end": 35.24,
+      "text": "Quem acha que Miami é só gastar dinheiro nunca conversou com um morador local."
+    }
+  ]
+}

@@ -86,6 +86,9 @@ def job(row):
         done+=1; print(f"{done:03d} @{p}/{code}: {result['status']} {result.get('upload_date','-')}",flush=True)
     return result
 if __name__=='__main__':
+    import argparse
+    ap=argparse.ArgumentParser();ap.add_argument('--start',default=START);ap.add_argument('--end',default=END)
+    a=ap.parse_args();START=a.start;END=a.end
     rows=grid(); atomic(ROOT/'dados/inventario-grade.json',rows)
     # Campeões e exemplos recentes antes da fila longa; depois alterna perfis pela posição.
     priority={'DekJc7IO3Mn','DbtTan-zxD6','DTTNGY7jkiO','DTdvaqvErM2','DTiwADXkrgL','DdE2e7NpmCl','DdzvuDAuxYA','DgQT45tP_Fd','Df5NSf9Plnk','Deuf6rZTXhW','Dd1BmX3zy7k','Dgph2DpOno8','DgfRv1MOd0m','Ddta9jfNFr9'}

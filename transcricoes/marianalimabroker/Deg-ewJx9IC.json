@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Deg-ewJx9IC.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "O corretor que vendeu casa pro Neymar ganhou mais de 1 milhão numa venda só"
+    },
+    {
+      "start": 4.0,
+      "end": 5.8,
+      "text": "E quem pagou não foi o Neymar"
+    },
+    {
+      "start": 5.8,
+      "end": 12.3,
+      "text": "Em Miami, quando você compra na planta, a comissão do corretor sai do bolso do incorporador, não do comprador"
+    },
+    {
+      "start": 12.3,
+      "end": 17.5,
+      "text": "O brasileiro que compra um apartamento de 650 mil dólares no Palma Residencies"
+    },
+    {
+      "start": 17.5,
+      "end": 20.0,
+      "text": "Não paga nada por fora pra ter alguém do lado dele"
+    },
+    {
+      "start": 20.0,
+      "end": 23.8,
+      "text": "Mesmo assim, tem brasileiro fechando compra em Miami sem corretor próprio"
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "Isso é jogar dinheiro fora de graça"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgP0kqBKJBZ.mp4",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 5.48,
+      "text": "Fala rapaziada, boa noite! Estamos aqui diretamente da uninorma morte com meu amigo Robson"
+    },
+    {
+      "start": 5.48,
+      "end": 8.08,
+      "text": "A gente coerendo essa legísima F-15"
+    },
+    {
+      "start": 8.08,
+      "end": 10.08,
+      "text": "Robson, falou pouco pra galera"
+    },
+    {
+      "start": 10.08,
+      "end": 12.38,
+      "text": "Qual a experiência que tá ficando na moto aqui?"
+    },
+    {
+      "start": 12.38,
+      "end": 17.08,
+      "text": "O que você achou da moto? Qual a expectativa em relação a esse passo de vídeo?"
+    },
+    {
+      "start": 17.08,
+      "end": 21.08,
+      "text": "É a moto que eu já pensei que sofreu bastante"
+    },
+    {
+      "start": 21.08,
+      "end": 25.08,
+      "text": "É a moto que me atende aqui na cidade"
+    },
+    {
+      "start": 25.08,
+      "end": 32.08,
+      "text": "E o atendimento sem palavras, nota New York, pessoal da Unova, pra de parabéns"
+    },
+    {
+      "start": 32.08,
+      "end": 37.08,
+      "text": "Ele até me convenceu de dar um pulo amanhã na barbearia dele, fala um pouco pra barbearia"
+    },
+    {
+      "start": 37.08,
+      "end": 40.08,
+      "text": "Barbearia da Unis? Barbearia da Unis?"
+    },
+    {
+      "start": 40.08,
+      "end": 44.08,
+      "text": "No centro de Vila Velha, ali ao lado do supermercado Pelim"
+    },
+    {
+      "start": 44.08,
+      "end": 46.08,
+      "text": "É isso aí galera, no chão!"
+    },
+    {
+      "start": 46.08,
+      "end": 48.08,
+      "text": "Parabéns irmão, vamos que valem a mulher!"
+    }
+  ]
+}

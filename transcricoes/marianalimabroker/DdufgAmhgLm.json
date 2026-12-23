@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DdufgAmhgLm.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.52,
+      "text": "Existe um prédio em Miami Beach com 126 apartamentos e zero restrição de aluguel."
+    },
+    {
+      "start": 5.52,
+      "end": 10.84,
+      "text": "Chama Palma Residences, fica na 71st Street, a poucas quadras do Bal Harbor Shops."
+    },
+    {
+      "start": 10.84,
+      "end": 16.44,
+      "text": "A maioria dos prédios em Miami Beach obriga aluguel mínimo de 30 dias, o que mata a renda de temporada."
+    },
+    {
+      "start": 16.44,
+      "end": 19.36,
+      "text": "No Palma você aluga por uma noite, uma semana, o que quiser."
+    },
+    {
+      "start": 19.36,
+      "end": 22.28,
+      "text": "E entra a partir de 650 mil dólares."
+    },
+    {
+      "start": 22.28,
+      "end": 27.84,
+      "text": "Quem tá esperando o dólar cair pra comprar vai acordar quando as 126 unidades já tiverem dono."
+    }
+  ]
+}

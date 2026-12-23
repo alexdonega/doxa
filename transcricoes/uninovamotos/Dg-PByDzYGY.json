@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dg-PByDzYGY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.84,
+      "text": "Fala pessoal, promessa é dívida, diretamente do grupo Uninova MOTS, aqui do Espírito de Santa,"
+    },
+    {
+      "start": 6.84,
+      "end": 11.08,
+      "text": "a gente está virando referência nacional de motos de alta cilindrada."
+    },
+    {
+      "start": 11.08,
+      "end": 19.02,
+      "text": "Hoje eu tenho para apresentar para vocês essa belíssima Naked Katerhainty CB650R 2021,"
+    },
+    {
+      "start": 19.02,
+      "end": 27.0,
+      "text": "pouca quilometragem, único dono, quatro cilindros de linha e 90 cavalos, uma das motos mais tópicos da região."
+    },
+    {
+      "start": 27.0,
+      "end": 30.46,
+      "text": "Venham, façam uma simulação de transamento sem compromisso,"
+    },
+    {
+      "start": 30.46,
+      "end": 37.46,
+      "text": "é uma oportunidade única para passar o Natal de moto nova, montado em cima dessa CB650, 30 mil."
+    }
+  ]
+}

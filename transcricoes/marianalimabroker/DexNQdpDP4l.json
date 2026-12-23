@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DexNQdpDP4l.mp4",
+  "segments": [
+    {
+      "start": 0.18,
+      "end": 3.68,
+      "text": "Eu sei que você está preocupado com a eleição e eu entendo."
+    },
+    {
+      "start": 3.68,
+      "end": 14.38,
+      "text": "O Brasil já passou por diversas crises, subidas e caídas, mas lembra, muitas vezes isso pode ser uma oportunidade."
+    },
+    {
+      "start": 14.38,
+      "end": 23.88,
+      "text": "A diferença de quando você tem dinheiro aqui nos Estados Unidos é que você pega tudo aquilo que você trabalhou e construiu na vida"
+    },
+    {
+      "start": 23.88,
+      "end": 31.68,
+      "text": "e coloca num lugar seguro num país onde esse valor, se você olhar no gráfico, só sobe."
+    },
+    {
+      "start": 31.68,
+      "end": 37.78,
+      "text": "Talvez você fique confuso, é muita informação, mas deixa eu te dar uma dica."
+    },
+    {
+      "start": 37.78,
+      "end": 43.68,
+      "text": "Se você está procurando algo para dolarizar o seu patrimônio e ter renda em dólar"
+    },
+    {
+      "start": 43.68,
+      "end": 48.38,
+      "text": "e ainda com essa vista eu tenho uma solução para você."
+    },
+    {
+      "start": 48.38,
+      "end": 51.68,
+      "text": "E a solução se chama Palma Miami Beach."
+    },
+    {
+      "start": 51.68,
+      "end": 58.98,
+      "text": "São apartamentos de 1 e 2 dormitórios totalmente imobiliados, pronto para você aproveitar"
+    },
+    {
+      "start": 58.98,
+      "end": 62.18,
+      "text": "e também rentabilizar enquanto você não está por aqui."
+    },
+    {
+      "start": 62.18,
+      "end": 64.68,
+      "text": "Se você quiser mais informação, clica aqui abaixo."
+    }
+  ]
+}

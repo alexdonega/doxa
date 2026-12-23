@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:03,760
+O prédio em Miami aguenta vento de 280 km por hora.
+
+2
+00:00:03,760 --> 00:00:08,880
+Virou lei rígida no sul da Flórida depois do terrível furacão Andrew em 1992.
+
+3
+00:00:08,880 --> 00:00:15,080
+Em Miami, as janelas passam por um teste real onde um canhão dispara madeira a 55 km por hora
+
+4
+00:00:15,080 --> 00:00:16,900
+para simular destroços voando.
+
+5
+00:00:16,900 --> 00:00:21,800
+No Brasil, a engenharia também é muito séria, mas segue a norma NBR 6 em 123.
+
+6
+00:00:21,800 --> 00:00:27,720
+Em vez de furacões de 280 km por hora, os engenheiros brasileiros calculam as estruturas
+
+7
+00:00:27,720 --> 00:00:32,960
+para resistirem a rajadas de vento locais, que raramente passam de 150 km por hora.
+
+8
+00:00:32,960 --> 00:00:37,560
+O brasileiro tem medo de furacão em Miami, mas a verdade é que cada prédio é construído
+
+9
+00:00:37,560 --> 00:00:40,200
+como uma fortaleza para o clima da sua própria região.

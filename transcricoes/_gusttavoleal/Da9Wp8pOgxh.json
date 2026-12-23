@@ -1,0 +1,403 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/Da9Wp8pOgxh.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.9,
+      "text": "Brasileiros não querem mais trabalhar."
+    },
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Uma das maiores crises que a gente podia imaginar,"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "acabou de chegar e se instalou no Brasil,"
+    },
+    {
+      "start": 5.9,
+      "end": 7.2,
+      "text": "por erro de políticas públicas."
+    },
+    {
+      "start": 7.2,
+      "end": 9.0,
+      "text": "A gente tem hoje cerca de 200 milhões de habitantes,"
+    },
+    {
+      "start": 9.0,
+      "end": 10.7,
+      "text": "números redondos, 200 milhões de habitantes,"
+    },
+    {
+      "start": 10.7,
+      "end": 12.2,
+      "text": "40 milhões de carteiras registradas,"
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "trabalhadores com carteira,"
+    },
+    {
+      "start": 13.2,
+      "end": 16.5,
+      "text": "e mais de 50 milhões de brasileiros recebendo bolsa de algum tipo ou benefício,"
+    },
+    {
+      "start": 16.5,
+      "end": 19.7,
+      "text": "fora os beneficiários do INSS, aposentados e pensionistas."
+    },
+    {
+      "start": 19.7,
+      "end": 21.0,
+      "text": "O que fazem todas essas pessoas?"
+    },
+    {
+      "start": 21.0,
+      "end": 22.2,
+      "text": "Jovens nem-nem,"
+    },
+    {
+      "start": 22.2,
+      "end": 23.7,
+      "text": "os que estão na informalidade."
+    },
+    {
+      "start": 23.7,
+      "end": 24.6,
+      "text": "Então, vivem do que?"
+    },
+    {
+      "start": 24.6,
+      "end": 27.9,
+      "text": "O fato é que se verifica uma apagão de mundial da"
+    },
+    {
+      "start": 27.9,
+      "end": 29.5,
+      "text": "economia em várias atividades da economia,"
+    },
+    {
+      "start": 29.5,
+      "end": 30.8,
+      "text": "em particular na agricultura."
+    },
+    {
+      "start": 30.8,
+      "end": 33.1,
+      "text": "Gente que não consegue mais trabalhador pra colher fruta,"
+    },
+    {
+      "start": 33.1,
+      "end": 33.9,
+      "text": "sazonais, né?"
+    },
+    {
+      "start": 33.9,
+      "end": 37.3,
+      "text": "Trabalhos sazonais, pra colher laranja, pra colher mexerica, pra colher qualquer coisa."
+    },
+    {
+      "start": 37.3,
+      "end": 39.7,
+      "text": "Gente que não consegue seringueiro, o pessoal da borracha,"
+    },
+    {
+      "start": 39.7,
+      "end": 40.9,
+      "text": "não consegue mais gente,"
+    },
+    {
+      "start": 40.9,
+      "end": 44.2,
+      "text": "bem paga, bom salários pra tirar o látex das árvores,"
+    },
+    {
+      "start": 44.2,
+      "end": 45.5,
+      "text": "não tem mais gente interessada."
+    },
+    {
+      "start": 45.5,
+      "end": 48.0,
+      "text": "E uma série de outras atividades que estão falindo,"
+    },
+    {
+      "start": 48.0,
+      "end": 48.8,
+      "text": "porque não tem gente,"
+    },
+    {
+      "start": 48.8,
+      "end": 50.5,
+      "text": "quem podia imaginar que isso fosse acontecer no Brasil?"
+    },
+    {
+      "start": 50.5,
+      "end": 51.4,
+      "text": "Mas são as causas."
+    },
+    {
+      "start": 51.4,
+      "end": 54.1,
+      "text": "Esse sistema autodestrutivo que foi criado"
+    },
+    {
+      "start": 54.1,
+      "end": 55.8,
+      "text": "com o Estado Provedor,"
+    },
+    {
+      "start": 55.8,
+      "end": 58.7,
+      "text": "pedindo literalmente, arrancando de uma parte da sociedade um recurso"
+    },
+    {
+      "start": 58.7,
+      "end": 61.0,
+      "text": "e repassando pra outra com todo tipo de benefício,"
+    },
+    {
+      "start": 61.0,
+      "end": 63.0,
+      "text": "que são na verdade migalhas de sobrevivência,"
+    },
+    {
+      "start": 63.0,
+      "end": 64.5,
+      "text": "mas que são muitas vezes suficientes"
+    },
+    {
+      "start": 64.5,
+      "end": 66.0,
+      "text": "pra que muitas milhões de famílias"
+    },
+    {
+      "start": 66.0,
+      "end": 68.1,
+      "text": "fiquem descidam e fiquem sem fazer nada"
+    },
+    {
+      "start": 68.1,
+      "end": 69.9,
+      "text": "dos grotões desse país e nas grandes cidades."
+    },
+    {
+      "start": 69.9,
+      "end": 71.2,
+      "text": "Como é que nós vamos reverter isso?"
+    },
+    {
+      "start": 71.2,
+      "end": 73.2,
+      "text": "Aumentando a renda é um jeito."
+    },
+    {
+      "start": 73.2,
+      "end": 74.9,
+      "text": "Você só consegue aumentar a renda"
+    },
+    {
+      "start": 74.9,
+      "end": 77.0,
+      "text": "quando o Estado gasta menos e gasta melhor."
+    },
+    {
+      "start": 77.0,
+      "end": 78.7,
+      "text": "Quando o Estado é perdular e gasta mais"
+    },
+    {
+      "start": 78.7,
+      "end": 79.9,
+      "text": "e aumenta a benefício social,"
+    },
+    {
+      "start": 79.9,
+      "end": 81.2,
+      "text": "você aniquila,"
+    },
+    {
+      "start": 81.2,
+      "end": 84.2,
+      "text": "você assassina a potência e a produtividade da economia."
+    },
+    {
+      "start": 84.2,
+      "end": 85.2,
+      "text": "E nós estamos vivendo disso."
+    },
+    {
+      "start": 85.2,
+      "end": 86.6,
+      "text": "Como é que nós vamos sair desse problema?"
+    },
+    {
+      "start": 86.6,
+      "end": 88.0,
+      "text": "Os grandes empresários mais preocupados"
+    },
+    {
+      "start": 88.0,
+      "end": 89.1,
+      "text": "têm que trazer gente de fora,"
+    },
+    {
+      "start": 89.1,
+      "end": 90.5,
+      "text": "tem que importar trabalhador."
+    },
+    {
+      "start": 90.5,
+      "end": 92.1,
+      "text": "Note a sua volta que você vai ver."
+    },
+    {
+      "start": 92.1,
+      "end": 93.4,
+      "text": "Muita gente do Haiti,"
+    },
+    {
+      "start": 93.4,
+      "end": 95.2,
+      "text": "muita gente de Angola, de Moçambique,"
+    },
+    {
+      "start": 95.2,
+      "end": 98.1,
+      "text": "da Bolívia, cubanos chegando no Brasil pra trabalhar."
+    },
+    {
+      "start": 98.1,
+      "end": 99.8,
+      "text": "Eu mesmo já identifiquei situações muito interessantes"
+    },
+    {
+      "start": 99.8,
+      "end": 100.9,
+      "text": "no interior do Brasil."
+    },
+    {
+      "start": 100.9,
+      "end": 102.1,
+      "text": "Gente chegando pra trabalhar?"
+    },
+    {
+      "start": 102.1,
+      "end": 102.7,
+      "text": "Por quê?"
+    },
+    {
+      "start": 102.7,
+      "end": 103.7,
+      "text": "Porque o visitante que vem"
+    },
+    {
+      "start": 103.7,
+      "end": 105.2,
+      "text": "em busca de liberdade de trabalho"
+    },
+    {
+      "start": 105.2,
+      "end": 106.2,
+      "text": "não pega a bolsa família"
+    },
+    {
+      "start": 106.2,
+      "end": 107.3,
+      "text": "e não vai atrás de benefício social."
+    },
+    {
+      "start": 107.3,
+      "end": 108.0,
+      "text": "Pelo menos no Brasil."
+    },
+    {
+      "start": 108.0,
+      "end": 108.9,
+      "text": "Então a solução, pessoal,"
+    },
+    {
+      "start": 108.9,
+      "end": 109.9,
+      "text": "se não for uma solução política,"
+    },
+    {
+      "start": 109.9,
+      "end": 110.6,
+      "text": "de política pública,"
+    },
+    {
+      "start": 110.6,
+      "end": 112.4,
+      "text": "vai ter que ser trazer gente de fora."
+    },
+    {
+      "start": 112.4,
+      "end": 113.1,
+      "text": "E eu não vou me surpreender"
+    },
+    {
+      "start": 113.1,
+      "end": 114.0,
+      "text": "se a gente vê daqui a pouco"
+    },
+    {
+      "start": 114.0,
+      "end": 115.0,
+      "text": "a gente chegando aí"
+    },
+    {
+      "start": 115.0,
+      "end": 116.7,
+      "text": "do Vietnã, das Filipinas"
+    },
+    {
+      "start": 116.7,
+      "end": 117.8,
+      "text": "e de países como até China,"
+    },
+    {
+      "start": 117.8,
+      "end": 119.0,
+      "text": "se for o caso, em Índia,"
+    },
+    {
+      "start": 119.0,
+      "end": 120.5,
+      "text": "pra fazer coisas que os brasileiros"
+    },
+    {
+      "start": 120.5,
+      "end": 121.7,
+      "text": "não querem mais fazer,"
+    },
+    {
+      "start": 121.7,
+      "end": 123.0,
+      "text": "que se deram por satisfeitos"
+    },
+    {
+      "start": 123.0,
+      "end": 123.8,
+      "text": "com uma pequena renda"
+    },
+    {
+      "start": 123.8,
+      "end": 125.0,
+      "text": "que lhes faz sobreviver"
+    },
+    {
+      "start": 125.0,
+      "end": 125.8,
+      "text": "e não trabalhar mais."
+    }
+  ]
+}

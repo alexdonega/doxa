@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeABDPAhZ6_.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.88,
+      "text": "Todo mundo acha que negociar desconto é como se compra imóvel mais barato em Miami, tá errado?"
+    },
+    {
+      "start": 5.88,
+      "end": 9.08,
+      "text": "Em pré-construção, o preço é tabelado pela incorporadora."
+    },
+    {
+      "start": 9.08,
+      "end": 12.16,
+      "text": "Não tem desconto. O que existe é ordem de chegada."
+    },
+    {
+      "start": 12.16,
+      "end": 17.04,
+      "text": "As primeiras unidades do Palma Residence saíram por 650 mil dólares."
+    },
+    {
+      "start": 17.04,
+      "end": 19.36,
+      "text": "Conforme o prédio vende, a tabela sobe."
+    },
+    {
+      "start": 19.36,
+      "end": 23.08,
+      "text": "Você finance a obra direto com a construtora em parcelas suaves"
+    },
+    {
+      "start": 23.08,
+      "end": 26.28,
+      "text": "e ganha todo o lucro da valorização do período de construção."
+    },
+    {
+      "start": 26.28,
+      "end": 29.6,
+      "text": "Negociar desconto é conversa de quem chegou tarde."
+    }
+  ]
+}

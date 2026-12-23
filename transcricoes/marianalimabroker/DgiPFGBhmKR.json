@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgiPFGBhmKR.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.86,
+      "text": "Miami tem 114 projetos de pré-construção abertos agora mesmo."
+    },
+    {
+      "start": 4.86,
+      "end": 9.74,
+      "text": "E enquanto você paga diária de hotel em Brickle, tem investidor que garantiu sua unidade na"
+    },
+    {
+      "start": 9.74,
+      "end": 14.84,
+      "text": "planta anos atrás para lucrar com aluguel de curta temporada, assim que as chaves forem"
+    },
+    {
+      "start": 14.84,
+      "end": 15.84,
+      "text": "entregue."
+    },
+    {
+      "start": 15.84,
+      "end": 17.44,
+      "text": "O prédio valoriza durante as obras."
+    },
+    {
+      "start": 17.44,
+      "end": 22.16,
+      "text": "Quem entra cedo compra no preço de tabela, quem espera a entrega paga a cotação"
+    },
+    {
+      "start": 22.16,
+      "end": 23.44,
+      "text": "inflacionada do mercado."
+    },
+    {
+      "start": 23.44,
+      "end": 27.32,
+      "text": "Grandes investidores globais garantem andares inteiros enquanto você hesita."
+    }
+  ]
+}

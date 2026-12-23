@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/De5jsHdpbaH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "O trabalhador brasileiro trabalha até cinco meses do ano só para pagar impostos."
+    },
+    {
+      "start": 4.56,
+      "end": 7.0,
+      "text": "Com a reforma tributária, essa conta muda."
+    },
+    {
+      "start": 7.0,
+      "end": 10.68,
+      "text": "A simplificação dos impostos pode deixar o sistema mais claro."
+    },
+    {
+      "start": 10.68,
+      "end": 16.68,
+      "text": "O que você precisa observar são os impactos nos preços dos produtos do dia a dia, da comida ou combustível."
+    },
+    {
+      "start": 16.68,
+      "end": 19.88,
+      "text": "A diferença estará no bolso antes do que você imagina."
+    }
+  ]
+}

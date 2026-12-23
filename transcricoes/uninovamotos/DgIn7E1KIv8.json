@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgIn7E1KIv8.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.84,
+      "text": "novidade única aqui na Uni Nova Lotte, a gente está falando de uma das motocicletas mais elogiadas"
+    },
+    {
+      "start": 6.84,
+      "end": 15.96,
+      "text": "da categoria, uma Scrambler 400 XC com menos de 300 km de modados, 2025 único dono garantia de"
+    },
+    {
+      "start": 15.96,
+      "end": 19.48,
+      "text": "fábrica, vem fazer um test ride e traga sua moto pra gente avaliar."
+    }
+  ]
+}

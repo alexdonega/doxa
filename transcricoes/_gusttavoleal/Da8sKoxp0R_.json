@@ -1,0 +1,7 @@
+{
+  "status": "sem_fala_identificada",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/Da8sKoxp0R_.mp4",
+  "segments": []
+}

@@ -52,10 +52,13 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--workers',type=int,default=3);ap.add_argument('--threads',type=int,default=4)
     ap.add_argument('--limit',type=int,default=0);ap.add_argument('--only',default='');ap.add_argument('--hits-only',action='store_true')
+    ap.add_argument('--perfis',default='',help='restringe o lote a estes perfis (vírgula)')
     a=ap.parse_args()
     rows=[r for r in read(ROOT/'dados/catalogo.json',[]) if r.get('mediaPath') and (ROOT/'report'/r['mediaPath']).is_file()]
     only={c.strip() for c in a.only.split(',') if c.strip()}
     if only:rows=[r for r in rows if r['code'] in only]
+    perfis={p.strip() for p in a.perfis.split(',') if p.strip()}
+    if perfis:rows=[r for r in rows if r['profile'] in perfis]
     rows.sort(key=lambda r:(0 if (r['views'] or 0)>=HIT else 1 if r['scope']=='recente' else 2,-(r['views'] or 0)))
     pending=[r for r in rows if not finished(OUT/r['profile']/r['code'])]
     if a.limit:pending=pending[:a.limit]

@@ -1,0 +1,128 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DElPNuUuL04.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Não pague o seu IPVA de 2025 sem antes saber disso."
+    },
+    {
+      "start": 3.6,
+      "end": 7.4,
+      "text": "Esse benefício começou a funcionar esse ano se você não souber que você vai gastar dinheiro"
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "à toa."
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Então já pegue esse vídeo e manda para todos os seus amigos que eu vou te explicar."
+    },
+    {
+      "start": 10.4,
+      "end": 14.48,
+      "text": "Você sabia que simplesmente você consegue reduzir o valor do seu próximo IPVA?"
+    },
+    {
+      "start": 14.48,
+      "end": 16.92,
+      "text": "Implesmente isso vai depender do seu histórico de infração de trans."
+    },
+    {
+      "start": 16.92,
+      "end": 17.92,
+      "text": "Conto, pode chegar até 15%."
+    },
+    {
+      "start": 17.92,
+      "end": 19.84,
+      "text": "Eu vou te mostrar agora como vai funcionar."
+    },
+    {
+      "start": 19.84,
+      "end": 23.2,
+      "text": "Você pode ganhar 5% de desconto se você não teve nenhuma infração de trans"
+    },
+    {
+      "start": 23.2,
+      "end": 24.72,
+      "text": "nos últimos 12 meses."
+    },
+    {
+      "start": 24.72,
+      "end": 26.16,
+      "text": "10% de desconto."
+    },
+    {
+      "start": 26.16,
+      "end": 28.4,
+      "text": "Você não teve nenhuma infração nos últimos 2 anos."
+    },
+    {
+      "start": 28.4,
+      "end": 32.6,
+      "text": "E até 15% de desconto se você não levou nenhuma multa nos últimos 3 anos."
+    },
+    {
+      "start": 32.6,
+      "end": 35.12,
+      "text": "Quanto menos infração de trans, mais desconto você ganha."
+    },
+    {
+      "start": 35.12,
+      "end": 38.84,
+      "text": "Mas e atenção, para você ter esse desconto você precisa ativar o benefício no seu aplicativo."
+    },
+    {
+      "start": 38.84,
+      "end": 39.84,
+      "text": "Eu vou te mostrar agora."
+    },
+    {
+      "start": 39.84,
+      "end": 43.68,
+      "text": "Abra a sua carteira digital e aqui você vai clicar em condutor."
+    },
+    {
+      "start": 43.68,
+      "end": 46.44,
+      "text": "E aqui você vai clicar em cadastro positivo."
+    },
+    {
+      "start": 46.44,
+      "end": 48.48,
+      "text": "E agora clica em autorizar a participação."
+    },
+    {
+      "start": 48.48,
+      "end": 52.32,
+      "text": "E aqui é só habilitar essa chavinha e clicar em autorizar."
+    },
+    {
+      "start": 52.32,
+      "end": 56.12,
+      "text": "E pronto, agora é só ser um bom condutor e no próximo IPVA você terá desconto."
+    },
+    {
+      "start": 56.12,
+      "end": 57.6,
+      "text": "E já sabia dessa dica?"
+    },
+    {
+      "start": 57.6,
+      "end": 58.6,
+      "text": "Curtiu?"
+    },
+    {
+      "start": 58.6,
+      "end": 59.52,
+      "text": "Segue compartilha."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DWPnU7BjsDo.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.16,
+      "text": "Você tem alguma coisa na sua vida que simplesmente não anda?"
+    },
+    {
+      "start": 3.16,
+      "end": 8.8,
+      "text": "Projeto parado, resposta que não chega, quando algo fica estagnado, a gente pode ativar duas"
+    },
+    {
+      "start": 8.8,
+      "end": 11.16,
+      "text": "forças, clareza e movimento."
+    },
+    {
+      "start": 11.16,
+      "end": 14.04,
+      "text": "Para isso, usamos uma vela amarela com canela."
+    },
+    {
+      "start": 14.04,
+      "end": 18.76,
+      "text": "A vela amarela traz luz para a solução e a canela entra com o fogo que acelera os"
+    },
+    {
+      "start": 18.76,
+      "end": 19.76,
+      "text": "resultados."
+    },
+    {
+      "start": 19.76,
+      "end": 22.76,
+      "text": "Pegue uma vela amarela e passe um pouco de azeite nela."
+    },
+    {
+      "start": 22.76,
+      "end": 26.0,
+      "text": "Depois, polvilhe canela em pó por toda a vela."
+    },
+    {
+      "start": 26.0,
+      "end": 32.6,
+      "text": "Ao acender, foque no seu problema e peça que a clareza chegue e que a solução se apresse."
+    },
+    {
+      "start": 32.6,
+      "end": 34.44,
+      "text": "A lógica é infalível."
+    },
+    {
+      "start": 34.44,
+      "end": 40.08,
+      "text": "O azeite cela a sua intenção na vela, o amarelo ativa o seu intelecto para enxergar a saída"
+    },
+    {
+      "start": 40.08,
+      "end": 43.16,
+      "text": "e a canela gera o calor que faz a energia girar."
+    },
+    {
+      "start": 43.16,
+      "end": 47.52,
+      "text": "Faça isso e sinta a energia começar a se movimentar a seu favor."
+    }
+  ]
+}

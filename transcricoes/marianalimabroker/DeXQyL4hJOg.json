@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeXQyL4hJOg.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "Eu quero te mostrar os três erros que custam mais caro."
+    },
+    {
+      "start": 4.64,
+      "end": 10.0,
+      "text": "E não é só caro em dinheiro, custa um caro em tempo, em confiança, em energia."
+    },
+    {
+      "start": 10.0,
+      "end": 15.76,
+      "text": "Primeiro erro é quando a pessoa se encanta com um produto antes de entender a lógica do ativo."
+    },
+    {
+      "start": 15.76,
+      "end": 18.72,
+      "text": "Isso acontece o tempo todo."
+    },
+    {
+      "start": 18.72,
+      "end": 25.48,
+      "text": "Só que gostar de um imóvel é bem diferente desse imóvel fazer sentido para você."
+    },
+    {
+      "start": 25.48,
+      "end": 31.76,
+      "text": "E esse ponto é quase sempre baseado na falta de conversa."
+    },
+    {
+      "start": 31.76,
+      "end": 36.56,
+      "text": "O segundo erro é entrar sem motivo clareza de compra."
+    },
+    {
+      "start": 36.56,
+      "end": 43.76,
+      "text": "Mas investir em Miami é uma frase muito genérica, porque o mercado não responde à empolgação."
+    },
+    {
+      "start": 43.76,
+      "end": 48.4,
+      "text": "O mercado responde ao tipo de decisão que você vai tomar."
+    },
+    {
+      "start": 48.4,
+      "end": 54.4,
+      "text": "E se você entra sem clareza, qualquer apresentação bem feita pode te convencer."
+    },
+    {
+      "start": 54.4,
+      "end": 60.96,
+      "text": "Você deixa de fazer uma compra baseada na sua tese e começa a comprar na tese de uma pessoa."
+    },
+    {
+      "start": 60.96,
+      "end": 67.72,
+      "text": "O terceiro erro é entrar em Miami analisando com a mesma lógica que você usaria no Brasil."
+    },
+    {
+      "start": 67.72,
+      "end": 71.72,
+      "text": "Como se fosse uma simples extensão daquilo que você conhece bem."
+    },
+    {
+      "start": 71.72,
+      "end": 73.2,
+      "text": "Mas não é."
+    },
+    {
+      "start": 73.2,
+      "end": 78.0,
+      "text": "E se esse tema fez sentido para você, comenta aqui embaixo a palavra mapa."
+    }
+  ]
+}

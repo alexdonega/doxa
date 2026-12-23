@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DEs112KR9GK.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.96,
+      "text": "proibição de fiscalização do PIX"
+    },
+    {
+      "start": 2.96,
+      "end": 4.28,
+      "text": "e proibição"
+    },
+    {
+      "start": 4.28,
+      "end": 9.04,
+      "text": "do DREX. Acabei de protocolar uma proposta de emenda à constituição"
+    },
+    {
+      "start": 9.04,
+      "end": 12.68,
+      "text": "que altera o artigo 162 para proibir o governo"
+    },
+    {
+      "start": 12.68,
+      "end": 17.36,
+      "text": "de realizar essas fiscalizações absurdas e de implementar o DREX"
+    },
+    {
+      "start": 17.36,
+      "end": 19.08,
+      "text": "que é uma moeda digital"
+    },
+    {
+      "start": 19.08,
+      "end": 21.68,
+      "text": "que vai trazer ainda mais controle"
+    },
+    {
+      "start": 21.68,
+      "end": 22.6,
+      "text": "pro governo"
+    },
+    {
+      "start": 22.6,
+      "end": 24.8,
+      "text": "da onde você gasta o seu dinheiro."
+    },
+    {
+      "start": 24.8,
+      "end": 29.44,
+      "text": "Agora nós precisamos de 171 assinaturas"
+    },
+    {
+      "start": 29.56,
+      "end": 33.08,
+      "text": "de deputados federais para iniciar essa tramitação."
+    },
+    {
+      "start": 33.08,
+      "end": 36.88,
+      "text": "Conto com o seu apoio, conto com a assinatura do seu deputado."
+    }
+  ]
+}

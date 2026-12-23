@@ -1,0 +1,118 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DFLXeESRLxW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Campeão!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Ô, chefe!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Vence do..."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Ei!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Tu tá construindo o que aqui?"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Eu reconstrui minha casa, ser uma grande..."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Vence sim na vida, agora eu tenho..."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Mas, espera!"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Esse aqui, né? O lote da tia Sogra?"
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "Ela mora na frente, eu reconstrui aqui no fundo, aqui, minha casinha."
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "text": "Ah, tu vai construir no fundo do lote da Sogra?"
+    },
+    {
+      "start": 20.0,
+      "end": 23.0,
+      "text": "Tô feliz demais, eu consegui ela me der esse lotezinho aqui,"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "pedacinho aqui pra eu fazer minha casinha."
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Agora, Rua?"
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "text": "É, né?"
+    },
+    {
+      "start": 27.0,
+      "end": 30.0,
+      "text": "Ai, rapaz, tô feliz demais, ser uma graça a Deus!"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Eu não vou avisar nada, não, gente."
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Na minha vez eu também não me avisaram."
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": "Eu perdi duas casas nessa brincadeira, olha."
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "text": "Deixa aí."
+    },
+    {
+      "start": 37.0,
+      "end": 39.0,
+      "text": "Vence do..."
+    },
+    {
+      "start": 39.0,
+      "end": 43.0,
+      "text": "Essa fé que me faz imbatível..."
+    }
+  ]
+}

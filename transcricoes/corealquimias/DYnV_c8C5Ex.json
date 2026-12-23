@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DYnV_c8C5Ex.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Se você quer atrair mais prosperidade e abertura de caminhos, existe um ritual simples."
+    },
+    {
+      "start": 3.84,
+      "end": 5.74,
+      "text": "Colocar moedas dentro dos sapatos."
+    },
+    {
+      "start": 5.74,
+      "end": 6.24,
+      "text": "Faz assim."
+    },
+    {
+      "start": 6.24,
+      "end": 8.32,
+      "text": "Pegue duas moedas do mesmo valor."
+    },
+    {
+      "start": 8.32,
+      "end": 13.32,
+      "text": "Coloque uma dentro de cada sapato, perto do calcanhar, em um lugar que não incomode ao caminhar."
+    },
+    {
+      "start": 13.32,
+      "end": 16.4,
+      "text": "Depois, calça os sapatos normalmente e declare em silêncio."
+    },
+    {
+      "start": 16.4,
+      "end": 19.1,
+      "text": "Eu caminho em direção à prosperidade todos os dias."
+    },
+    {
+      "start": 19.1,
+      "end": 22.58,
+      "text": "Meus caminhos se abrem e oportunidades começam a me encontrar."
+    },
+    {
+      "start": 22.58,
+      "end": 25.04,
+      "text": "Use essas moedas por sete dias seguidos."
+    },
+    {
+      "start": 25.04,
+      "end": 27.96,
+      "text": "Se trocar de sapato, transfira as moedas para o próximo passo."
+    },
+    {
+      "start": 27.96,
+      "end": 30.54,
+      "text": "As pés representam o movimento, direção e caminhos."
+    },
+    {
+      "start": 30.54,
+      "end": 35.84,
+      "text": "E quando você coloca uma moeda dentro do sapato, simbolicamente começa a caminhar sobre a energia da prosperidade."
+    },
+    {
+      "start": 35.84,
+      "end": 38.0,
+      "text": "Prosperidade é uma energia de fluxo."
+    },
+    {
+      "start": 38.0,
+      "end": 43.08,
+      "text": "Por isso, ao final dos sete dias, use essas moedas para comprar algo ou fazer uma doação."
+    },
+    {
+      "start": 43.08,
+      "end": 47.4,
+      "text": "O dinheiro precisa circular para abrir espaço para novas oportunidades chegarem."
+    }
+  ]
+}

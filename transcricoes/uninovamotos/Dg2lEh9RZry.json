@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dg2lEh9RZry.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Bom dia, Felipe!"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Consegui aquela condição especial de meu mundo."
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "Sabe aquela parcela de 1990?"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Eu consegui pra você."
+    },
+    {
+      "start": 16.0,
+      "end": 20.86,
+      "text": "A condição de ter me dado pra beber."
+    },
+    {
+      "start": 21.86,
+      "end": 24.86,
+      "text": "E as parcelas são a partir de sempre."
+    },
+    {
+      "start": 25.86,
+      "end": 29.86,
+      "text": "Eu quero colocar essas R$ 1.900 na sua garagem, Felipe."
+    },
+    {
+      "start": 31.86,
+      "end": 33.86,
+      "text": "Então, vamos fazer essa condição."
+    },
+    {
+      "start": 33.86,
+      "end": 34.86,
+      "text": "Vem pra cá."
+    }
+  ]
+}

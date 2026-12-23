@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/De65L9mJdhY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.46,
+      "text": "Uma única fala de um presidente pode aumentar o preço do seu pãozinho."
+    },
+    {
+      "start": 3.46,
+      "end": 8.46,
+      "text": "Quando um líder mundial decide sobre políticas fiscais ou entra em uma disputa comercial,"
+    },
+    {
+      "start": 8.46,
+      "end": 12.96,
+      "text": "os efeitos vão parar direto na sua rotina, do supermercado até na conta de energia."
+    },
+    {
+      "start": 12.96,
+      "end": 17.76,
+      "text": "O dólar sobe, produtos importados encarecem e até a carne do churrasco pode sumir porque"
+    },
+    {
+      "start": 17.76,
+      "end": 19.92,
+      "text": "lá do outro lado do mundo mudou uma regra."
+    }
+  ]
+}

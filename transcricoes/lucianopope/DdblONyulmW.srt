@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:02,900
+Tem uma coisa que dono de empresa não quer que outro dono descubra.
+
+2
+00:00:02,900 --> 00:00:06,440
+Existe um relatório que chega no WhatsApp do dono mostrando com nome e sobrenome
+
+3
+00:00:06,440 --> 00:00:09,080
+quem do time produz duas horas por dia e recebe por oito.
+
+4
+00:00:09,080 --> 00:00:11,880
+Mostra em qual setor está sobrando gente, em qual está faltando
+
+5
+00:00:11,880 --> 00:00:14,240
+e o valor em reais que aquele mês custou de prejuízo.
+
+6
+00:00:14,240 --> 00:00:14,980
+Chama-se Bosswear.
+
+7
+00:00:14,980 --> 00:00:16,240
+Nos Estados Unidos já é padrão.
+
+8
+00:00:16,240 --> 00:00:17,980
+Aqui quem descobri primeiro sai na frente.
+
+9
+00:00:17,980 --> 00:00:19,280
+Quem descobri por último quebra.

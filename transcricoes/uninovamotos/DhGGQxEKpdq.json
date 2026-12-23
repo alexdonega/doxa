@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhGGQxEKpdq.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.62,
+      "text": "Rapaziada, eu estou aqui para falar com vocês um assunto bastante interessante que poucos"
+    },
+    {
+      "start": 4.62,
+      "end": 6.56,
+      "text": "motorcyclistas se atentam."
+    },
+    {
+      "start": 6.56,
+      "end": 11.2,
+      "text": "Eu trabalho no rame de motocicleta há 16 anos e já vi diversas motos que eu entrego"
+    },
+    {
+      "start": 11.2,
+      "end": 17.74,
+      "text": "em perfeito estado, tanto zero tonos quanto seminova, faço a coisa assim de 6, 8, 10"
+    },
+    {
+      "start": 17.74,
+      "end": 20.44,
+      "text": "meses, a moto parece que tem 10 anos de uso."
+    },
+    {
+      "start": 20.44,
+      "end": 24.96,
+      "text": "Nós motorcyclistas temos que ter a consciência que a gente mora num país tropical, que"
+    },
+    {
+      "start": 24.96,
+      "end": 26.52,
+      "text": "a gente mora de frente para o mar."
+    },
+    {
+      "start": 26.52,
+      "end": 33.0,
+      "text": "Então você que está adicurando sua motocicleta, seja uma 160, uma 200 cc, uma 1.600 cc, não"
+    },
+    {
+      "start": 33.0,
+      "end": 36.36,
+      "text": "deixem de fazer um serviço de vitrificação."
+    },
+    {
+      "start": 36.36,
+      "end": 40.72,
+      "text": "Aqui não em nova moto a gente tem um serviço de qualidade, a gente tem mão de obra especializada,"
+    },
+    {
+      "start": 40.72,
+      "end": 45.36,
+      "text": "vocês já tiram sua moto daqui vitrificada, em que é melhor, dentro do financiamento."
+    },
+    {
+      "start": 45.36,
+      "end": 49.28,
+      "text": "Consulte aqui para as mais informações e não deixe a sua queridinha transformar"
+    },
+    {
+      "start": 49.28,
+      "end": 50.92,
+      "text": "numa ân coragem na via."
+    },
+    {
+      "start": 50.92,
+      "end": 51.52,
+      "text": "Vem comigo."
+    }
+  ]
+}

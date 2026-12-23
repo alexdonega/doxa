@@ -1,0 +1,138 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/De2DY4qhVo4.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.04,
+      "text": "Na Flórida, o imposto do seu imóvel vai a voto, literalmente."
+    },
+    {
+      "start": 5.04,
+      "end": 10.68,
+      "text": "Enquanto o Brasil escolhe o presidente no dia 25, a Flórida vota no dia 3 de novembro."
+    },
+    {
+      "start": 10.68,
+      "end": 13.56,
+      "text": "E na cédula daqui não tem só candidato."
+    },
+    {
+      "start": 13.56,
+      "end": 17.16,
+      "text": "Tem uma pergunta sobre o imposto que todo dono de imóvel paga."
+    },
+    {
+      "start": 17.16,
+      "end": 19.12,
+      "text": "Chama a Terceira Emenda."
+    },
+    {
+      "start": 19.12,
+      "end": 22.56,
+      "text": "Ela aumenta a isenção de quem mora no imóvel"
+    },
+    {
+      "start": 22.56,
+      "end": 27.32,
+      "text": "e para o imóvel de investimento, que é o caso de quem compra morando no Brasil,"
+    },
+    {
+      "start": 27.44,
+      "end": 33.6,
+      "text": "ela corta pela metade o teto de aumento do valor que serve como base para esse imposto,"
+    },
+    {
+      "start": 33.6,
+      "end": 36.2,
+      "text": "de 10% ao ano para 5%."
+    },
+    {
+      "start": 36.2,
+      "end": 42.16,
+      "text": "E para passar, maioria não basta, precisa de 60% dos votos."
+    },
+    {
+      "start": 42.16,
+      "end": 46.92,
+      "text": "É a mesma trava que protege outra coisa que o brasileiro adora aqui."
+    },
+    {
+      "start": 46.92,
+      "end": 50.88,
+      "text": "A Flórida não cobra imposto de renda estadual de pessoa física."
+    },
+    {
+      "start": 50.88,
+      "end": 56.84,
+      "text": "Está na constituição do Estado e governador nenhum muda isso sozinho."
+    },
+    {
+      "start": 56.96,
+      "end": 61.12,
+      "text": "No Brasil a gente passa o ano de eleição esperando para saber"
+    },
+    {
+      "start": 61.12,
+      "end": 63.12,
+      "text": "qual vai ser a regra do imposto."
+    },
+    {
+      "start": 63.12,
+      "end": 68.2,
+      "text": "Aqui a regra que mais pesa para o investidor não troca junto com o governo."
+    },
+    {
+      "start": 68.2,
+      "end": 71.88,
+      "text": "Isso quer dizer que aqui não se paga imposto? Paga."
+    },
+    {
+      "start": 71.88,
+      "end": 76.84,
+      "text": "Tem imposto todo ano sobre imóvel e tem imposto federal sobre o aluguel."
+    },
+    {
+      "start": 76.84,
+      "end": 80.36,
+      "text": "Eu te mostro essa conta antes de comprar, não depois."
+    },
+    {
+      "start": 80.36,
+      "end": 84.24,
+      "text": "E eu não tenho bola de cristal, não sei se é em mim ainda passa."
+    },
+    {
+      "start": 84.36,
+      "end": 90.52,
+      "text": "O que eu sei é que acima de 500 mil dólares o imposto entra nessa estratégia"
+    },
+    {
+      "start": 90.52,
+      "end": 93.96,
+      "text": "e na estratégia que vem antes do imóvel."
+    },
+    {
+      "start": 93.96,
+      "end": 96.2,
+      "text": "Se isso fez sentido faz três coisas."
+    },
+    {
+      "start": 96.2,
+      "end": 100.76,
+      "text": "Primeiro toque em Saiba Mais e conta o seu cenário para a minha equipe."
+    },
+    {
+      "start": 100.76,
+      "end": 106.84,
+      "text": "Segundo, manda esse vídeo para aquele amigo que jura que imposto é igual em todo lugar."
+    },
+    {
+      "start": 106.84,
+      "end": 112.44,
+      "text": "E terceiro, me segue que no dia 4 de novembro eu te conto esse resultado."
+    }
+  ]
+}

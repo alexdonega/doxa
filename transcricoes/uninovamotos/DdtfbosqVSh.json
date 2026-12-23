@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DdtfbosqVSh.mp4",
+  "segments": [
+    {
+      "start": 1.14,
+      "end": 9.94,
+      "text": "Então pessoal, um bordo de novidade aí, mais uma braba para nosso toque é que ele está do bom filho à casa torna"
+    },
+    {
+      "start": 9.94,
+      "end": 20.14,
+      "text": "O moto já foi de nosso toque, enquanto que a gente retornou à loja, fez a troca aí dessa linda Z900, ano 2021"
+    },
+    {
+      "start": 21.14,
+      "end": 29.14,
+      "text": "A moto aí com esse detalhe de chassi vermelho, deixa a moto mais esportiva"
+    },
+    {
+      "start": 29.14,
+      "end": 38.14,
+      "text": "2 período zero, ano 2021, galera, tá apenas 23 mil quilos rodado"
+    },
+    {
+      "start": 38.14,
+      "end": 49.05,
+      "text": "Vamos ver aquele processo de aparação que todos vocês já conhecem e deve ir disponível aqui no nosso toque"
+    }
+  ]
+}

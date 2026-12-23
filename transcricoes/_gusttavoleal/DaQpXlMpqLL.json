@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DaQpXlMpqLL.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "text": "O padreiro brasileiro fatura mais que médico postando no Instagram."
+    },
+    {
+      "start": 2.9,
+      "end": 3.9,
+      "text": "E não é sorte."
+    },
+    {
+      "start": 3.9,
+      "end": 6.7,
+      "text": "Ele descobriu uma coisa que a maioria dos empresários ainda não entendeu."
+    },
+    {
+      "start": 6.7,
+      "end": 10.22,
+      "text": "Quem aparece vende, quem se esconde atrás do trabalho duro fica travado."
+    },
+    {
+      "start": 10.22,
+      "end": 14.26,
+      "text": "Hoje o mercado paga quem tem audiência, você pode ter a melhor empresa do bairro"
+    },
+    {
+      "start": 14.26,
+      "end": 18.34,
+      "text": "e ganhar menos que um moleque de 22 anos com um celular na mão."
+    },
+    {
+      "start": 18.34,
+      "end": 21.58,
+      "text": "Trabalhar calado virou o caminho mais curto para ficar pobre."
+    }
+  ]
+}

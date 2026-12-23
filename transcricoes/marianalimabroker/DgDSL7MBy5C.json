@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgDSL7MBy5C.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.54,
+      "text": "O mercado de luxo bateu um récord de vendas esse ano."
+    },
+    {
+      "start": 5.54,
+      "end": 6.54,
+      "text": "Por quê?"
+    },
+    {
+      "start": 6.54,
+      "end": 9.62,
+      "text": "Porque quem tem dinheiro na mão está comprando tudo à vista."
+    },
+    {
+      "start": 9.62,
+      "end": 12.06,
+      "text": "Eles sabem de uma regra básica."
+    },
+    {
+      "start": 12.06,
+      "end": 17.86,
+      "text": "O preço de hoje, mesmo com juros altos, é a peixincha de amanhã."
+    },
+    {
+      "start": 17.86,
+      "end": 21.74,
+      "text": "Quando o crédito ficar barato de novo, todo mundo vai querer comprar ao mesmo tempo."
+    },
+    {
+      "start": 21.74,
+      "end": 24.54,
+      "text": "E adivinha o que vai acontecer com os preços."
+    },
+    {
+      "start": 24.54,
+      "end": 28.62,
+      "text": "A verdade é que eles disparam."
+    },
+    {
+      "start": 28.62,
+      "end": 37.56,
+      "text": "Quem compra agora foge da guerra de lances e garante a valorização mais agressiva da década."
+    },
+    {
+      "start": 37.56,
+      "end": 40.06,
+      "text": "É o jogo da antespação."
+    },
+    {
+      "start": 40.06,
+      "end": 48.34,
+      "text": "Comenta aqui a palavra estratégia e eu te mando os bairros que estão recebendo essa enxurrada"
+    },
+    {
+      "start": 48.34,
+      "end": 49.14,
+      "text": "de dinheiro agora."
+    }
+  ]
+}

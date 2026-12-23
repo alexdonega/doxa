@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DeEpEShjPce.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "E vamos exercer o que todo cidadão deveria fazer hoje, o direito de votar."
+    },
+    {
+      "start": 5.0,
+      "end": 11.08,
+      "text": "É um exercício de cidadania que todo brasileiro brasileiro deveria adotar, ensinar e proliferar."
+    },
+    {
+      "start": 11.08,
+      "end": 14.64,
+      "text": "E isso não tem a ver com direito, esquerda, centro."
+    },
+    {
+      "start": 14.64,
+      "end": 16.96,
+      "text": "Isso realmente tem a ver com o futuro."
+    },
+    {
+      "start": 16.96,
+      "end": 21.88,
+      "text": "Porque votar para presidente, meu povo, sem escolher um governador no seu estado,"
+    },
+    {
+      "start": 21.88,
+      "end": 28.2,
+      "text": "que comande recentemente o executivo, é colocar um estado amigo dentro dos objetivos de execução."
+    },
+    {
+      "start": 28.2,
+      "end": 34.2,
+      "text": "Você não escolher um deputado federal decente para poder conduzir a casa legislativa sobre quem"
+    },
+    {
+      "start": 34.2,
+      "end": 41.32,
+      "text": "comandam as leis no nosso país, é pedir para continuidade de um Supremo Tribunal Federal desgovernado."
+    },
+    {
+      "start": 41.32,
+      "end": 47.72,
+      "text": "Ou permanecendo uma jurispracia, que é o que a gente vive hoje, comandados por um Supremo Tribunal Federal"
+    },
+    {
+      "start": 47.72,
+      "end": 49.92,
+      "text": "e não por um órgão executivo."
+    },
+    {
+      "start": 49.92,
+      "end": 55.28,
+      "text": "Não dar a um deputado estadual a possibilidade de se alinhar com o seu governo do estado"
+    },
+    {
+      "start": 55.28,
+      "end": 60.04,
+      "text": "e também a um despreparo. A gente tem que ter partidarismo, da onde a gente tem que levar isso."
+    },
+    {
+      "start": 60.04,
+      "end": 64.56,
+      "text": "E os senadores, que são exatamente quem vão comandar nos próximos 8 anos."
+    },
+    {
+      "start": 64.56,
+      "end": 70.28,
+      "text": "São dois senadores, a parte que conduz a fidelidade de proteger a nossa constituição."
+    },
+    {
+      "start": 70.28,
+      "end": 73.92,
+      "text": "Então temos que nos preparar, temos que nos responsabilizar."
+    },
+    {
+      "start": 73.92,
+      "end": 81.76,
+      "text": "E no Lebranco, meu povo, não adianta você deixar de votar ou se abstrair do direito de votar para depois julgar."
+    }
+  ]
+}

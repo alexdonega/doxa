@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DV1N1JUkx15.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.34,
+      "text": "Março, em Miami, parece três cidades acontecendo ao mesmo tempo."
+    },
+    {
+      "start": 4.34,
+      "end": 7.92,
+      "text": "Tem Miami Open, Ultra, Spring Break e Caleochio,"
+    },
+    {
+      "start": 7.92,
+      "end": 9.78,
+      "text": "exprimidos no mesmo calendário."
+    },
+    {
+      "start": 9.78,
+      "end": 13.68,
+      "text": "E isso transforma a cidade num imanglobal de turista,"
+    },
+    {
+      "start": 13.68,
+      "end": 17.08,
+      "text": "creator, fã de esporte e gente atrás de experiência."
+    },
+    {
+      "start": 17.08,
+      "end": 18.18,
+      "text": "Só que não é só festa."
+    },
+    {
+      "start": 18.18,
+      "end": 21.6,
+      "text": "Hotel Lota, passagem aperta, trânsito pesa."
+    },
+    {
+      "start": 21.6,
+      "end": 24.04,
+      "text": "E a cidade ganha uma sensação de urgência"
+    },
+    {
+      "start": 24.04,
+      "end": 26.14,
+      "text": "que puxa ainda mais a atenção do mundo."
+    },
+    {
+      "start": 26.14,
+      "end": 28.44,
+      "text": "Miami deixa de ser só destino de praia"
+    },
+    {
+      "start": 28.44,
+      "end": 34.46,
+      "text": "e vira palco contínuo, esporte, música, cultura latina e luxo."
+    },
+    {
+      "start": 34.46,
+      "end": 36.22,
+      "text": "Por isso tanta gente tá indo pra lá."
+    },
+    {
+      "start": 36.22,
+      "end": 39.62,
+      "text": "Não é uma viagem, é acesso a um centro de movimento global."
+    }
+  ]
+}

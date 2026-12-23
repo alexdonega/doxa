@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhAkeJwRp-d.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": "Argentina passou 11 anos proibindo o cidadão de tirar dólar do país."
+    },
+    {
+      "start": 4.32,
+      "end": 5.4,
+      "text": "11 anos."
+    },
+    {
+      "start": 5.4,
+      "end": 10.08,
+      "text": "Uma geração inteira, vendo o peso derreter na mão sem conseguir trocar por moeda forte."
+    },
+    {
+      "start": 10.08,
+      "end": 13.04,
+      "text": "Quem tinha ativo em dólar antes do cepo, atravessou."
+    },
+    {
+      "start": 13.04,
+      "end": 14.72,
+      "text": "Quem não tinha, virou refém."
+    },
+    {
+      "start": 14.72,
+      "end": 16.92,
+      "text": "E olha, não foi golpe, não foi ditadura."
+    },
+    {
+      "start": 16.92,
+      "end": 21.56,
+      "text": "Foi decreto, canetada, publicado no Diário Oficial numa sexta à noite."
+    },
+    {
+      "start": 21.56,
+      "end": 25.76,
+      "text": "O brasileiro que acha que aqui é diferente, está apostando o patrimônio da família nessa fé."
+    },
+    {
+      "start": 25.76,
+      "end": 27.6,
+      "text": "Argentina também achava."
+    }
+  ]
+}

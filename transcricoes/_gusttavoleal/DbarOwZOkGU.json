@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbarOwZOkGU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.62,
+      "text": "empresário gasta 8 horas gravando conteúdo."
+    },
+    {
+      "start": 2.62,
+      "end": 3.8,
+      "text": "Eu gasto 8 minutos."
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "text": "A diferença?"
+    },
+    {
+      "start": 4.8,
+      "end": 9.72,
+      "text": "Uma foto sua vira 30 vídeos por mês, distribuídos com inteligência artificial, para bater 1 milhão"
+    },
+    {
+      "start": 9.72,
+      "end": 11.48,
+      "text": "de views em 90 dias."
+    },
+    {
+      "start": 11.48,
+      "end": 14.08,
+      "text": "Você não grava, não aparece, não edita."
+    },
+    {
+      "start": 14.08,
+      "end": 18.08,
+      "text": "Enquanto seu concorrente está travado na frente da câmera, seu rosto já está rodando"
+    },
+    {
+      "start": 18.08,
+      "end": 19.08,
+      "text": "o Brasil inteiro."
+    },
+    {
+      "start": 19.08,
+      "end": 23.64,
+      "text": "Quem ainda acha que precisa gravar vídeo para viralizar em 2026 está jogando dinheiro"
+    },
+    {
+      "start": 23.64,
+      "end": 24.64,
+      "text": "e tempo fora."
+    },
+    {
+      "start": 24.64,
+      "end": 25.64,
+      "text": "Quer isso também?"
+    },
+    {
+      "start": 25.64,
+      "end": 26.64,
+      "text": "Só comentar."
+    },
+    {
+      "start": 26.64,
+      "end": 29.24,
+      "text": "Eu te mostro como viralizar com uma foto."
+    }
+  ]
+}

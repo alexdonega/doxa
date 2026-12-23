@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfP0HpcpiJt.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "Em 18 meses, estrangeiros compraram 49% dos lançamentos no sul da Flórida."
+    },
+    {
+      "start": 5.2,
+      "end": 9.52,
+      "text": "Metade de cada prédio novo em pré-construção foi garantida por investidores globais."
+    },
+    {
+      "start": 9.52,
+      "end": 14.32,
+      "text": "O bloco latino lidera as buscas e o investidor brasileiro disputa as melhores unidades com"
+    },
+    {
+      "start": 14.32,
+      "end": 16.0,
+      "text": "argentinos e colombianos."
+    },
+    {
+      "start": 16.0,
+      "end": 23.44,
+      "text": "Em 2025 foram 5.300 imóveis e 4,4 bilhões de dólares em compras internacionais só"
+    },
+    {
+      "start": 23.44,
+      "end": 24.68,
+      "text": "no sul da Flórida."
+    },
+    {
+      "start": 24.68,
+      "end": 27.44,
+      "text": "Quem se antecipa garante o topo do ranking em Miami."
+    },
+    {
+      "start": 27.44,
+      "end": 28.72,
+      "text": "Quem exita fica de fora."
+    }
+  ]
+}

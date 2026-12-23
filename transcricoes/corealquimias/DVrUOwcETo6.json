@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DVrUOwcETo6.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.58,
+      "text": "Você já viu esse ritual do alho que está viralizando nas redes sociais?"
+    },
+    {
+      "start": 3.58,
+      "end": 10.0,
+      "text": "Muita gente acha que é só modinha, mas o alho tem uma frequência tão forte que é conhecido por absorver cargas densas"
+    },
+    {
+      "start": 10.0,
+      "end": 13.4,
+      "text": "e quebrar padrões de energia negativa que esteja grudada em você."
+    },
+    {
+      "start": 13.4,
+      "end": 14.48,
+      "text": "O ritual é simples."
+    },
+    {
+      "start": 14.48,
+      "end": 20.92,
+      "text": "Pegue um dente de alho com casca e passe do alto da cabeça até seus pés mentalizando que toda negatividade está sendo puxada."
+    },
+    {
+      "start": 20.92,
+      "end": 27.32,
+      "text": "Depois, jogue o alho no vaso sanitário e descarga dizendo que toda a energia ruim seja levada pela água agora."
+    },
+    {
+      "start": 27.32,
+      "end": 29.04,
+      "text": "O alho é um repelente natural."
+    },
+    {
+      "start": 29.04,
+      "end": 31.92,
+      "text": "Ele espanta para as itas energéticos do seu campo."
+    },
+    {
+      "start": 31.92,
+      "end": 36.76,
+      "text": "O vaso sanitário serve como um ponto de descarte imediato, mandando essa carga para longe de você."
+    },
+    {
+      "start": 36.76,
+      "end": 41.68,
+      "text": "Faça isso sempre que sentir que o seu caminho está travado ou que as pessoas ao seu redor estão muito pesadas."
+    }
+  ]
+}

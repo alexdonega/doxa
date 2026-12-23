@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dd4RifEBFvG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": "Brasileiro não perde dinheiro fora só porque escolhe mal."
+    },
+    {
+      "start": 4.32,
+      "end": 9.52,
+      "text": "Pede porque leva os mesmos erros de sempre para outro país."
+    },
+    {
+      "start": 9.52,
+      "end": 13.28,
+      "text": "Médio, pressa, confiança cega no que parece seguro."
+    },
+    {
+      "start": 13.28,
+      "end": 18.28,
+      "text": "Muita gente acha que é só tirar o dinheiro do Brasil e você já está protegido."
+    },
+    {
+      "start": 18.28,
+      "end": 19.48,
+      "text": "Não está."
+    },
+    {
+      "start": 19.48,
+      "end": 24.68,
+      "text": "Se você entra sem entender costo, regra, imposto ou o próprio produto,"
+    },
+    {
+      "start": 24.68,
+      "end": 28.72,
+      "text": "o prejuízo só muda de endereço."
+    },
+    {
+      "start": 28.72,
+      "end": 32.48,
+      "text": "Tem brasileiro que entra no impulso porque ouviu alguém falar"
+    },
+    {
+      "start": 32.48,
+      "end": 36.28,
+      "text": "e tem quem acha que deixar parado é prudência,"
+    },
+    {
+      "start": 36.28,
+      "end": 39.08,
+      "text": "quando isso também corrói seu patrimônio."
+    },
+    {
+      "start": 39.08,
+      "end": 41.92,
+      "text": "O ponto não é simplesmente estar fora,"
+    },
+    {
+      "start": 41.92,
+      "end": 46.24,
+      "text": "o ponto é decidir no emocional e chamar isso de estratégia."
+    },
+    {
+      "start": 46.24,
+      "end": 49.52,
+      "text": "Patrimônio em dólar, não corrige erro de comportamento."
+    },
+    {
+      "start": 49.52,
+      "end": 52.52,
+      "text": "Só deixa o erro internacional."
+    }
+  ]
+}

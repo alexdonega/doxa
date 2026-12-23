@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dg0Pjm7B1OY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.54,
+      "text": "Miami tem 114 prédios em pré-construção agora"
+    },
+    {
+      "start": 3.54,
+      "end": 6.84,
+      "text": "e 66 deles já estão vendendo unidade neste momento"
+    },
+    {
+      "start": 6.84,
+      "end": 12.04,
+      "text": "São 413 apartamentos disputando o mesmo comprador estrangeiro tudo ao mesmo tempo"
+    },
+    {
+      "start": 12.04,
+      "end": 15.58,
+      "text": "Filtrar tantas opções exige máxima especialização"
+    },
+    {
+      "start": 15.58,
+      "end": 22.18,
+      "text": "Quem tem acesso via servera real estate com 115 condomínios exclusivos e 22 bilhões em vendas"
+    },
+    {
+      "start": 22.18,
+      "end": 23.9,
+      "text": "Escolhe o prédio certo pra você"
+    },
+    {
+      "start": 23.9,
+      "end": 28.62,
+      "text": "Comprar no meio dessa enxurrada sem alguém que conhece prédio por prédio é rifar seu patrimônio"
+    }
+  ]
+}

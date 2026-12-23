@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DQmvsQTEhA9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Quem vive de moto sabe, tem coisa que o carro nunca vai te dar."
+    },
+    {
+      "start": 3.1,
+      "end": 6.12,
+      "text": "O vento na cara não é só sensação, é a dopamina pura."
+    },
+    {
+      "start": 6.12,
+      "end": 8.44,
+      "text": "A curva bem feita é quase uma meditação."
+    },
+    {
+      "start": 8.44,
+      "end": 12.16,
+      "text": "O ronco do motor não é barulho, é trilha sonora de liberdade."
+    },
+    {
+      "start": 12.16,
+      "end": 16.24,
+      "text": "E o mais curioso, o quanto mais o piloto se arrisca, mais calmo ele fica, porque a moto"
+    },
+    {
+      "start": 16.24,
+      "end": 17.24,
+      "text": "exige presença."
+    },
+    {
+      "start": 17.24,
+      "end": 21.16,
+      "text": "Tem gente que vê moto como perigo, mas pra quem entende é terapia de duas rodas."
+    }
+  ]
+}

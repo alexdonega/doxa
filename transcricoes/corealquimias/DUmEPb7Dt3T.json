@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DUmEPb7Dt3T.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.32,
+      "text": "Você sabia que cada fase da Lua pode te trazer um benefício diferente?"
+    },
+    {
+      "start": 3.32,
+      "end": 6.14,
+      "text": "A Lua influencia diretamente a energia dos rituais."
+    },
+    {
+      "start": 6.14,
+      "end": 10.84,
+      "text": "Quando você ignora a fase lunar, pode até estar fazendo tudo certo, mas no tempo errado"
+    },
+    {
+      "start": 10.84,
+      "end": 12.42,
+      "text": "e isso trava os resultados."
+    },
+    {
+      "start": 12.42,
+      "end": 14.06,
+      "text": "Na Lua Nova é hora de plantar."
+    },
+    {
+      "start": 14.06,
+      "end": 17.68,
+      "text": "Use para novos projetos e intenções que você quer que naçam do zero."
+    },
+    {
+      "start": 17.68,
+      "end": 20.12,
+      "text": "Na Lua Crescente, o foco é a expansão."
+    },
+    {
+      "start": 20.12,
+      "end": 24.36,
+      "text": "É a fase ideal para acelerar negócios, atrair dinheiro e crescimento rápido."
+    },
+    {
+      "start": 24.36,
+      "end": 26.52,
+      "text": "A Lua Cheia é o ápice do poder."
+    },
+    {
+      "start": 26.52,
+      "end": 31.76,
+      "text": "Use para rituais de amor, magnetismo e para carregar seus cristais com força total."
+    },
+    {
+      "start": 31.76,
+      "end": 34.04,
+      "text": "Já a Lua Minguante é para limpeza."
+    },
+    {
+      "start": 34.04,
+      "end": 38.84,
+      "text": "É o momento de banir o que não serve mais, afastar a inveja e encerrar ciclos."
+    },
+    {
+      "start": 38.84,
+      "end": 41.84,
+      "text": "Antes de qualquer ritual, consulte o calendário lunar."
+    },
+    {
+      "start": 41.84,
+      "end": 45.32,
+      "text": "Alinhar o pedido com a fase certa muda completamente o resultado."
+    }
+  ]
+}

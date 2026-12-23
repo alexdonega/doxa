@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DUCok4UDMOE.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": "Como é que some 17 bilhões sem alguém carregar saco de dinheiro?"
+    },
+    {
+      "start": 4.32,
+      "end": 7.28,
+      "text": "Foi assim que essa fraude do Banco Master chamou a atenção."
+    },
+    {
+      "start": 7.28,
+      "end": 12.02,
+      "text": "A investigação aponta um truque que parece com estabilidade, mas funciona como golpe."
+    },
+    {
+      "start": 12.02,
+      "end": 15.64,
+      "text": "Criar operações de crédito que na prática não tinha um lastro."
+    },
+    {
+      "start": 15.64,
+      "end": 19.46,
+      "text": "Tipo vender uma carteira de empréstimos como se fosse um ativo valioso."
+    },
+    {
+      "start": 19.46,
+      "end": 23.22,
+      "text": "Só que o dinheiro a receber não existia do jeito que estava no papel."
+    },
+    {
+      "start": 23.22,
+      "end": 25.34,
+      "text": "E o mais perigoso é o efeito dominó."
+    },
+    {
+      "start": 25.34,
+      "end": 30.16,
+      "text": "Quando um banco negocia isso, com outro não é um problema de mais gente porque vira ativo circulante."
+    },
+    {
+      "start": 30.16,
+      "end": 32.1,
+      "text": "Se era tão grande, por que não travou no começo?"
+    },
+    {
+      "start": 32.1,
+      "end": 35.66,
+      "text": "Porque fraude financeira boa não parece crime, parece procedimento."
+    },
+    {
+      "start": 35.66,
+      "end": 40.14,
+      "text": "Desconfia de rentabilidade tranquila e de balanço bonito demais."
+    },
+    {
+      "start": 40.14,
+      "end": 43.5,
+      "text": "O risco real é o costume estarno que não dá pra ver o lastro."
+    }
+  ]
+}

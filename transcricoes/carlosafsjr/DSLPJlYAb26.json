@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DSLPJlYAb26.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "A Passoquita lançada pela Santa Helena é até hoje considerada o doce mais nostálgico do Brasil."
+    },
+    {
+      "start": 5.5,
+      "end": 10.2,
+      "text": "O sucesso é tão grande que inspirou novas versões, como cremosa e zero açúcar."
+    },
+    {
+      "start": 10.2,
+      "end": 13.9,
+      "text": "Mesmo competindo com novidades importadas quase 40 anos depois,"
+    },
+    {
+      "start": 13.9,
+      "end": 18.4,
+      "text": "a marca ainda representa aquele mesmo gostinho de infância para milhões de brasileiros."
+    }
+  ]
+}

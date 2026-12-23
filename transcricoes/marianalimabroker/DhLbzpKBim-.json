@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhLbzpKBim-.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.44,
+      "text": "coisas que ninguém te conta sobre Miami, mas eu te conto. Você sabia que a língua principal"
+    },
+    {
+      "start": 5.44,
+      "end": 10.0,
+      "text": "na cidade não é o inglês, mas é o espanhol? Quando a gente se mudou pra Miami, o nome do"
+    },
+    {
+      "start": 10.0,
+      "end": 16.08,
+      "text": "meu marido é Marcelo e ele adora uma lavanderia, mas o dono da lavanderia ficava absolutamente"
+    },
+    {
+      "start": 16.08,
+      "end": 20.38,
+      "text": "louco quando Marcelo chegava lá e naquela época ele não sabia falar em espanhol, até"
+    },
+    {
+      "start": 20.38,
+      "end": 25.24,
+      "text": "que um dia ele olhou bem pra cara do Marcelo e perguntou se você não sabe falar espanhol,"
+    },
+    {
+      "start": 25.24,
+      "end": 29.64,
+      "text": "porque que seu nome é Marcelo? Número 2, você que gosta de cruzeiro presta atenção."
+    },
+    {
+      "start": 29.64,
+      "end": 35.28,
+      "text": "Miami tem o maior número de navios entrando e saindo da cidade e sabe o que é melhor de tudo"
+    },
+    {
+      "start": 35.28,
+      "end": 41.52,
+      "text": "isso? São as atrações que acontecem na cidade ao redor desse volume de turistas que a gente tem."
+    },
+    {
+      "start": 41.52,
+      "end": 47.16,
+      "text": "Hoje em dia a região de downtown tem a maior atratividade pra esse tipo de turista. Número 3,"
+    },
+    {
+      "start": 47.16,
+      "end": 51.84,
+      "text": "a gente não tem imposto de renda estadual. Diferente dos outros estados,"
+    },
+    {
+      "start": 51.84,
+      "end": 57.36,
+      "text": "Estados Unidos, aonde você paga o imposto federal e o estadual? Na Flórida, o estadual fica no"
+    },
+    {
+      "start": 57.36,
+      "end": 63.0,
+      "text": "local e por fim, todo mundo comenta como os alugueis em Miami são altos. Agora você já pensou que"
+    },
+    {
+      "start": 63.0,
+      "end": 69.0,
+      "text": "esse aluguel pode ser a sua maquininha de fazer dinheiro? Miami é hoje o lugar que oferece o maior"
+    },
+    {
+      "start": 69.0,
+      "end": 74.92,
+      "text": "retorno de aluguel, especialmente em propriedades que fazem curta temporada. Se você tem interesse"
+    },
+    {
+      "start": 74.92,
+      "end": 79.48,
+      "text": "em fazer um investimento que tenha uma renda completamente diferente de todo o mercado,"
+    },
+    {
+      "start": 79.48,
+      "end": 81.0,
+      "text": "me manda apojo uma mensagem."
+    }
+  ]
+}

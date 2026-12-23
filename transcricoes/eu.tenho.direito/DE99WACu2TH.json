@@ -1,0 +1,123 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DE99WACu2TH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "text": "novo golpe para acessar a sua conta bancária."
+    },
+    {
+      "start": 2.9,
+      "end": 7.18,
+      "text": "Eles compram seus dados no mercado paralelo e sabem qual banco você tem conta."
+    },
+    {
+      "start": 7.18,
+      "end": 11.18,
+      "text": "A partir daí eles baixam o aplicativo desse banco e ficam tentando fazer o login com a"
+    },
+    {
+      "start": 11.18,
+      "end": 14.16,
+      "text": "sem errada mesmo para causar o bloqueio da sua conta."
+    },
+    {
+      "start": 14.16,
+      "end": 18.5,
+      "text": "A partir daí eles vão ligar para você se passando pelo seu banco dizendo que sua conta"
+    },
+    {
+      "start": 18.5,
+      "end": 22.2,
+      "text": "foi bloqueada por segurança e se você tentar acessar vai ver que realmente está"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "bloqueada."
+    },
+    {
+      "start": 23.2,
+      "end": 27.42,
+      "text": "Então eles vão te passar algumas orientações para te ajudar a desbloquear a conta mas"
+    },
+    {
+      "start": 27.42,
+      "end": 33.02,
+      "text": "na verdade eles estarão configurando um outro dispositivo para ter acesso a sua conta e se"
+    },
+    {
+      "start": 33.02,
+      "end": 36.74,
+      "text": "você der as confirmações eles vão acessar sua conta bancária."
+    },
+    {
+      "start": 36.74,
+      "end": 41.42,
+      "text": "Então para não cair é simples banco nenhum vai ligar para você para te passar qualquer"
+    },
+    {
+      "start": 41.42,
+      "end": 43.3,
+      "text": "tipo de informação nesse sentido."
+    },
+    {
+      "start": 43.3,
+      "end": 47.94,
+      "text": "Se realmente bloquear sua conta eles vão deixar bloqueado e vão esperar você entrar em contato"
+    },
+    {
+      "start": 47.94,
+      "end": 53.38,
+      "text": "com eles para fazer o desbloqueio para entender o que aconteceu e jamais acesse aplicativo"
+    },
+    {
+      "start": 53.38,
+      "end": 56.58,
+      "text": "enquanto você está em ligação de suposto banco."
+    },
+    {
+      "start": 56.58,
+      "end": 60.98,
+      "text": "Isso porque se o golpista estiver dentro da sua conta e você acessar no momento da ligação"
+    },
+    {
+      "start": 60.98,
+      "end": 64.98,
+      "text": "e ele fizer alguma operação o banco depois vai dizer que foi você que fez porque tem"
+    },
+    {
+      "start": 64.98,
+      "end": 67.94,
+      "text": "um registro do seu acesso naquele mesmo momento."
+    },
+    {
+      "start": 67.94,
+      "end": 72.42,
+      "text": "Então não faça isso não clique em links dovidosos e desliga esse tipo de chamada."
+    },
+    {
+      "start": 72.42,
+      "end": 76.66,
+      "text": "Um meio eficiente de não cair nesse golpe é torná-lo famoso por isso compartilhe"
+    },
+    {
+      "start": 76.66,
+      "end": 79.14,
+      "text": "esse vídeo com todo mundo e não se esquece de me seguir."
+    },
+    {
+      "start": 79.14,
+      "end": 82.86,
+      "text": "Eu sou Renato Cunha e aqui eu posto vídeos todos os dias com dicas para ajudar"
+    },
+    {
+      "start": 82.86,
+      "end": 84.42,
+      "text": "você a não cair em golpes."
+    }
+  ]
+}

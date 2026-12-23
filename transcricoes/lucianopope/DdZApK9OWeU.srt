@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,820
+Tem um setor da sua empresa com gente sobrando, tem outro aflogado e você não sabe qual é
+
+2
+00:00:03,820 --> 00:00:04,820
+qual.
+
+3
+00:00:04,820 --> 00:00:08,100
+O Bosswear mostra no dashboard onde está a ociosidade e onde está o gargalo, quem
+
+4
+00:00:08,100 --> 00:00:10,660
+precisa ser realocado e quem precisa ser demitido.
+
+5
+00:00:10,660 --> 00:00:14,120
+O interesse global por essa tecnologia cresceu 214%.
+
+6
+00:00:14,120 --> 00:00:15,360
+Seus concorrentes já descobriram.
+
+7
+00:00:15,360 --> 00:00:18,420
+Você ainda contrata mais gente para resolver problema que era de distribuição.
+
+8
+00:00:18,420 --> 00:00:20,020
+Contratar sem medir antes é a forma mais...

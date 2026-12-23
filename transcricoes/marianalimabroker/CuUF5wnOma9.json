@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/CuUF5wnOma9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "com o seu cresce, que você pode e que você não pode fazer aqui pelas regras"
+    },
+    {
+      "start": 6.4,
+      "end": 10.44,
+      "text": "dos Estados Unidos. Com o seu cresce você pode atrair,"
+    },
+    {
+      "start": 10.44,
+      "end": 16.82,
+      "text": "qualificar, indicar um cliente. Que você não pode fazer, como você não tem a"
+    },
+    {
+      "start": 16.82,
+      "end": 21.0,
+      "text": "licença dos Estados Unidos, você não pode estar presente no momento da"
+    },
+    {
+      "start": 21.0,
+      "end": 26.6,
+      "text": "compra. Mas dado que você tem o seu cresce e você está registrado, o seu"
+    },
+    {
+      "start": 26.6,
+      "end": 32.56,
+      "text": "cliente registrado com o seu nome. Com a sua licença do Brasil, a sua comissão está"
+    },
+    {
+      "start": 32.56,
+      "end": 39.4,
+      "text": "garantida e passa direto da corretora para a sua conta no Brasil."
+    }
+  ]
+}

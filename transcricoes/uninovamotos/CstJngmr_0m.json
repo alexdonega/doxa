@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/CstJngmr_0m.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "É mentira sua!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "É mentira sua!"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Mentira!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Mentira!"
+    }
+  ]
+}

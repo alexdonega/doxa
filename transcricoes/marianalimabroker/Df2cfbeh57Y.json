@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Df2cfbeh57Y.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Na Florida, herança pros filhos, zero imposto estadual."
+    },
+    {
+      "start": 3.44,
+      "end": 5.24,
+      "text": "No Brasil, até 8%."
+    },
+    {
+      "start": 5.24,
+      "end": 6.54,
+      "text": "E não é só o imposto."
+    },
+    {
+      "start": 6.54,
+      "end": 9.82,
+      "text": "No Brasil, o inventário sem planejamento trava tudo."
+    },
+    {
+      "start": 9.82,
+      "end": 13.44,
+      "text": "Os filhos ficam meses ou anos sem acessar o patrimônio,"
+    },
+    {
+      "start": 13.44,
+      "end": 16.94,
+      "text": "pagando advogado, cartório e vendo o dinheiro derreter."
+    },
+    {
+      "start": 16.94,
+      "end": 19.74,
+      "text": "Na Florida, com a estrutura certa de planejamento,"
+    },
+    {
+      "start": 19.74,
+      "end": 22.7,
+      "text": "a transferência é direta, em dólar protegida."
+    },
+    {
+      "start": 22.7,
+      "end": 26.2,
+      "text": "Quem não diversifica patrimônio tá deixando problema pros filhos."
+    }
+  ]
+}

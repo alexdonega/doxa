@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfIKvi3hE_X.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.86,
+      "text": "O maior obstáculo pra comprar em Miami não é o dólar, é achar que você precisa de visto,"
+    },
+    {
+      "start": 4.86,
+      "end": 9.3,
+      "text": "green card, score de crédito americano ou financiamento nos Estados Unidos."
+    },
+    {
+      "start": 9.3,
+      "end": 14.6,
+      "text": "Não precisa de nada disso, estrangeiro compra imóvel em Miami de forma muito desimpedida,"
+    },
+    {
+      "start": 14.6,
+      "end": 16.16,
+      "text": "apenas com seu passaporte."
+    },
+    {
+      "start": 16.16,
+      "end": 21.84,
+      "text": "Cerca de 50% de quem entra na planta em Miami já é estrangeiro comprando assim."
+    },
+    {
+      "start": 21.84,
+      "end": 26.0,
+      "text": "Quem tá esperando resolver a papelada nos Estados Unidos, tá esperando um problema"
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "text": "que não existe."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DZvz1gOuTH1.mp4",
+  "segments": [
+    {
+      "start": 0.62,
+      "end": 2.62,
+      "text": "o"
+    },
+    {
+      "start": 2.62,
+      "end": 4.62,
+      "text": "o"
+    },
+    {
+      "start": 4.62,
+      "end": 6.62,
+      "text": "o"
+    },
+    {
+      "start": 6.62,
+      "end": 8.62,
+      "text": "o"
+    },
+    {
+      "start": 8.62,
+      "end": 10.62,
+      "text": "o"
+    },
+    {
+      "start": 10.62,
+      "end": 12.62,
+      "text": "o"
+    },
+    {
+      "start": 12.62,
+      "end": 14.62,
+      "text": "o"
+    },
+    {
+      "start": 14.62,
+      "end": 16.62,
+      "text": "o"
+    },
+    {
+      "start": 16.62,
+      "end": 18.62,
+      "text": "o"
+    },
+    {
+      "start": 18.62,
+      "end": 20.62,
+      "text": "o"
+    },
+    {
+      "start": 20.62,
+      "end": 22.62,
+      "text": "o"
+    },
+    {
+      "start": 22.62,
+      "end": 24.62,
+      "text": "o"
+    },
+    {
+      "start": 24.62,
+      "end": 26.62,
+      "text": "o"
+    },
+    {
+      "start": 26.62,
+      "end": 28.62,
+      "text": "o"
+    }
+  ]
+}

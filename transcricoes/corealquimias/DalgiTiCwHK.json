@@ -1,0 +1,93 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DalgiTiCwHK.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "Você sabe o que acontece quando deixam pires com sal grosso, embaixo da cama?"
+    },
+    {
+      "start": 3.68,
+      "end": 8.16,
+      "text": "Hoje eu vou te ensinar uma prática simples para remover energias negativas e trazer mais"
+    },
+    {
+      "start": 8.16,
+      "end": 9.68,
+      "text": "paz para dentro da sua casa."
+    },
+    {
+      "start": 9.68,
+      "end": 12.4,
+      "text": "Pegue um pires e coloque 7 colheres de sal grosso."
+    },
+    {
+      "start": 12.4,
+      "end": 17.02,
+      "text": "Enquanto coloca o sal, repita 7 vezes que toda energia negativa seja afastada da minha"
+    },
+    {
+      "start": 17.02,
+      "end": 18.28,
+      "text": "vida e da minha casa."
+    },
+    {
+      "start": 18.28,
+      "end": 21.84,
+      "text": "Depois coloque o pires no chão, embaixo da cama, próximo à região onde fica o"
+    },
+    {
+      "start": 21.84,
+      "end": 22.84,
+      "text": "travesseiro."
+    },
+    {
+      "start": 22.84,
+      "end": 24.88,
+      "text": "Deixe o sal ali por 3 noites consecutivas."
+    },
+    {
+      "start": 24.88,
+      "end": 29.6,
+      "text": "O sal grosso é um dos elementos mais utilizados para a limpeza e proteção energética."
+    },
+    {
+      "start": 29.6,
+      "end": 34.08,
+      "text": "Ele ajuda a se absorver energias negativas e restaurar o equilíbrio do ambiente."
+    },
+    {
+      "start": 34.08,
+      "end": 38.92,
+      "text": "Por isso é muito utilizado quando existe sensação de desgaste, tensão ou energia negativa dentro"
+    },
+    {
+      "start": 38.92,
+      "end": 39.92,
+      "text": "de casa."
+    },
+    {
+      "start": 39.92,
+      "end": 43.56,
+      "text": "No quarto dia coloque o sal em uma sacola e descarte em um lixo fora da sua casa."
+    },
+    {
+      "start": 43.56,
+      "end": 46.04,
+      "text": "Nos dias seguintes observe as mudanças ao seu redor."
+    },
+    {
+      "start": 46.04,
+      "end": 50.28,
+      "text": "Muitas pessoas relatam uma sensação maior de paz, mais disposição no dia a dia"
+    },
+    {
+      "start": 50.28,
+      "end": 52.48,
+      "text": "e um ambiente mais agradável dentro de casa."
+    }
+  ]
+}

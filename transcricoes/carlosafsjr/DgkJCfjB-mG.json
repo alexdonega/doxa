@@ -1,0 +1,138 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DgkJCfjB-mG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "A inteligência previdenciária na reforma tributária."
+    },
+    {
+      "start": 3.5,
+      "end": 7.6,
+      "text": "Acho que todo mundo está acostumado, na verdade, a vedar que o tributo previdenciário"
+    },
+    {
+      "start": 7.6,
+      "end": 10.62,
+      "text": "no ângulo referente a FAP e FAP,"
+    },
+    {
+      "start": 10.62,
+      "end": 14.24,
+      "text": "o que várias vezes eu fico relacionado dentro da reforma tributária"
+    },
+    {
+      "start": 14.24,
+      "end": 17.24,
+      "text": "para os impactos dentro de uma folha de pagamento"
+    },
+    {
+      "start": 17.24,
+      "end": 19.04,
+      "text": "ou com os impactos."
+    },
+    {
+      "start": 19.04,
+      "end": 21.86,
+      "text": "E o principal dentro da minha empresa é exatamente"
+    },
+    {
+      "start": 21.86,
+      "end": 25.5,
+      "text": "como é que você movimenta a estrutura de informações."
+    },
+    {
+      "start": 25.5,
+      "end": 29.0,
+      "text": "A gestão de folha, num impacto para uma empresa,"
+    },
+    {
+      "start": 29.0,
+      "end": 31.4,
+      "text": "ela tem uma representatividade muito maior,"
+    },
+    {
+      "start": 31.4,
+      "end": 34.66,
+      "text": "principalmente porque quando eu falei lá atrás do EUA social,"
+    },
+    {
+      "start": 34.66,
+      "end": 36.1,
+      "text": "o que vocês têm que entender,"
+    },
+    {
+      "start": 36.1,
+      "end": 39.6,
+      "text": "toda a gestão de trabalho que aqui está transita no EUA social."
+    },
+    {
+      "start": 39.6,
+      "end": 42.36,
+      "text": "Essas informações estão lá, é tudo sistêmico."
+    },
+    {
+      "start": 42.36,
+      "end": 45.0,
+      "text": "E quando a gente vai puxar, todos esses fornecedores"
+    },
+    {
+      "start": 45.0,
+      "end": 47.4,
+      "text": "estão em algum sistema da Receita Federal."
+    },
+    {
+      "start": 47.4,
+      "end": 50.3,
+      "text": "Eles estão passando pelo FD Contribuições,"
+    },
+    {
+      "start": 50.3,
+      "end": 54.3,
+      "text": "ou estão dentro da DCTF Web, ou estão dentro do EUA social."
+    },
+    {
+      "start": 54.3,
+      "end": 56.7,
+      "text": "Por exemplo, qual é o impacto do jurídico"
+    },
+    {
+      "start": 56.7,
+      "end": 58.6,
+      "text": "dentro da parte da gestão de informações?"
+    },
+    {
+      "start": 58.6,
+      "end": 60.6,
+      "text": "Existe uma obrigatoria da IE hoje"
+    },
+    {
+      "start": 60.6,
+      "end": 63.6,
+      "text": "de informação ao EUA social de todo o processo para a barista."
+    },
+    {
+      "start": 63.6,
+      "end": 66.6,
+      "text": "Então, existam contratos finalizados nessa gestão."
+    },
+    {
+      "start": 66.6,
+      "end": 70.6,
+      "text": "Não é simplesmente o impacto de como essa informação está chegando."
+    },
+    {
+      "start": 70.6,
+      "end": 74.1,
+      "text": "Eu vou cumprir com a obrigação do departamento pessoal a estar ali,"
+    },
+    {
+      "start": 74.1,
+      "end": 77.6,
+      "text": "mas partilse do jurídico para o departamento pessoal."
+    }
+  ]
+}

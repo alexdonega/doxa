@@ -1,0 +1,108 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DZdmOsTOypL.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "Você já fez aquele ritual de escrever um pedido e queimar o papel e depois ficou na dúvida se funcionou?"
+    },
+    {
+      "start": 4.6,
+      "end": 6.88,
+      "text": "Existe uma forma de saber e eu vou te mostrar como."
+    },
+    {
+      "start": 6.88,
+      "end": 11.64,
+      "text": "O fogo atua como agente de transformação, elevando a intenção para planos mais sutis."
+    },
+    {
+      "start": 11.64,
+      "end": 15.32,
+      "text": "E quando você queima o papel com uma intenção, você está convertindo aquilo em energia,"
+    },
+    {
+      "start": 15.32,
+      "end": 16.6,
+      "text": "mas tem um ponto essencial."
+    },
+    {
+      "start": 16.6,
+      "end": 19.12,
+      "text": "A intenção precisa ser clara antes de começar."
+    },
+    {
+      "start": 19.12,
+      "end": 22.32,
+      "text": "Escreva sua intenção ou pergunta de forma direta."
+    },
+    {
+      "start": 22.32,
+      "end": 24.0,
+      "text": "Sem dúvida, sem ambiguidade."
+    },
+    {
+      "start": 24.0,
+      "end": 27.4,
+      "text": "Coloque o papel em um prato de metal ou recipiente de barro."
+    },
+    {
+      "start": 27.4,
+      "end": 30.64,
+      "text": "Acenda com cuidado em um ambiente sem vento e observe a fumaça."
+    },
+    {
+      "start": 30.64,
+      "end": 33.52,
+      "text": "Se ela sobe reta, aclareza, o caminho está aberto."
+    },
+    {
+      "start": 33.52,
+      "end": 36.32,
+      "text": "Se se inclina para a direita, existe fluidez e aprovação."
+    },
+    {
+      "start": 36.32,
+      "end": 39.12,
+      "text": "Se vai para a esquerda, a resistência ou bloqueio energético."
+    },
+    {
+      "start": 39.12,
+      "end": 42.64,
+      "text": "Se forma espirais, o processo está em movimento, mas ainda não se definiu."
+    },
+    {
+      "start": 42.64,
+      "end": 44.84,
+      "text": "O fogo transforma a intenção em um movimento."
+    },
+    {
+      "start": 44.84,
+      "end": 47.76,
+      "text": "E a fumaça mostra como essa energia se organiza depois disso."
+    },
+    {
+      "start": 47.76,
+      "end": 51.56,
+      "text": "E quando você aprende a observar os sinais, o universo começa a responder."
+    },
+    {
+      "start": 51.56,
+      "end": 53.88,
+      "text": "Porque magia não é apenas fazer rituais."
+    },
+    {
+      "start": 53.88,
+      "end": 58.36,
+      "text": "Magia é aprender a interpretar as energias, se alinhar aos movimentos do universo"
+    },
+    {
+      "start": 58.36,
+      "end": 61.2,
+      "text": "para abrir caminhos com mais clareza, proteção e direção."
+    }
+  ]
+}

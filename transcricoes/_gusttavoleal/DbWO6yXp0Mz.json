@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbWO6yXp0Mz.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "A inteligência artificial já grava vídeo no seu lugar com a sua voz, com o seu rosto,"
+    },
+    {
+      "start": 4.24,
+      "end": 5.24,
+      "text": "sem você aparecer."
+    },
+    {
+      "start": 5.24,
+      "end": 9.04,
+      "text": "Enquanto muito empresário ainda está com medo de gravar, tem gente clonando a própria"
+    },
+    {
+      "start": 9.04,
+      "end": 12.32,
+      "text": "imagem, produzindo 10 vídeos por dia e vendendo enquanto dorme."
+    },
+    {
+      "start": 12.32,
+      "end": 15.08,
+      "text": "A tecnologia não vai esperar você se sentir pronto."
+    },
+    {
+      "start": 15.08,
+      "end": 16.36,
+      "text": "Ela já está rodando para o seu concorrente."
+    },
+    {
+      "start": 16.36,
+      "end": 20.04,
+      "text": "Quem não entender isso nos próximos 12 meses vai ficar invisível no digital."
+    },
+    {
+      "start": 20.04,
+      "end": 21.88,
+      "text": "E no digital quem não aparece não vende."
+    }
+  ]
+}

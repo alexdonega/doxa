@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfCZLU7xWH0.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "text": "Todo mundo acha que Miami Beach vive de turista brasileiro de shopping."
+    },
+    {
+      "start": 3.9,
+      "end": 11.0,
+      "text": "A cidade acabou de assinar um contrato, segurando Art Basel até 2031 com extensão até 2033."
+    },
+    {
+      "start": 11.0,
+      "end": 16.54,
+      "text": "Uma feira só, uma semana por ano, movimenta 547 milhões de dólares."
+    },
+    {
+      "start": 16.54,
+      "end": 19.2,
+      "text": "É mais que o PIB de cidade brasileira inteira."
+    },
+    {
+      "start": 19.2,
+      "end": 23.54,
+      "text": "Miami Beach não é destino de férias, é polo cultural global."
+    },
+    {
+      "start": 23.54,
+      "end": 28.16,
+      "text": "E quem entende isso, entende por que o metro quadrado ali não para de subir."
+    },
+    {
+      "start": 28.16,
+      "end": 32.0,
+      "text": "Investidor que compra achando que é só praia, paga caro depois."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdbsAlnO3DN.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.04,
+      "text": "Confiar no seu time sem medir é o jeito mais caro de perder dinheiro."
+    },
+    {
+      "start": 3.04,
+      "end": 4.52,
+      "text": "Você acha que está sendo um bom chefe."
+    },
+    {
+      "start": 4.52,
+      "end": 7.36,
+      "text": "Na prática, está pagando 8 horas por 2 horas de trabalho"
+    },
+    {
+      "start": 7.36,
+      "end": 8.52,
+      "text": "e chamando isso de cultura."
+    },
+    {
+      "start": 8.52,
+      "end": 11.68,
+      "text": "Existe software que grava a tela, registra o que o time digita"
+    },
+    {
+      "start": 11.68,
+      "end": 14.08,
+      "text": "e manda no seu WhatsApp quem produz e quem enrola."
+    },
+    {
+      "start": 14.08,
+      "end": 17.88,
+      "text": "Em 2026, 78% das empresas já usam alguma forma disso."
+    },
+    {
+      "start": 17.88,
+      "end": 19.28,
+      "text": "Confiança sem dado é fé."
+    },
+    {
+      "start": 19.28,
+      "end": 20.4,
+      "text": "E fé não paga folha."
+    }
+  ]
+}

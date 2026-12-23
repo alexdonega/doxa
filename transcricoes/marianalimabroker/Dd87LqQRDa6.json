@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dd87LqQRDa6.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Palma Residences, 71st Street, Miami Beach."
+    },
+    {
+      "start": 3.6,
+      "end": 7.72,
+      "text": "126 unidades, sem restrição de aluguel mínimo."
+    },
+    {
+      "start": 7.72,
+      "end": 11.3,
+      "text": "Isso muda tudo para quem mora em cidade fria dos Estados Unidos."
+    },
+    {
+      "start": 11.3,
+      "end": 14.68,
+      "text": "Você passa o inverno inteiro lá com a família, fugindo do frio."
+    },
+    {
+      "start": 14.68,
+      "end": 18.08,
+      "text": "E nos outros meses, o apartamento aluga por diária, em dólar."
+    },
+    {
+      "start": 18.08,
+      "end": 20.82,
+      "text": "Quase nenhum prédio em Miami Beach permite isso."
+    },
+    {
+      "start": 20.82,
+      "end": 23.56,
+      "text": "A maioria trava em contrato de 30 dias no mínimo."
+    },
+    {
+      "start": 23.56,
+      "end": 27.76,
+      "text": "Comprar apartamento em Miami sem olhar essa cláusula é o erro mais caro que existe."
+    }
+  ]
+}

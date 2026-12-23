@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DReu7NMEX8y.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.22,
+      "text": "Eu abri mão de ganhar 100 mil dólares por cada imóvel que eu vendia."
+    },
+    {
+      "start": 4.22,
+      "end": 5.22,
+      "text": "Quê?"
+    },
+    {
+      "start": 5.22,
+      "end": 11.44,
+      "text": "Há 15 anos atrás eu tomei uma decisão com muito medo de errar, mas foi a decisão mais"
+    },
+    {
+      "start": 11.44,
+      "end": 12.72,
+      "text": "assertiva da minha vida."
+    },
+    {
+      "start": 12.72,
+      "end": 18.0,
+      "text": "Eu saí de vender imóveis de terceiros para trabalhar com lançamentos imobiliários."
+    },
+    {
+      "start": 18.0,
+      "end": 23.36,
+      "text": "É óbvio que o dinheiro no começo não era a mesma coisa, mas nós corretores imobiliários"
+    },
+    {
+      "start": 23.36,
+      "end": 25.56,
+      "text": "não podemos pensar no hoje."
+    },
+    {
+      "start": 25.56,
+      "end": 30.92,
+      "text": "A gente tem que pensar no futuro não apenas para aquilo que a gente faz, mas para o serviço"
+    },
+    {
+      "start": 30.92,
+      "end": 32.76,
+      "text": "que a gente entrega para o nosso cliente."
+    },
+    {
+      "start": 32.76,
+      "end": 38.68,
+      "text": "Esse meu novo trabalho agrega demais na vida das famílias pelas quais passaram por mim"
+    },
+    {
+      "start": 38.68,
+      "end": 39.68,
+      "text": "nesses 15 anos."
+    },
+    {
+      "start": 39.68,
+      "end": 45.64,
+      "text": "E você, corretor de imóveis, qual foi o momento na sua vida que você teve essa virada de"
+    },
+    {
+      "start": 45.64,
+      "end": 46.0,
+      "text": "chave?"
+    }
+  ]
+}

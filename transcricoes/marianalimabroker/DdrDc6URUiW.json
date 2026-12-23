@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DdrDc6URUiW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.44,
+      "text": "O FMI acaba de projetar 5,6% de inflação no Brasil até o fim de 2026, traduzindo."
+    },
+    {
+      "start": 7.44,
+      "end": 13.2,
+      "text": "Quem tem 1 milhão de reais parado na conta vai perder 56 mil reais em um ano."
+    },
+    {
+      "start": 13.2,
+      "end": 18.24,
+      "text": "É o preço de um carro zero, evaporando sem você sair de casa, sem gastar, sem fazer nada."
+    },
+    {
+      "start": 18.24,
+      "end": 23.24,
+      "text": "Segurança de verdade não é ficar parado, é proteger seu patrimônio em uma moeda forte"
+    },
+    {
+      "start": 23.24,
+      "end": 27.32,
+      "text": "e em ativos imobiliários, historicamente blindados contra a inflação."
+    },
+    {
+      "start": 27.32,
+      "end": 30.4,
+      "text": "Comente Miami e mude o rumo do seu investimento hoje."
+    }
+  ]
+}

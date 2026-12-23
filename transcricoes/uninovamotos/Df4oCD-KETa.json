@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Df4oCD-KETa.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.79,
+      "text": "Isso daqui não é festa hein galera! É novidade de fóguer!"
+    },
+    {
+      "start": 7.79,
+      "end": 14.69,
+      "text": "Mais de 15 motos da caba onde desembarcar aqui no grupo Ninova. Tem Lander, tem Z900,"
+    },
+    {
+      "start": 14.69,
+      "end": 19.29,
+      "text": "tem Tiger 660, tem CB650 e muito mais!"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgXj6WgxZy0.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Em Miami, supermercado tem corredor inteiro só de produto brasileiro."
+    },
+    {
+      "start": 3.44,
+      "end": 8.72,
+      "text": "Pão de queijo congelado, guaraná, nescal, farofa pronta, até picanha cortada do jeito brasileiro."
+    },
+    {
+      "start": 8.72,
+      "end": 13.92,
+      "text": "Tem público em aventura onde o caixa atende em português antes de tentar inglês."
+    },
+    {
+      "start": 13.92,
+      "end": 19.72,
+      "text": "E o engraçado é que o brasileiro que mora lá reclama do preço do Brasil quando volta de férias."
+    },
+    {
+      "start": 19.72,
+      "end": 23.48,
+      "text": "Quem acha que morar fora é abrimão da sua cultura nunca pisou em Miami."
+    }
+  ]
+}

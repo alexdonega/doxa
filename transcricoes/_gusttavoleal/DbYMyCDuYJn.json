@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbYMyCDuYJn.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Tem gente ganhando mais que médico postando vídeo com IA."
+    },
+    {
+      "start": 3.0,
+      "end": 7.56,
+      "text": "Enquanto o médico estuda 10 anos e atende plantão de madrugada, tem criador de conteúdo"
+    },
+    {
+      "start": 7.56,
+      "end": 12.0,
+      "text": "faturando 100 mil por mês, usando inteligência artificial para gerar vídeo sem aparecer, sem"
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "gravar, sem editar."
+    },
+    {
+      "start": 13.0,
+      "end": 17.12,
+      "text": "É a nova profissão silenciosa que está esvaziando consultório e enchendo conta bancária."
+    },
+    {
+      "start": 17.12,
+      "end": 20.44,
+      "text": "Quem ainda acha que estudar 10 anos é o caminho para ficar rico, vai olhar para"
+    },
+    {
+      "start": 20.44,
+      "end": 23.44,
+      "text": "o lado em 2027 e não vai entender o que aconteceu."
+    },
+    {
+      "start": 23.44,
+      "end": 26.72,
+      "text": "Quer saber como consigo fazer você atingir 1 milhão de visualizações?"
+    },
+    {
+      "start": 26.72,
+      "end": 27.48,
+      "text": "Comentei o quero!"
+    }
+  ]
+}

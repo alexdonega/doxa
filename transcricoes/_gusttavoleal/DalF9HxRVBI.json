@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DalF9HxRVBI.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "o rico não joga nada fora."
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Pobre troca tudo."
+    },
+    {
+      "start": 2.0,
+      "end": 7.0,
+      "text": "Enquanto o pobre financia móvel novo em 24 vezes, o rico paga para restaurar o que"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "já tem."
+    },
+    {
+      "start": 8.0,
+      "end": 12.24,
+      "text": "Uma mesa de madeira maciça da avó restaurada direito vale mais que qualquer móvel de MDF"
+    },
+    {
+      "start": 12.24,
+      "end": 13.32,
+      "text": "que você compra na loja."
+    },
+    {
+      "start": 13.32,
+      "end": 14.32,
+      "text": "É outra mentalidade."
+    },
+    {
+      "start": 14.32,
+      "end": 16.84,
+      "text": "Um enxerga custo, o outro enxerga valor."
+    },
+    {
+      "start": 16.84,
+      "end": 18.64,
+      "text": "Pobre acha que trocar é progresso."
+    },
+    {
+      "start": 18.64,
+      "end": 22.56,
+      "text": "Rico sabe que preservar é o que constrói patrimônio de verdade."
+    }
+  ]
+}

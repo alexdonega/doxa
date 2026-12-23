@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgulhOXKNCv.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.82,
+      "text": "Fala rapaziada a novidade aqui na Uni Nova Moto, eu to falando dessa Z900 2023 com apenas"
+    },
+    {
+      "start": 6.82,
+      "end": 9.32,
+      "text": "1.100 km rodados."
+    },
+    {
+      "start": 9.32,
+      "end": 14.56,
+      "text": "A Moto mais nova da grande vitória com o melhor preço do Espírito Santo e do Brasil."
+    },
+    {
+      "start": 14.56,
+      "end": 19.64,
+      "text": "Traga sua Semi Nova pra gente fazer a melhor avaliação do mercado com taxas incomparáveis"
+    },
+    {
+      "start": 19.64,
+      "end": 21.16,
+      "text": "que você só encontra aqui."
+    },
+    {
+      "start": 21.16,
+      "end": 26.16,
+      "text": "Tô fazendo um convite muito especial, somente até sábado, a gente tá com uma condição"
+    },
+    {
+      "start": 26.16,
+      "end": 27.76,
+      "text": "única nessa motocicleta."
+    },
+    {
+      "start": 27.76,
+      "end": 29.88,
+      "text": "Viu fazer um teste de rodos pra aproveitar o que há de melhor."
+    }
+  ]
+}

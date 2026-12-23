@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfzrEJoPrHh.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "Há uma Miami que o turista não vê e é onde o morador investe."
+    },
+    {
+      "start": 3.8,
+      "end": 5.92,
+      "text": "Enquanto a maioria lota South Beach,"
+    },
+    {
+      "start": 5.92,
+      "end": 9.64,
+      "text": "dezembro de 2026 tem miáres de eventos pela cidade."
+    },
+    {
+      "start": 9.64,
+      "end": 13.56,
+      "text": "Art Dazzle com 280 galerias de 40 países."
+    },
+    {
+      "start": 13.56,
+      "end": 16.0,
+      "text": "Dolphins em casa dia 13, 27."
+    },
+    {
+      "start": 16.0,
+      "end": 18.56,
+      "text": "Fairchild com jardim de Natal até janeiro."
+    },
+    {
+      "start": 18.56,
+      "end": 21.72,
+      "text": "E o festival Micossuk dia 26, que é a Miami Real,"
+    },
+    {
+      "start": 21.72,
+      "end": 23.08,
+      "text": "fora do circuito de hotel."
+    },
+    {
+      "start": 23.08,
+      "end": 25.4,
+      "text": "Quem compre imóvel aqui não compra praia."
+    },
+    {
+      "start": 25.4,
+      "end": 29.16,
+      "text": "Comprar acesso a uma agenda que não existe em nenhum outro lugar."
+    }
+  ]
+}

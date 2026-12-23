@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdcIwo1vqkg.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": "Hoje você falou das entregas, da pontualidade da planeta, entrega também segurança."
+    },
+    {
+      "start": 4.16,
+      "end": 6.4,
+      "text": "Sem dúvida, você está falando de segurança no empreendimento?"
+    },
+    {
+      "start": 6.4,
+      "end": 7.1,
+      "text": "No empreendimento."
+    },
+    {
+      "start": 7.1,
+      "end": 10.5,
+      "text": "As portarias são 24 horas, clausura, de carro..."
+    },
+    {
+      "start": 10.5,
+      "end": 12.6,
+      "text": "Tudo isso muito pensado antes de entregado."
+    },
+    {
+      "start": 12.6,
+      "end": 16.4,
+      "text": "Claro, claro, acho que por mais que isso rocava seja uma cidade triáspica segura,"
+    },
+    {
+      "start": 16.4,
+      "end": 19.5,
+      "text": "a gente tem que se preocupar também com a parte de segurança."
+    },
+    {
+      "start": 19.5,
+      "end": 22.8,
+      "text": "Então, um sistema de câmeras, monitoramento."
+    },
+    {
+      "start": 22.8,
+      "end": 25.3,
+      "text": "Os preços da planeta também têm essa pegada..."
+    },
+    {
+      "start": 25.3,
+      "end": 26.2,
+      "text": "De segurança."
+    },
+    {
+      "start": 26.2,
+      "end": 28.6,
+      "text": "Ah, que nada de conta, você é o patrimônio todo mundo que está lá dentro."
+    },
+    {
+      "start": 28.6,
+      "end": 30.2,
+      "text": "Eu sei que não é isso, não é? Com certeza."
+    }
+  ]
+}

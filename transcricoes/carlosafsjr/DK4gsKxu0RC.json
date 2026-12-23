@@ -1,0 +1,7 @@
+{
+  "status": "sem_fala_identificada",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DK4gsKxu0RC.mp4",
+  "segments": []
+}

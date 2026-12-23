@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgFqYXER_Ir.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.64,
+      "text": "Nos Estados Unidos, o SEP vale mais que o imóvel."
+    },
+    {
+      "start": 3.64,
+      "end": 9.4,
+      "text": "Uma casa dentro do distrito de uma escola pública nota 10, custa 200 mil dólares a mais que a"
+    },
+    {
+      "start": 9.4,
+      "end": 11.64,
+      "text": "casa idêntica do outro lado da rua."
+    },
+    {
+      "start": 11.64,
+      "end": 17.0,
+      "text": "Mesma metragem, mesma planta, mesmo ano, a taxa da escola já vem embutida no IPTU, mas"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "o ensino é ótimo."
+    },
+    {
+      "start": 18.0,
+      "end": 21.48,
+      "text": "E os pais americanos pagam essa diferença sem pensar duas vezes."
+    },
+    {
+      "start": 21.48,
+      "end": 24.24,
+      "text": "No Brasil a gente paga escola particular a vida toda."
+    },
+    {
+      "start": 24.24,
+      "end": 28.4,
+      "text": "Lá você paga uma vez no imóvel e ainda revende mais caro."
+    }
+  ]
+}

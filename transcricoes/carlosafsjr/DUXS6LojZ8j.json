@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DUXS6LojZ8j.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.24,
+      "text": "Se você recebeu um PIX por engano e alguém te chamou no WhatsApp pra devolver rápido,"
+    },
+    {
+      "start": 5.24,
+      "end": 8.72,
+      "text": "esse é o golpe do PIX errado e ele explora uma coisa."
+    },
+    {
+      "start": 8.72,
+      "end": 10.36,
+      "text": "Urgência em mensagem."
+    },
+    {
+      "start": 10.36,
+      "end": 11.52,
+      "text": "Regra número 1."
+    },
+    {
+      "start": 11.52,
+      "end": 15.24,
+      "text": "Nunca devolva fazendo um novo PIX pra chave que te mandarem."
+    },
+    {
+      "start": 15.24,
+      "end": 16.28,
+      "text": "Regra número 2."
+    },
+    {
+      "start": 16.28,
+      "end": 18.64,
+      "text": "Devolução segura é dentro do seu banco."
+    },
+    {
+      "start": 18.64,
+      "end": 20.36,
+      "text": "No botão Devolver PIX."
+    },
+    {
+      "start": 20.36,
+      "end": 21.48,
+      "text": "Regra número 3."
+    },
+    {
+      "start": 21.48,
+      "end": 26.28,
+      "text": "Se te mandarem link comprovante ou ameaça de bloqueio judicial, trate como suspeito."
+    },
+    {
+      "start": 26.28,
+      "end": 27.32,
+      "text": "Regra número 4."
+    },
+    {
+      "start": 27.32,
+      "end": 29.16,
+      "text": "Caiu num golpe ou suspeitou?"
+    },
+    {
+      "start": 29.16,
+      "end": 30.28,
+      "text": "Contesta pelo app."
+    },
+    {
+      "start": 30.28,
+      "end": 36.28,
+      "text": "Com o med 2.0 os bancos conseguem bloquear pra analisem até 7 dias e devolverem até 11."
+    },
+    {
+      "start": 36.28,
+      "end": 37.28,
+      "text": "Regra número 5."
+    },
+    {
+      "start": 37.28,
+      "end": 40.76,
+      "text": "2FA ligado no app bancário e código nenhum se compartilha."
+    }
+  ]
+}

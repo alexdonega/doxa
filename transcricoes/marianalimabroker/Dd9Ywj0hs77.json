@@ -1,0 +1,128 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dd9Ywj0hs77.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.6,
+      "text": "faz mais ou menos um ano que eu estou analisando e comparando para comprar um secador de cabelo."
+    },
+    {
+      "start": 7.6,
+      "end": 11.84,
+      "text": "E qual é a melhor opção quando você tem esse tipo de decisão?"
+    },
+    {
+      "start": 11.84,
+      "end": 16.64,
+      "text": "É você testar aquilo que realmente funciona, que pode parecer uma decisão simples,"
+    },
+    {
+      "start": 16.64,
+      "end": 21.44,
+      "text": "sim, um ticket mais simples, mas é um secador de cabelo que vai te acompanhar"
+    },
+    {
+      "start": 21.44,
+      "end": 22.8,
+      "text": "para alguns anos da vida."
+    },
+    {
+      "start": 22.8,
+      "end": 28.72,
+      "text": "Agora, se a gente está falando de um imóvel, de um apartamento, de um sonho na sua vida,"
+    },
+    {
+      "start": 28.72,
+      "end": 32.56,
+      "text": "quanto tempo essa decisão leva para ser tomada?"
+    },
+    {
+      "start": 32.56,
+      "end": 40.56,
+      "text": "Hoje eu estou aqui no 7-2-part, que é o irmão do Palma que está naquele terreno ao lado."
+    },
+    {
+      "start": 40.56,
+      "end": 42.32,
+      "text": "O que a gente consegue ter aqui?"
+    },
+    {
+      "start": 42.32,
+      "end": 46.08,
+      "text": "Que tipo de finalização esse incorporador vai entregar?"
+    },
+    {
+      "start": 46.08,
+      "end": 49.52,
+      "text": "Que tipo de serviço esse incorporador vai entregar?"
+    },
+    {
+      "start": 49.52,
+      "end": 54.32,
+      "text": "Mas mais do que tudo, que tipo de vista esse incorporador vai entregar?"
+    },
+    {
+      "start": 54.32,
+      "end": 63.04,
+      "text": "Porque no final, Miami Beach, Miami é tudo sobre o que o seu imóvel tem de diferente,"
+    },
+    {
+      "start": 63.04,
+      "end": 65.52,
+      "text": "de diferencial dos outros."
+    },
+    {
+      "start": 65.52,
+      "end": 74.32,
+      "text": "Então, eu vou mostrar para vocês um pouquinho dessa vista sul, que são as vistas que teremos aqui no Palma ao lado."
+    },
+    {
+      "start": 74.32,
+      "end": 81.92,
+      "text": "Mas mais importante do que tudo isso, é a gente entender que qualquer lado que você olha aqui,"
+    },
+    {
+      "start": 82.16,
+      "end": 88.96,
+      "text": "você tem para sempre a vista da água, que é o que realmente conta quando a gente vai trabalhar"
+    },
+    {
+      "start": 88.96,
+      "end": 93.04,
+      "text": "com os números que a gente chama aqui em Miami de comparáveis."
+    },
+    {
+      "start": 93.04,
+      "end": 95.04,
+      "text": "O que são esses comparáveis?"
+    },
+    {
+      "start": 95.04,
+      "end": 100.88,
+      "text": "São números dos edifícios ao lado que teremos no futuro."
+    },
+    {
+      "start": 100.88,
+      "end": 108.24,
+      "text": "Na 68, teremos um edifício do Terror Group que começará em 4 milhões de dólares."
+    },
+    {
+      "start": 108.32,
+      "end": 114.64,
+      "text": "E aqui, na 74, o Ocean Chairs que começará em 8 milhões de dólares."
+    },
+    {
+      "start": 114.64,
+      "end": 120.24,
+      "text": "E aí, quanto você acha que você pagaria para estar aqui ao lado no Palma?"
+    },
+    {
+      "start": 120.24,
+      "end": 122.48,
+      "text": "Nesse futuro me conta."
+    }
+  ]
+}

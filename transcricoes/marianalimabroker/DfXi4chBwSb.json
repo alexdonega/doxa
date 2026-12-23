@@ -1,0 +1,113 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfXi4chBwSb.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Isso é o tamanho de um apartamento em Miami."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Miami?"
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Isso é o tamanho de uma casa em Orlando."
+    },
+    {
+      "start": 7.0,
+      "end": 11.0,
+      "text": "Quanto você acha que custa para manter isso e quanto você acha que custa para manter isso?"
+    },
+    {
+      "start": 11.0,
+      "end": 16.0,
+      "text": "Então é mais barato manter aqui do que manter aqui pela estrutura, pelo tamanho."
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "text": "Sabe quanto isso custa por noite?"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "250 dólares."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Sabe quanto isso custa por noite?"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "250 dólares."
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "Acabou."
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "Tá explicado o que eu penso sobre Orlando."
+    },
+    {
+      "start": 27.0,
+      "end": 31.0,
+      "text": "Chega com 14 anos e fala eu não quero ver, me escapa em fila, pelo amor de Deus."
+    },
+    {
+      "start": 31.0,
+      "end": 38.0,
+      "text": "E aí você tem um ativo que era por uma razão e talvez você não consiga se desvencelar daquilo com tanta facilidade."
+    },
+    {
+      "start": 38.0,
+      "end": 46.0,
+      "text": "Mas em relação a valorização você tem uma maior valorização lá no Clóridano, no caso do Miami do que..."
+    },
+    {
+      "start": 46.0,
+      "end": 48.0,
+      "text": "O que gera a valorização?"
+    },
+    {
+      "start": 48.0,
+      "end": 49.0,
+      "text": "Escassez."
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "Escassez."
+    },
+    {
+      "start": 50.0,
+      "end": 54.0,
+      "text": "Orlando ainda tem um monte de terreno. Miami tem de molir o prédio para construir outro."
+    },
+    {
+      "start": 54.0,
+      "end": 56.0,
+      "text": "É tipo São Paulo."
+    },
+    {
+      "start": 56.0,
+      "end": 60.0,
+      "text": "Então assim, faz uma diferença enorme porque é o tipo da coisa."
+    },
+    {
+      "start": 60.0,
+      "end": 63.0,
+      "text": "Se você quer, você quer, você não quer, tem outra pessoa que vai querer."
+    }
+  ]
+}

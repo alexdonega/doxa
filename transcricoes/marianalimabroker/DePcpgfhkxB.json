@@ -1,0 +1,168 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DePcpgfhkxB.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Mari, o que você acha desses bairros?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Miami Beach?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.8,
+      "text": "Antigos Milionários"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "Indian Creek?"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "O Bunker dos Bilionários"
+    },
+    {
+      "start": 7.8,
+      "end": 8.8,
+      "text": "Fisher Island?"
+    },
+    {
+      "start": 8.8,
+      "end": 12.1,
+      "text": "O meu lugar se eu fosse bilionária"
+    },
+    {
+      "start": 12.1,
+      "end": 13.4,
+      "text": "Design District?"
+    },
+    {
+      "start": 13.4,
+      "end": 16.8,
+      "text": "Design District Lucho, Milionário"
+    },
+    {
+      "start": 16.8,
+      "end": 18.3,
+      "text": "North Miami Beach?"
+    },
+    {
+      "start": 18.3,
+      "end": 21.6,
+      "text": "Talvez hoje o lugar mais agradável da cidade"
+    },
+    {
+      "start": 21.6,
+      "end": 24.9,
+      "text": "e o que a gente chama de Earth Milionários"
+    },
+    {
+      "start": 24.9,
+      "end": 30.1,
+      "text": "Pessoas que conseguem aproveitar muito bem a vida e a localização"
+    },
+    {
+      "start": 30.1,
+      "end": 31.1,
+      "text": "Sunny Island?"
+    },
+    {
+      "start": 31.1,
+      "end": 33.3,
+      "text": "O Rousseau Milionário"
+    },
+    {
+      "start": 33.3,
+      "end": 34.3,
+      "text": "Brickle?"
+    },
+    {
+      "start": 34.3,
+      "end": 37.4,
+      "text": "Brickle, o banqueiro milionário"
+    },
+    {
+      "start": 37.4,
+      "end": 38.7,
+      "text": "Centro de Miami?"
+    },
+    {
+      "start": 38.7,
+      "end": 41.7,
+      "text": "Centro de Miami, o novo milionário"
+    },
+    {
+      "start": 41.7,
+      "end": 42.9,
+      "text": "Edgewater?"
+    },
+    {
+      "start": 42.9,
+      "end": 48.6,
+      "text": "Edgewater, a pessoa que valoriza a melhor vista da cidade milionária"
+    },
+    {
+      "start": 48.6,
+      "end": 49.6,
+      "text": "Wingwood?"
+    },
+    {
+      "start": 49.6,
+      "end": 53.0,
+      "text": "Artie, a pessoa que gosta de artes milionários"
+    },
+    {
+      "start": 53.0,
+      "end": 53.9,
+      "text": "Coral Gables?"
+    },
+    {
+      "start": 53.9,
+      "end": 56.4,
+      "text": "O Old School, Old Miami"
+    },
+    {
+      "start": 56.4,
+      "end": 59.3,
+      "text": "Quem começou a cidade milionário?"
+    },
+    {
+      "start": 59.3,
+      "end": 60.3,
+      "text": "Pinecrest"
+    },
+    {
+      "start": 60.3,
+      "end": 65.2,
+      "text": "A pessoa que valoriza espaço, qualidade de vida, boas escolas"
+    },
+    {
+      "start": 65.2,
+      "end": 66.1,
+      "text": "Milionário"
+    },
+    {
+      "start": 66.1,
+      "end": 69.3,
+      "text": "Se você quer entender um pouquinho melhor dessa cidade"
+    },
+    {
+      "start": 69.3,
+      "end": 73.4,
+      "text": "que proporciona tudo pra todos os tipos de gosto"
+    },
+    {
+      "start": 73.4,
+      "end": 75.3,
+      "text": "E mandar hoje mesmo uma mensagem"
+    }
+  ]
+}

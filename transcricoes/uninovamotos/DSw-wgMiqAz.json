@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DSw-wgMiqAz.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.92,
+      "text": "Cavazaque Ninja H2, a moto que levantou polêmica no Brasil por causa da sua potência fora do padrão comum."
+    },
+    {
+      "start": 5.92,
+      "end": 11.54,
+      "text": "Quando a Ninja H2 chegou por aqui, muita gente achou exagero uma moto de mais de 200 cavalos,"
+    },
+    {
+      "start": 11.54,
+      "end": 15.28,
+      "text": "capaz de ultrapassar os 300 km por hora circulando nas ruas."
+    },
+    {
+      "start": 15.28,
+      "end": 21.36,
+      "text": "Enquanto motos comuns lutam por espaço no trânsito, a H2 virou assunto até entre quem nunca pilotou."
+    },
+    {
+      "start": 21.36,
+      "end": 27.28,
+      "text": "Potência não é só número, é sobre desafiar a lógica do possível, mesmo em um mercado que impõe tantos limites."
+    }
+  ]
+}

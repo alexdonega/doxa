@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Cso5okdMWb8.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": "Se alguém tivesse me falado, olha, eu sonho a morar nos Estados Unidos, né?"
+    },
+    {
+      "start": 3.24,
+      "end": 5.34,
+      "text": "Mas você vai chegar lá, vai ser corretora. Eu nem ia."
+    },
+    {
+      "start": 5.36,
+      "end": 8.44,
+      "text": "Eu falei, se eu tivesse ido ler os meus bus e os meus,"
+    },
+    {
+      "start": 8.46,
+      "end": 10.0,
+      "text": "eu não tivesse me falado isso, eu não teria ido."
+    },
+    {
+      "start": 10.02,
+      "end": 12.22,
+      "text": "Então, desde que eu tô no mercado de real estate,"
+    },
+    {
+      "start": 12.24,
+      "end": 15.34,
+      "text": "todo ano eu faço 15 a 20 viagens por ano."
+    },
+    {
+      "start": 15.36,
+      "end": 16.24,
+      "text": "Que professor te daria isso?"
+    },
+    {
+      "start": 16.26,
+      "end": 20.64,
+      "text": "Pessoas que eu conheço nesses lugares são pessoas que eu talvez jamais teria feito."
+    },
+    {
+      "start": 20.66,
+      "end": 21.74,
+      "text": "Teria acesso, né?"
+    },
+    {
+      "start": 21.76,
+      "end": 25.14,
+      "text": "Então, assim, eu acho que são oportunidades enormes"
+    },
+    {
+      "start": 25.16,
+      "end": 29.34,
+      "text": "e dentro desse mercado de móvel, tem outros milhões de mercados."
+    },
+    {
+      "start": 29.34,
+      "end": 35.1,
+      "text": "Ele gera uma outra renda de luxo agregado enorme."
+    },
+    {
+      "start": 35.12,
+      "end": 35.62,
+      "text": "Verdade."
+    }
+  ]
+}

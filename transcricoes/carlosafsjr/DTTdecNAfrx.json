@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DTTdecNAfrx.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.08,
+      "text": "Uma loja pode estar cheia de clientes e ainda assim está quebrando e o motivo quase nunca"
+    },
+    {
+      "start": 5.08,
+      "end": 6.08,
+      "text": "é falta de vendas."
+    },
+    {
+      "start": 6.08,
+      "end": 10.22,
+      "text": "Isso acontece quando a pessoa olha o saldo da conta e pensa, está sobrando então está"
+    },
+    {
+      "start": 10.22,
+      "end": 11.22,
+      "text": "dando lucro."
+    },
+    {
+      "start": 11.22,
+      "end": 14.92,
+      "text": "Aí vem a sequência clássica, abre mais um ponto, contrata mais gente, compra mais"
+    },
+    {
+      "start": 14.92,
+      "end": 20.0,
+      "text": "estoque, só que tem um custo que não aparece no caixa na hora, imposto, taxa, reposição"
+    },
+    {
+      "start": 20.0,
+      "end": 23.8,
+      "text": "e tem o erro que termina de afundar, misturar conta pessoal com a da empresa."
+    },
+    {
+      "start": 23.8,
+      "end": 27.64,
+      "text": "E ninguém mais sabe o que é despesa do negócio e o que é vida pessoal."
+    }
+  ]
+}

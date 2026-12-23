@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DQrq1-rAOPO.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.42,
+      "text": "Dizem que a moto é perigosa, mas quem causa o perigo raramente está sobre ela."
+    },
+    {
+      "start": 4.42,
+      "end": 5.68,
+      "text": "Basta olhar o trânsito."
+    },
+    {
+      "start": 5.68,
+      "end": 10.44,
+      "text": "Gente que fecha a corredor, abre porta sem olhar e trata o motociclista como obstáculo."
+    },
+    {
+      "start": 10.44,
+      "end": 15.12,
+      "text": "Enquanto isso, o piloto é quem mais respeita a regra, porque sabe que um erro custa caro."
+    },
+    {
+      "start": 15.12,
+      "end": 19.2,
+      "text": "Se cada motorista visse a moto como uma pessoa, não como um veículo, metade dos"
+    },
+    {
+      "start": 19.2,
+      "end": 20.44,
+      "text": "acidentes não existiria."
+    }
+  ]
+}

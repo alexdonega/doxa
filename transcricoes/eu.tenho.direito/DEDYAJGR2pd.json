@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DEDYAJGR2pd.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "Como fazer sua nova RG em casa e sem pagar nada por isso?"
+    },
+    {
+      "start": 4.3,
+      "end": 9.1,
+      "text": "Todo brasileiro tem direito à nova carteira de identidade nacional, ela vai substituir seu RG."
+    },
+    {
+      "start": 9.1,
+      "end": 14.74,
+      "text": "A CIN é bem mais segura porque vem com QR-Code e CPF como o número único de identificação."
+    },
+    {
+      "start": 14.74,
+      "end": 18.26,
+      "text": "Pode ser no formato de papel, cartão ou até mesmo digital."
+    },
+    {
+      "start": 18.26,
+      "end": 22.86,
+      "text": "E para solicitar a sua você entra no Google Pesquisa CIN e entra nesse site do governo."
+    },
+    {
+      "start": 22.86,
+      "end": 27.86,
+      "text": "Clica nesse banner da nova carteira de identidade, leia as informações e saiba qual a documentação"
+    },
+    {
+      "start": 27.86,
+      "end": 29.3,
+      "text": "necessária para emitir a sua."
+    },
+    {
+      "start": 29.3,
+      "end": 35.3,
+      "text": "Agora basta selecionar o estado onde você mora, clica em Iniciar, insira o seu CPF e faça"
+    },
+    {
+      "start": 35.3,
+      "end": 37.06,
+      "text": "login com a sua conta gove."
+    },
+    {
+      "start": 37.06,
+      "end": 41.86,
+      "text": "Agora basta selecionar quem precisa fazer a CIN e agendar o local ou a data."
+    },
+    {
+      "start": 41.86,
+      "end": 43.54,
+      "text": "E pronto, segue e compartilha."
+    }
+  ]
+}

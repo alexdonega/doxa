@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgGAFsgKZrw.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": "Fala pessoal, mais uma entrega realizada aqui no grupo de Nova"
+    },
+    {
+      "start": 4.16,
+      "end": 8.94,
+      "text": "e hoje eu estou com o Gabriel, o mais novo proprietário da XRE 300"
+    },
+    {
+      "start": 8.94,
+      "end": 11.64,
+      "text": "E aí Gabriel, está feliz, está satisfeito?"
+    },
+    {
+      "start": 11.64,
+      "end": 15.36,
+      "text": "To demais realizado, sonho de criança, estamos aí"
+    },
+    {
+      "start": 15.36,
+      "end": 17.08,
+      "text": "O sonho realizado vale muito, né cara?"
+    },
+    {
+      "start": 17.08,
+      "end": 18.4,
+      "text": "O que você achou do atendimento?"
+    },
+    {
+      "start": 18.4,
+      "end": 20.28,
+      "text": "Ótimo, super recomendo"
+    },
+    {
+      "start": 20.28,
+      "end": 25.32,
+      "text": "e quem tiver precisando de uma Moto Zero aí, só vem aqui com o amigo"
+    },
+    {
+      "start": 25.32,
+      "end": 27.64,
+      "text": "É isso aí galera, aguardamos você aqui"
+    },
+    {
+      "start": 27.64,
+      "end": 29.8,
+      "text": "e Gabriel, mais uma vez, parabéns pela conquista"
+    }
+  ]
+}

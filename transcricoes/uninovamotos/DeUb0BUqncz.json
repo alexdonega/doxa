@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DeUb0BUqncz.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.12,
+      "text": "Um sábado desse com certeza merecia uma entrega extremamente especial."
+    },
+    {
+      "start": 5.12,
+      "end": 9.12,
+      "text": "Dessa vez pro Rian e pra Yasmin vieram de longe buscar essa nave."
+    },
+    {
+      "start": 9.12,
+      "end": 12.44,
+      "text": "Rian, conta pra gente um pouquinho como é que você chegou até Uninova,"
+    },
+    {
+      "start": 12.44,
+      "end": 15.6,
+      "text": "como é que foi o seu atendimento e mais importante pra gente,"
+    },
+    {
+      "start": 15.6,
+      "end": 18.72,
+      "text": "se você indicaria a Uninova pra um amigo conhecido seu?"
+    },
+    {
+      "start": 18.72,
+      "end": 24.16,
+      "text": "Foi por indicação, eu gostei da atendimento e indicaria sim."
+    },
+    {
+      "start": 24.16,
+      "end": 25.6,
+      "text": "Tá feliz, né, irmão?"
+    },
+    {
+      "start": 25.6,
+      "end": 26.72,
+      "text": "Sim, muito."
+    },
+    {
+      "start": 27.04,
+      "end": 29.84,
+      "text": "Parabéns pela compra, Yasmin, parabéns pra vocês,"
+    },
+    {
+      "start": 29.84,
+      "end": 32.48,
+      "text": "aproveitem com bastante moderação e é isso aí gente,"
+    },
+    {
+      "start": 32.48,
+      "end": 34.4,
+      "text": "vem pro Uninova realizar seu sonho também."
+    }
+  ]
+}

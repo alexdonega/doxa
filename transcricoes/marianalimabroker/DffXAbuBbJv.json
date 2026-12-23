@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DffXAbuBbJv.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.78,
+      "text": "comprar um imóvel em Miami não é só viabilizar a aquisição. É também entender os custos"
+    },
+    {
+      "start": 8.78,
+      "end": 15.72,
+      "text": "de manter esse imóvel com tranquilidade depois que ele já está no seu nome. E quando eu"
+    },
+    {
+      "start": 15.72,
+      "end": 23.16,
+      "text": "falo de custo de manutenção, eu não estou falando só de uma linha isolada, eu estou"
+    },
+    {
+      "start": 23.16,
+      "end": 30.88,
+      "text": "falando do conjunto de coisas que implicam o condomínio, impostos, seguro, manutenção,"
+    },
+    {
+      "start": 30.88,
+      "end": 41.84,
+      "text": "operação, eventuais upgrades, imóveis, reposição, gestão, vacância, custos de uso e tudo aquilo que"
+    },
+    {
+      "start": 41.84,
+      "end": 49.16,
+      "text": "não aparece com a mesma força no imaginário de quem está encantado com essa compra. Um imóvel"
+    },
+    {
+      "start": 49.16,
+      "end": 55.64,
+      "text": "pode ser excelente, mas o custo dele não combina com o seu momento, com o seu apetite, com a sua"
+    },
+    {
+      "start": 55.64,
+      "end": 62.56,
+      "text": "liquidez ou com o papel que aquele ativo deveria cumprir dentro do seu patrimônio. E aí essa decisão"
+    },
+    {
+      "start": 62.56,
+      "end": 68.52,
+      "text": "fica completamente desalinhada. E eu não estou dizendo isso para desanimar ninguém, muito pelo"
+    },
+    {
+      "start": 68.52,
+      "end": 74.88,
+      "text": "contrário. Eu estou dizendo isso porque um investimento bem feito em Miami pode te dar tudo isso."
+    },
+    {
+      "start": 74.88,
+      "end": 83.44,
+      "text": "Ele é muito mais interessante. Ele precisa nascer com clareza, porque a decisão boa não é a que cabe"
+    },
+    {
+      "start": 83.44,
+      "end": 91.84,
+      "text": "só na sua compra, no momento da sua assinatura, é a que continua fazendo sentido anos e anos"
+    },
+    {
+      "start": 91.84,
+      "end": 99.4,
+      "text": "depois. E se esse tema te interessa, comenta custo aqui embaixo, porque eu sei exatamente como"
+    },
+    {
+      "start": 99.4,
+      "end": 100.4,
+      "text": "aprofundar essa conversa."
+    }
+  ]
+}

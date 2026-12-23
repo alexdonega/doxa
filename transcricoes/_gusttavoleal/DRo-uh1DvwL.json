@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DRo-uh1DvwL.mp4",
+  "segments": [
+    {
+      "start": 0.78,
+      "end": 4.78,
+      "text": "Diga você me conhece eu já fui boiadeiro"
+    },
+    {
+      "start": 4.78,
+      "end": 7.78,
+      "text": "Conhece essas trilhas quilômetros bilhas"
+    },
+    {
+      "start": 7.78,
+      "end": 10.78,
+      "text": "E vem que vão pelo alto setão"
+    },
+    {
+      "start": 10.78,
+      "end": 12.78,
+      "text": "Que agora se chamam não mais de setão"
+    },
+    {
+      "start": 12.78,
+      "end": 16.78,
+      "text": "Mas de terra vendida civilização"
+    },
+    {
+      "start": 18.78,
+      "end": 21.78,
+      "text": "Ventos que arrombam janelas e arrancam bordeira"
+    },
+    {
+      "start": 21.78,
+      "end": 24.78,
+      "text": "Escorra de prata riscando a fonteira"
+    },
+    {
+      "start": 24.78,
+      "end": 27.78,
+      "text": "Sentei meu cavalo uma cula do vardo"
+    },
+    {
+      "start": 27.78,
+      "end": 30.78,
+      "text": "Andando ligeiro e um abraço apetado"
+    },
+    {
+      "start": 30.78,
+      "end": 33.78,
+      "text": "Suspiro dobrado, não tem mais setão"
+    },
+    {
+      "start": 33.78,
+      "end": 37.51,
+      "text": "Nos caminhos mundos"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dgco4nshFDw.mp4",
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 6.02,
+      "text": "Fala rapaziada, novidade pra vocês aqui na Uninova Motorcycle. Eu tô falando dessa"
+    },
+    {
+      "start": 6.02,
+      "end": 13.46,
+      "text": "Royal Enfield Himalaya 2019, um dos melhores preços do Espírito Santo. Galera aventureira,"
+    },
+    {
+      "start": 13.46,
+      "end": 19.1,
+      "text": "que gosta de viagem, gosta de passeio, gosta de torque. A gente tá com essa motorcycle pronta"
+    },
+    {
+      "start": 19.1,
+      "end": 24.38,
+      "text": "entrega mais de 400 cilindradas. Queria fazer um convite em primeira mão pra todos vocês"
+    },
+    {
+      "start": 24.38,
+      "end": 29.42,
+      "text": "virem com a essência em Himalaya, fazer aquele test ride e sair de moto nova. Traga a sua"
+    },
+    {
+      "start": 29.42,
+      "end": 34.42,
+      "text": "empresa que a gente faz a melhor avaliação do mercado com as melhores taxas. Vem entrar no Inova Motorcycle."
+    }
+  ]
+}

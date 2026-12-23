@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DRNfy9PEgw6.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.1,
+      "text": "Tem moto que parece até piada de mau gosto."
+    },
+    {
+      "start": 2.1,
+      "end": 4.2,
+      "text": "Algumas motos viraram vergonha nacional."
+    },
+    {
+      "start": 4.2,
+      "end": 7.26,
+      "text": "Problemas de qualidade, desempenho sofrível e manutenção cara."
+    },
+    {
+      "start": 7.26,
+      "end": 9.9,
+      "text": "Tem modelo que promete economia e entregador de cabeça."
+    },
+    {
+      "start": 9.9,
+      "end": 11.14,
+      "text": "Peças que quebram fácil."
+    },
+    {
+      "start": 11.14,
+      "end": 13.94,
+      "text": "Motor que não aguenta tranco e desvalorização imediata."
+    },
+    {
+      "start": 13.94,
+      "end": 17.7,
+      "text": "E a lista das piores motos já causou indignação até em motoboy veterano."
+    }
+  ]
+}

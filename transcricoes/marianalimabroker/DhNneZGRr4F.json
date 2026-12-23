@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhNneZGRr4F.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Tenho uma Miami que o turista nunca vê."
+    },
+    {
+      "start": 2.4,
+      "end": 8.2,
+      "text": "Em dezembro, 80 mil pessoas e 240 museus desembarcam para Art Basel,"
+    },
+    {
+      "start": 8.2,
+      "end": 11.44,
+      "text": "injetando mais de meio bilhão de dólares na cidade."
+    },
+    {
+      "start": 11.44,
+      "end": 13.7,
+      "text": "Sem imposto estadual de renda na Flórida,"
+    },
+    {
+      "start": 13.7,
+      "end": 16.64,
+      "text": "gigantes financeiras mudaram suas sedes para cá."
+    },
+    {
+      "start": 16.64,
+      "end": 18.68,
+      "text": "Enquanto uns fazem fila no outlet,"
+    },
+    {
+      "start": 18.68,
+      "end": 21.74,
+      "text": "o investidor global fecha apartamento na Planting Brickle."
+    },
+    {
+      "start": 21.74,
+      "end": 24.04,
+      "text": "Miami virou a capital do capital."
+    },
+    {
+      "start": 24.04,
+      "end": 27.44,
+      "text": "Quem só vê praia perdeu a maior janela de valorização."
+    },
+    {
+      "start": 27.44,
+      "end": 28.88,
+      "text": "Quer a tabela de pré-construção?"
+    }
+  ]
+}

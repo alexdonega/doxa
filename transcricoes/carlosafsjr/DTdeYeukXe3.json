@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DTdeYeukXe3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.8,
+      "text": "A lembrança mais forte dos doces dos anos 90 não é o sabor, é o susto quando alguém fala, isso aqui saiu do mercado."
+    },
+    {
+      "start": 6.8,
+      "end": 14.9,
+      "text": "Olha a bala soft, muita gente lembra como a bala perfeita, só que tinha um problema real, o formato facilitava engasgo em criança."
+    },
+    {
+      "start": 14.9,
+      "end": 23.5,
+      "text": "E aí nasce a nostalgia mais perigosa, a cabeça transforma um produto em inocente, quando ele na verdade desapareceu por motivo sério."
+    }
+  ]
+}

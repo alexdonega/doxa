@@ -7,6 +7,10 @@ ROOT=Path(__file__).resolve().parents[1];REA=ROOT/'rea';DST=ROOT/'dados/rea';SHO
 KINDS={'person_talking':'pct_falando','illustrative':'pct_ilustrativo','document':'pct_documento','screen':'pct_tela','text_card':'pct_cartao','split_screen':'pct_split'}
 PROD={'live_action':'pct_live','ai_video':'pct_ai','avatar':'pct_ai','still_motion':'pct_still','static_hold':'pct_still','code_render':'pct_code','cg_3d':'pct_code','anim_2d':'pct_code','stop_motion':'pct_code','screen_capture':'pct_screen','film_footage':'pct_film'}
 CLOSE={'extreme close-up','close-up','medium close-up','ecu','cu','mcu'}
+# Traços do molde dos hits, medidos dentro do assunto de bolso em analisar_padrao.py. Limiares redondos para não ficarem ajustados ao resultado.
+TRACOS={'curto':lambda f:(f.get('duracao') or 999)<=30,'corte_cedo':lambda f:(f['primeiro_corte_s'] if f.get('primeiro_corte_s') is not None else (f.get('duracao') or 999))<=2,
+    'rosto_grande':lambda f:(f.get('face_h_medio') or 0)>=0.25,'legenda_amarela':lambda f:f.get('cor_legenda')=='yellow','legenda_meio':lambda f:f.get('faixa_legenda')=='middle',
+    'gancho_pergunta':lambda f:f.get('hook_type') in ('question','shock'),'direito_desconhecido':lambda f:bool(f.get('unknown_right')),'pede_comentario':lambda f:bool(f.get('cta_comment'))}
 def read(p,default=None):
     try:return json.loads(p.read_text())
     except (FileNotFoundError,json.JSONDecodeError):return default
@@ -67,6 +71,7 @@ def distill(d,row):
         palavras=words or None,ppm=round(words/T*60) if words and T else None,primeira_frase_fim=round(seg[0]['end'],2) if seg else None,
         hook_type=choice(r.get('hook_type')),topic=choice(r.get('topic')),promises_money=(nov(r.get('promises_money')) or 0)>=0.5,binary_question=(nov(r.get('binary_question')) or 0)>=0.5,addresses_viewer=(nov(r.get('addresses_viewer')) or 0)>=0.5,tells_case=(nov(r.get('tells_case')) or 0)>=0.5,cites_number=(nov(r.get('cites_number')) or 0)>=0.5,fear_loss=(nov(r.get('fear_loss')) or 0)>=0.9,unknown_right=(nov(r.get('unknown_right')) or 0)>=0.5,cta_comment=(nov(r.get('cta_comment')) or 0)>=0.5,
         likes_1k=round((row.get('likes') or 0)/v*1000,1) if v else None,comentarios_1k=round((row.get('comments') or 0)/v*1000,2) if v else None)
+    tr=[k for k,ok in TRACOS.items() if ok(f)];f.update(n_tracos=len(tr),tracos=tr)
     f={k:(round(x,3) if isinstance(x,float) else x) for k,x in f.items()}
     out=dict(code=code,profile=d.parent.name,views=v,scope=row.get('scope'),data=row.get('date'),duracao=f['duracao'],status='completo' if jr and jg else 'sem_jev',
         rea=dict(ferramenta=f"{b.get('tool',{}).get('name')} {b.get('tool',{}).get('version')}",veredito=(b.get('summary') or {}).get('verdict'),confianca=(b.get('summary') or {}).get('confidence'),mix=[dict(label=m.get('label'),ratio=round(m.get('ratio') or 0,3)) for m in (b.get('summary') or {}).get('production_mix') or []],transicoes=(b.get('summary') or {}).get('transitions'),resumo_legenda=(b.get('summary') or {}).get('packaging'),report=f'../rea/{d.parent.name}/{code}/report.html',storyboard=f'../rea/{d.parent.name}/{code}/storyboard.jpg'),

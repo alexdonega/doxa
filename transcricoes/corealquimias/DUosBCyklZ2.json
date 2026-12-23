@@ -1,0 +1,93 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DUosBCyklZ2.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "Você sabia que a chama da sua vela fala com você?"
+    },
+    {
+      "start": 2.56,
+      "end": 9.06,
+      "text": "Se você ignora os sinais que ela dá durante um ritual, você está perdendo a resposta imediata do universo sobre o seu pedido."
+    },
+    {
+      "start": 9.06,
+      "end": 12.06,
+      "text": "Eu vou te ensinar agora a ler o Código Secreto das Chamas."
+    },
+    {
+      "start": 12.06,
+      "end": 14.28,
+      "text": "Preste atenção nesses quatro sinais."
+    },
+    {
+      "start": 14.28,
+      "end": 16.94,
+      "text": "Primeiro, chama alta e brilhante."
+    },
+    {
+      "start": 16.94,
+      "end": 20.44,
+      "text": "O seu pedido foi aceito com força total e o sucesso está a caminho."
+    },
+    {
+      "start": 20.44,
+      "end": 22.84,
+      "text": "Segundo, chama que trepida ou pula."
+    },
+    {
+      "start": 22.84,
+      "end": 26.7,
+      "text": "Existem mudanças acontecendo ou alguma resistência energética no ambiente."
+    },
+    {
+      "start": 26.7,
+      "end": 28.84,
+      "text": "Terceiro, chama baixa e fraca."
+    },
+    {
+      "start": 28.84,
+      "end": 31.4,
+      "text": "Sua energia ou sua intenção estão baixas."
+    },
+    {
+      "start": 31.4,
+      "end": 33.7,
+      "text": "Você precisa se concentrar mais no que deseja."
+    },
+    {
+      "start": 33.7,
+      "end": 35.7,
+      "text": "Quarto, chama que se apaga sozinha."
+    },
+    {
+      "start": 35.7,
+      "end": 37.54,
+      "text": "O caminho está travado."
+    },
+    {
+      "start": 37.54,
+      "end": 41.26,
+      "text": "Limpe a energia do ambiente e recomece o ritual com mais clareza."
+    },
+    {
+      "start": 41.26,
+      "end": 48.34,
+      "text": "Dominar os sinais presentes nos rituais é a diferença entre lançar um desejo ao vento e realizar um ritual consciente."
+    },
+    {
+      "start": 48.34,
+      "end": 51.84,
+      "text": "Quando você aprende a ouvir, você entende que nunca está caminhando sozinha."
+    },
+    {
+      "start": 51.84,
+      "end": 54.34,
+      "text": "O universo está te respondendo em tempo real."
+    }
+  ]
+}

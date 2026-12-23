@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/Db8gPfqOwD7.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "o pack morto vende mais ingresso que o artista vivo."
+    },
+    {
+      "start": 2.76,
+      "end": 5.76,
+      "text": "Em 2012, botaram o holograma dele no palco do Coachella."
+    },
+    {
+      "start": 5.76,
+      "end": 7.48,
+      "text": "Faturou milhões em uma noite."
+    },
+    {
+      "start": 7.48,
+      "end": 11.04,
+      "text": "15 anos depois de morto, ele lotou show, vendeu música, viralizou."
+    },
+    {
+      "start": 11.04,
+      "end": 14.28,
+      "text": "Atenção, não precisa de corpo vivo, precisa de imagem circulando."
+    },
+    {
+      "start": 14.28,
+      "end": 18.26,
+      "text": "Se um cara morto fatura milhões só com a imagem rodando, imagina você, vivo, sem"
+    },
+    {
+      "start": 18.26,
+      "end": 19.6,
+      "text": "aparecer em lugar nenhum."
+    },
+    {
+      "start": 19.6,
+      "end": 22.44,
+      "text": "O problema não é falta de tempo pra gravar, é achar que precisa gravar."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dgu2vG6xEvM.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Tem uma regra em Miami Beach que quase ninguém sabe antes de comprar."
+    },
+    {
+      "start": 3.84,
+      "end": 7.6,
+      "text": "Qualquer aluguel de menos de seis meses e um dia é considerado curta temporada"
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "e é proibido em muitos prédios da cidade."
+    },
+    {
+      "start": 9.6,
+      "end": 12.4,
+      "text": "Ou seja, você compra achando que vai alugar por temporada"
+    },
+    {
+      "start": 12.4,
+      "end": 14.3,
+      "text": "e descobre depois que o prédio não permite."
+    },
+    {
+      "start": 14.3,
+      "end": 16.9,
+      "text": "O imóvel fica vazio só gerando despesa de condomínio."
+    },
+    {
+      "start": 16.9,
+      "end": 19.8,
+      "text": "Comprar em Miami Beach sem saber a regra de aluguel do prédio"
+    },
+    {
+      "start": 19.8,
+      "end": 21.8,
+      "text": "é o erro mais caro que o brasileiro comete."
+    }
+  ]
+}

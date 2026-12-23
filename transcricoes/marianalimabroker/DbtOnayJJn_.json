@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DbtOnayJJn_.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.8,
+      "text": "Miami é mais rica que 90% dos países do mundo, só o sul da flore da movimenta mais dinheiro que a Argentina inteira"
+    },
+    {
+      "start": 7.8,
+      "end": 13.88,
+      "text": "Tem mais bilionário morando entre Brickle e Palm Beach do que em qualquer outra região dos Estados Unidos"
+    },
+    {
+      "start": 13.88,
+      "end": 19.9,
+      "text": "E o metro quadrado em Miami já passou o de Nova York em vários bairros"
+    },
+    {
+      "start": 19.9,
+      "end": 24.98,
+      "text": "Quem ainda acha que Miami é só pra ir festa, tá 10 anos atrasado na conversa"
+    }
+  ]
+}

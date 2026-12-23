@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DemP3DNq0Et.mp4",
+  "segments": [
+    {
+      "start": 0.11,
+      "end": 4.11,
+      "text": "Sabadou e com certeza temos entregas aqui no grupo Ninova."
+    },
+    {
+      "start": 4.11,
+      "end": 8.11,
+      "text": "Dessa vez pro Rodrigo tá adquirindo com a gente uma XRE 190."
+    },
+    {
+      "start": 8.11,
+      "end": 12.11,
+      "text": "Rodrigo, queria que você contasse pra gente como é que você chegou até a Uninova,"
+    },
+    {
+      "start": 12.11,
+      "end": 16.11,
+      "text": "se você tá satisfeito com seu atendimento, se você tá feliz com a sua conquista,"
+    },
+    {
+      "start": 16.11,
+      "end": 18.11,
+      "text": "e claro, se você indicaria a Uninova pra algum amigo conhecido."
+    },
+    {
+      "start": 18.11,
+      "end": 24.11,
+      "text": "Tó, eu encontrei vocês pelo Instagram, até o segundo veículo que eu compro aqui na loja."
+    },
+    {
+      "start": 24.11,
+      "end": 29.11,
+      "text": "Sempre gosto do atendimento, dos funcionários da venda até o pessoal do financeiro."
+    },
+    {
+      "start": 29.11,
+      "end": 35.11,
+      "text": "São muitos solístos, sempre ajudam a gente na hora de fechar o automóvel"
+    },
+    {
+      "start": 35.11,
+      "end": 38.11,
+      "text": "e eu indico pra todo mundo, pode vir aqui que tem negócio."
+    },
+    {
+      "start": 38.11,
+      "end": 39.11,
+      "text": "Tá feliz, meu irmão."
+    },
+    {
+      "start": 39.11,
+      "end": 40.11,
+      "text": "Feliz demais."
+    },
+    {
+      "start": 40.11,
+      "end": 41.11,
+      "text": "Parabéns pela conquista."
+    },
+    {
+      "start": 41.11,
+      "end": 42.11,
+      "text": "Valeu, obrigado."
+    },
+    {
+      "start": 42.11,
+      "end": 43.11,
+      "text": "Até a próxima, gente."
+    },
+    {
+      "start": 43.11,
+      "end": 44.11,
+      "text": "Vem pra cá realizar seu sonho também."
+    },
+    {
+      "start": 44.11,
+      "end": 45.11,
+      "text": "Corre!"
+    }
+  ]
+}

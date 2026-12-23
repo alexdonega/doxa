@@ -38,10 +38,10 @@
 
 | Fase | Estado |
 |---|---|
-| 9 | __FASE9__ |
-| 10 | 70 dos 71 históricos sem 100 mil views baixados como controles (um indisponível): 316 de 318 Reels no acervo. Tema dos 318 lido pelo Jev na legenda; concordância com a transcrição de 73% exata e 92% na divisão bolso × demais. |
-| 11 | __FASE11__ |
+| 9 | 316 de 318 Reels decompostos pelo rea-video em 2.861 planos, zero erro, com revisão do Jev 1.16 por plano, por quadro de 0–5 s e por roteiro (5.201 chamadas, US$ 0,29). Calibração manual prévia: tipo de plano 35/36, cor da legenda 35/35, gancho 14/14, tema 14/14; conferência visual em 9 vídeos comuns: 85 de 87 planos. |
+| 10 | 70 dos 71 históricos sem 100 mil views baixados como controles (um indisponível): 316 de 318 Reels no acervo. Tema dos 318 lido pelo Jev na legenda; concordância com a transcrição de 75% exata e 92% na divisão bolso × demais. |
+| 11 | 86 testes hits × demais com IC bootstrap e q, dentro e fora do assunto de bolso. Os 18 hits são de assunto de bolso (16 de 129 no catálogo; os demais assuntos, 2 de 185 e nenhum de SAAS, opinião, pessoal ou promoção em 157). Dentro do assunto, 8 traços do molde separam hit de erro: 0 de 45 com até 2 traços, 8 de 17 com 7 ou mais. Hits concentrados em surtos (ago/2026, jan/2026) e ausentes da janela: 229 Reels, 1 hit, em colaboração. |
 
-**Leitura da garantia comercial:** __GARANTIA__
+**Leitura da garantia comercial:** nenhuma metodologia de produção garante 1 milhão de views por trimestre nestas contas. O que a evidência sustenta: (1) assunto de bolso é condição necessária; (2) o molde de 8 traços multiplica a chance de hit dentro do assunto; (3) mesmo no molde, metade não estoura; (4) pela taxa histórica (1,6% dos Reels de assunto de bolso chegam a 1 milhão), 99% de chance de um Reel de 1 milhão pediria 295 Reels no trimestre; pela taxa da janela auditada (0 em 228), nenhum volume garante. A garantia, se existir, depende de alcance de conta e de sorte de cauda que os dados públicos não mostram.
 
 **Regra de prova mantida:** views são contagem pública em 18/12/2026; não há retenção, origem orgânica nem autoria DOXA por vídeo. As taxas por assunto descrevem estas quatro contas neste período, não uma lei do algoritmo.

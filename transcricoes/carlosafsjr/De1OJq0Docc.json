@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/De1OJq0Docc.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.04,
+      "text": "O McDonald's já adaptou seu cardápio várias vezes só para pagar menos imposto."
+    },
+    {
+      "start": 5.04,
+      "end": 10.1,
+      "text": "Ao perceber que a tributação sobre sorvete no Brasil era maior do que a de sobremesas"
+    },
+    {
+      "start": 10.1,
+      "end": 14.02,
+      "text": "láctias, a rede trocou o nome do produto e reduziu custos."
+    },
+    {
+      "start": 14.02,
+      "end": 19.02,
+      "text": "Se a Tegigante do fast food muda tudo por conta dos impostos, com a reforma tributária,"
+    },
+    {
+      "start": 19.02,
+      "end": 21.98,
+      "text": "empresas de todos os setores devem mudar estratégias."
+    }
+  ]
+}

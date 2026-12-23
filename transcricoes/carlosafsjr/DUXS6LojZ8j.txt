@@ -1,0 +1,16 @@
+[00:00:00.000 – 00:00:05.240] Se você recebeu um PIX por engano e alguém te chamou no WhatsApp pra devolver rápido,
+[00:00:05.240 – 00:00:08.720] esse é o golpe do PIX errado e ele explora uma coisa.
+[00:00:08.720 – 00:00:10.360] Urgência em mensagem.
+[00:00:10.360 – 00:00:11.520] Regra número 1.
+[00:00:11.520 – 00:00:15.240] Nunca devolva fazendo um novo PIX pra chave que te mandarem.
+[00:00:15.240 – 00:00:16.280] Regra número 2.
+[00:00:16.280 – 00:00:18.640] Devolução segura é dentro do seu banco.
+[00:00:18.640 – 00:00:20.360] No botão Devolver PIX.
+[00:00:20.360 – 00:00:21.480] Regra número 3.
+[00:00:21.480 – 00:00:26.280] Se te mandarem link comprovante ou ameaça de bloqueio judicial, trate como suspeito.
+[00:00:26.280 – 00:00:27.320] Regra número 4.
+[00:00:27.320 – 00:00:29.160] Caiu num golpe ou suspeitou?
+[00:00:29.160 – 00:00:30.280] Contesta pelo app.
+[00:00:30.280 – 00:00:36.280] Com o med 2.0 os bancos conseguem bloquear pra analisem até 7 dias e devolverem até 11.
+[00:00:36.280 – 00:00:37.280] Regra número 5.
+[00:00:37.280 – 00:00:40.760] 2FA ligado no app bancário e código nenhum se compartilha.

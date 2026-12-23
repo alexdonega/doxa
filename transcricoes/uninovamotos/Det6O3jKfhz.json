@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Det6O3jKfhz.mp4",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 2.05,
+      "text": "exclusividade no Stock!"
+    },
+    {
+      "start": 3.05,
+      "end": 13.05,
+      "text": "Pra vocês, Z900, edição especial, 50 anos Kawasaki, por apenas 59.193."
+    },
+    {
+      "start": 13.05,
+      "end": 14.05,
+      "text": "Você quer saber um pouco mais?"
+    },
+    {
+      "start": 14.05,
+      "end": 18.05,
+      "text": "Clique aqui embaixo, uma já foi, só falta essa."
+    }
+  ]
+}

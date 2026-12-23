@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgFmxd0B6If.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.2,
+      "text": "Novidade aqui no estoque da Uninova, CB650R ano 2023 com apenas 22 mil quilômetros rodados."
+    },
+    {
+      "start": 8.2,
+      "end": 16.0,
+      "text": "E essa, especial, contém amortecedor de direção, dois pneus novos Michelin pronto para aquele acelero."
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "text": "Isso é novidade, é exclusividade, é aqui na Uninova."
+    }
+  ]
+}

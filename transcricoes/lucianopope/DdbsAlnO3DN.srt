@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:03,040
+Confiar no seu time sem medir é o jeito mais caro de perder dinheiro.
+
+2
+00:00:03,040 --> 00:00:04,520
+Você acha que está sendo um bom chefe.
+
+3
+00:00:04,520 --> 00:00:07,360
+Na prática, está pagando 8 horas por 2 horas de trabalho
+
+4
+00:00:07,360 --> 00:00:08,520
+e chamando isso de cultura.
+
+5
+00:00:08,520 --> 00:00:11,680
+Existe software que grava a tela, registra o que o time digita
+
+6
+00:00:11,680 --> 00:00:14,080
+e manda no seu WhatsApp quem produz e quem enrola.
+
+7
+00:00:14,080 --> 00:00:17,880
+Em 2026, 78% das empresas já usam alguma forma disso.
+
+8
+00:00:17,880 --> 00:00:19,280
+Confiança sem dado é fé.
+
+9
+00:00:19,280 --> 00:00:20,400
+E fé não paga folha.

@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dg5e4N9BLhy.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.16,
+      "text": "patrimônio internacional não lida só com preço, ele lida com desejo, com reputação,"
+    },
+    {
+      "start": 5.16,
+      "end": 10.2,
+      "text": "com escassez e também para quem está disposto a pagar o prêmio para estar"
+    },
+    {
+      "start": 10.2,
+      "end": 14.6,
+      "text": "em determinado ecossistema. Eu gosto desse tema porque ele tira o investidor"
+    },
+    {
+      "start": 14.6,
+      "end": 19.68,
+      "text": "brasileiro dessa leitura superficial. Às vezes a pessoa comparativa de Miami"
+    },
+    {
+      "start": 19.68,
+      "end": 23.44,
+      "text": "como tivesse comprando produtos de uma prateleira. Só que cidades globais não"
+    },
+    {
+      "start": 23.44,
+      "end": 28.32,
+      "text": "funcionam assim. Existe uma camada simbólica muito forte, existe construção"
+    },
+    {
+      "start": 28.32,
+      "end": 34.48,
+      "text": "de marca da cidade, existe concentração de riqueza, existe valor da escassez, existe"
+    },
+    {
+      "start": 34.48,
+      "end": 41.82,
+      "text": "o fato de que certos endereços são vitrines, o que representa isso para todo"
+    },
+    {
+      "start": 41.82,
+      "end": 47.88,
+      "text": "mundo. E para mim é isso que faz com esse tipo de análise, seja muito útil para"
+    },
+    {
+      "start": 47.88,
+      "end": 52.44,
+      "text": "comprar nessa cidade. Esses bairros treinam, olhar, eles ajudam você a"
+    },
+    {
+      "start": 52.44,
+      "end": 58.68,
+      "text": "entender que dinheiro global valoriza, que continua raro, que marketing realmente"
+    },
+    {
+      "start": 58.68,
+      "end": 64.4,
+      "text": "sustenta esse preço. Então esse não é um vídeo sobre mansões, é um vídeo sobre"
+    },
+    {
+      "start": 64.4,
+      "end": 70.56,
+      "text": "leitura, é sobre entender porque o topo do mercado importa mesmo quando sua"
+    },
+    {
+      "start": 70.56,
+      "end": 77.52,
+      "text": "compra está em outro ticket. Se você gosta desse olhar, comenta ou me escreve"
+    },
+    {
+      "start": 77.52,
+      "end": 82.22,
+      "text": "dizendo que quero uma série sobre os bairros de Miami, analisados o jeito"
+    },
+    {
+      "start": 82.22,
+      "end": 90.98,
+      "text": "certo, não só pela estética, mas pela lógica, patrimonial e o valor deles."
+    }
+  ]
+}

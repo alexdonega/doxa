@@ -1,0 +1,158 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DJ65WGUOe5O.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5,
+      "text": "Aí você quer que eu compartilhe a minha tela com você e abra compartilhando a minha tela no aplicativo do banco."
+    },
+    {
+      "start": 6.5,
+      "end": 12.0,
+      "text": "Eu vou estar compartilhando o Fernando López gerente de relacionamento e eu vou estar dando continuidade no seu Ateja."
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "text": "Clica na minha foto, clica nos três pontinhos, vou em baixo."
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Clicuei."
+    },
+    {
+      "start": 19.0,
+      "end": 24.0,
+      "text": "Agora você vai minimizar a tela do Ateja e vai tratar de iniciar o seu celular."
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Certo, já estou."
+    },
+    {
+      "start": 26.0,
+      "end": 32.0,
+      "text": "Acesse o aplicativo do banco, ele fica se ferido e é ditado a agenda do avó, lá você não tem conhecimento."
+    },
+    {
+      "start": 32.0,
+      "end": 33.0,
+      "text": "Tá."
+    },
+    {
+      "start": 33.0,
+      "end": 41.0,
+      "text": "Você quer que eu compartilhe a minha tela com você e abra o aplicativo do meu banco."
+    },
+    {
+      "start": 41.0,
+      "end": 42.0,
+      "text": "Oi?"
+    },
+    {
+      "start": 42.0,
+      "end": 48.0,
+      "text": "Terei uma ligação criptografada onde a nossa ligação segue sendo gravada ou aniturada."
+    },
+    {
+      "start": 48.0,
+      "end": 55.0,
+      "text": "Aparece aí com o Fernando Sinal naquele que a Sinal está sendo gravada ou aniturada e ficou salvo diretamente na sua deveria, ok?"
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "text": "Ok."
+    },
+    {
+      "start": 56.0,
+      "end": 63.0,
+      "text": "Aí você quer que eu compartilhe a minha tela com você e abra compartilhando a minha tela no aplicativo do banco."
+    },
+    {
+      "start": 63.0,
+      "end": 66.0,
+      "text": "Não está compartilhando a minha tela para mim, não aparece nada."
+    },
+    {
+      "start": 66.0,
+      "end": 71.0,
+      "text": "Pode ser só o aplicativo, ver o estado e ver se está gostando alguma transação para o senhor não reconheça."
+    },
+    {
+      "start": 71.0,
+      "end": 75.0,
+      "text": "Jói, estou abrindo aqui o aplicativo aqui na tradução do desktop."
+    },
+    {
+      "start": 75.0,
+      "end": 78.0,
+      "text": "Não tem nenhuma transação que eu não reconheço."
+    },
+    {
+      "start": 78.0,
+      "end": 79.0,
+      "text": "Já olhei."
+    },
+    {
+      "start": 79.0,
+      "end": 81.0,
+      "text": "Desligou."
+    },
+    {
+      "start": 81.0,
+      "end": 85.0,
+      "text": "Bom, vejam como os bandidos estão agindo."
+    },
+    {
+      "start": 85.0,
+      "end": 88.0,
+      "text": "Ela ligou para mim dizendo que era da central do banco."
+    },
+    {
+      "start": 88.0,
+      "end": 92.0,
+      "text": "Então pessoal, tenho muito cuidado com esse tipo de ligação, esse tipo de..."
+    },
+    {
+      "start": 92.0,
+      "end": 99.0,
+      "text": "Por mais que tenha roupagem de uma ligação séria, você escuta no final da ligação,"
+    },
+    {
+      "start": 99.0,
+      "end": 103.0,
+      "text": "você fala de central de calcente, parece que é uma empresa, é tudo fraude."
+    },
+    {
+      "start": 103.0,
+      "end": 109.0,
+      "text": "Os bandidos estão cada vez mais sofisticados, estão cada vez mais, isso com idosos, funciona muito."
+    },
+    {
+      "start": 109.0,
+      "end": 113.0,
+      "text": "Isso com pessoas mais desavizadas, mais engenas, funciona muito."
+    },
+    {
+      "start": 113.0,
+      "end": 117.0,
+      "text": "As pessoas vão compartilhar a tela e aí o bandido vai entrar no teu telefone,"
+    },
+    {
+      "start": 117.0,
+      "end": 122.0,
+      "text": "vai entrar no teu banco, no teu bankline e vai vazear a tua conta,"
+    },
+    {
+      "start": 122.0,
+      "end": 127.0,
+      "text": "vai fazer compras no cartão, vai fazer a maior bagacera."
+    }
+  ]
+}

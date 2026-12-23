@@ -1,0 +1,78 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DWrq7OHArEb.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Você sabia que a porta da sua casa é um verdadeiro portal por onde todas as energias entram?"
+    },
+    {
+      "start": 4.8,
+      "end": 8.56,
+      "text": "Eu vou te ensinar como proteger essa entrada com uma grade de cristais."
+    },
+    {
+      "start": 8.56,
+      "end": 13.08,
+      "text": "Não adianta cuidar só da energia do interior da sua casa se a entrada está desprotegida."
+    },
+    {
+      "start": 13.08,
+      "end": 17.24,
+      "text": "Você precisa de um filtro energético logo na porta para bloquear a entrada de qualquer"
+    },
+    {
+      "start": 17.24,
+      "end": 18.44,
+      "text": "energia negativa."
+    },
+    {
+      "start": 18.44,
+      "end": 23.16,
+      "text": "Do lado de fora da porta, coloque uma turmalina negra, de preferência à esquerda de quem"
+    },
+    {
+      "start": 23.16,
+      "end": 24.16,
+      "text": "entra."
+    },
+    {
+      "start": 24.16,
+      "end": 26.96,
+      "text": "Ela vai absorver e bloquear as energias densas."
+    },
+    {
+      "start": 26.96,
+      "end": 30.32,
+      "text": "Do lado de dentro, posicione uma selenita branca à minha direita."
+    },
+    {
+      "start": 30.32,
+      "end": 35.12,
+      "text": "Ela vai purificar e elevar a energia de quem atravessa esse portal, enquanto posiciona os"
+    },
+    {
+      "start": 35.12,
+      "end": 41.72,
+      "text": "cristais mentalize, que a turmalina barra todo o mal e que a selenita limpa e ilumina tudo"
+    },
+    {
+      "start": 41.72,
+      "end": 42.72,
+      "text": "o que entra."
+    },
+    {
+      "start": 42.72,
+      "end": 46.4,
+      "text": "Essa combinação cria um fluxo contínuo de proteção e limpeza."
+    },
+    {
+      "start": 46.4,
+      "end": 51.32,
+      "text": "É como uma barreira invisível que mantém a energia da sua casa leve e protegida."
+    }
+  ]
+}

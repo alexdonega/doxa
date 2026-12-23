@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DavTxz5uMdF.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.92,
+      "text": "empresário que não reajusta preço está quebrando devagar."
+    },
+    {
+      "start": 2.92,
+      "end": 7.44,
+      "text": "Se você cobra o mesmo valor há quatro anos com medo do cliente ir para o concorrente, a"
+    },
+    {
+      "start": 7.44,
+      "end": 10.2,
+      "text": "inflação já comeu 31% da sua margem."
+    },
+    {
+      "start": 10.2,
+      "end": 13.8,
+      "text": "Você acha que está mantendo o cliente mas na verdade está pagando para ele continuar"
+    },
+    {
+      "start": 13.8,
+      "end": 18.28,
+      "text": "comprando e ainda dá 8% de desconto no fechamento para não perder o pedido."
+    },
+    {
+      "start": 18.28,
+      "end": 21.16,
+      "text": "Cliente que só fica com você por causa de preço não é cliente."
+    },
+    {
+      "start": 21.16,
+      "end": 22.76,
+      "text": "É prejuízo com nota fiscal."
+    }
+  ]
+}

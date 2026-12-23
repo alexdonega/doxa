@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DWkOF6NDlKc.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.8,
+      "text": "Você sabia que existe uma magia capaz de transformar o seu desejo em um símbolo de poder absoluto?"
+    },
+    {
+      "start": 5.8,
+      "end": 8.36,
+      "text": "Vou te ensinar a técnica dos sigilos mágicos."
+    },
+    {
+      "start": 8.36,
+      "end": 11.36,
+      "text": "Uma ferramenta milenar para manifestar o que você quiser."
+    },
+    {
+      "start": 11.36,
+      "end": 16.52,
+      "text": "Ele atua nas camadas mais profundas da mente, movimentando energia sutis de forma poderosa"
+    },
+    {
+      "start": 16.52,
+      "end": 21.92,
+      "text": "para realizar sonhos, atrair prosperidade ou até banir da sua vida o que não serve mais."
+    },
+    {
+      "start": 21.92,
+      "end": 24.32,
+      "text": "Escreva uma frase clara no presente."
+    },
+    {
+      "start": 24.32,
+      "end": 26.4,
+      "text": "Retire as vogais e as letras repetidas."
+    },
+    {
+      "start": 26.4,
+      "end": 30.6,
+      "text": "Com o que sobrar, cria um símbolo visual, um desenho que só você entenda."
+    },
+    {
+      "start": 30.6,
+      "end": 35.92,
+      "text": "Olhe fixamente para ele, sinta a sua vontade sendo selada e depois queime o papel, liberando"
+    },
+    {
+      "start": 35.92,
+      "end": 37.56,
+      "text": "esse comando para o universo."
+    },
+    {
+      "start": 37.56,
+      "end": 41.96,
+      "text": "Ao transformar o desejo em um símbolo, você remove as dúvidas da mente irracional e"
+    },
+    {
+      "start": 41.96,
+      "end": 46.28,
+      "text": "permite que a sua intenção flua sem barreiras até transformar a sua realidade."
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
  "modelo": "jev-1.16.0",
- "requisicoes": 1454,
- "imagens": 1081,
- "input_tokens": 3393636,
- "output_tokens": 572166,
+ "requisicoes": 10590,
+ "imagens": 7849,
+ "input_tokens": 24729658,
+ "output_tokens": 4115990,
  "erros": 0,
- "segundos": 420.1900000000004,
- "custo_usd": 0.0713
+ "segundos": 3080.380000000142,
+ "custo_usd": 0.5193
 }

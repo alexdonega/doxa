@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbbFLPfO0Uz.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "Enquanto o pobre rola o feed, o rico cria o feed."
+    },
+    {
+      "start": 2.76,
+      "end": 7.8,
+      "text": "Todo dia milhões de pessoas gastam 4 horas assistindo o conteúdo dos outros e os outros."
+    },
+    {
+      "start": 7.8,
+      "end": 9.04,
+      "text": "Estão faturando com essa atenção."
+    },
+    {
+      "start": 9.04,
+      "end": 11.36,
+      "text": "Quem aparece vende, quem assiste compra."
+    },
+    {
+      "start": 11.36,
+      "end": 15.4,
+      "text": "E a diferença entre os dois lados da tela, não é dinheiro, é decisão de qual lado"
+    },
+    {
+      "start": 15.4,
+      "end": 16.52,
+      "text": "você quer estar."
+    },
+    {
+      "start": 16.52,
+      "end": 20.32,
+      "text": "Se você ainda acha que aparecer na internet é vaidade, boa sorte competindo com quem"
+    },
+    {
+      "start": 20.32,
+      "end": 21.72,
+      "text": "entendeu que é o novo currículo."
+    }
+  ]
+}

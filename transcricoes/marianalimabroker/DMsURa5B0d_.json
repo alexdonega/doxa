@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DMsURa5B0d_.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.6,
+      "text": "O que um milhão de dólares te compra aqui na Brico versus no Itain, talvez."
+    },
+    {
+      "start": 7.6,
+      "end": 9.44,
+      "text": "Aqui na Brico."
+    },
+    {
+      "start": 9.44,
+      "end": 13.88,
+      "text": "Especialmente na Brico aqui você tem uma ilha."
+    },
+    {
+      "start": 13.88,
+      "end": 20.32,
+      "text": "Uma ilha que é um condomínio privado, onde os seus filhos podem aproveitar o parquinho,"
+    },
+    {
+      "start": 20.32,
+      "end": 24.64,
+      "text": "onde os seus filhos têm um restaurante com comedinha fresca brasileira,"
+    },
+    {
+      "start": 24.64,
+      "end": 29.84,
+      "text": "onde você, se quiser ir para as melhores lojas, os melhores restaurantes da cidade,"
+    },
+    {
+      "start": 29.84,
+      "end": 32.44,
+      "text": "é só andar ali naquela ponte e você já chegou."
+    },
+    {
+      "start": 32.44,
+      "end": 38.04,
+      "text": "Aqui você tem tranquilidade, aqui você não tem carros blindados, aqui você não tem medo."
+    },
+    {
+      "start": 38.04,
+      "end": 42.64,
+      "text": "Aqui você tem não apenas qualidade de vida, mas estilo de vida."
+    },
+    {
+      "start": 42.64,
+      "end": 48.64,
+      "text": "E aí, me conta, você ainda acha que esses 5 milhões de investidos aqui,"
+    },
+    {
+      "start": 48.64,
+      "end": 53.24,
+      "text": "versus esses 5 milhões de investidos no Itain é a mesma coisa?"
+    },
+    {
+      "start": 53.24,
+      "end": 55.84,
+      "text": "E manda uma mensagem e me conta o que você pensa sobre isso."
+    }
+  ]
+}

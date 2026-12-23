@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgQCLllK4hz.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.6,
+      "text": "Essa oportunidade XRE ano de 2022 com apenas 42 mil quilômetros rodados por apenas, olha aqui pra mim, 21190, é isso mesmo."
+    },
+    {
+      "start": 12.6,
+      "end": 15.08,
+      "text": "Quer saber mais informações dessa beleza?"
+    },
+    {
+      "start": 15.08,
+      "end": 17.08,
+      "text": "Clica no link abaixo."
+    }
+  ]
+}

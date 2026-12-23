@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DesADmEKaBp.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.28,
+      "text": "Vocês já sabem, se tem vídeo na telinha, é lógico ter entrega rolando."
+    },
+    {
+      "start": 4.28,
+      "end": 10.56,
+      "text": "Dessa vez que meu brodo viniço, viniço queria te contar um pouquinho sobre como foi a sua trajetória aqui no Innova,"
+    },
+    {
+      "start": 10.56,
+      "end": 15.6,
+      "text": "como você chegou até a nossa loja, se você ficou satisfeito com seu atendimento,"
+    },
+    {
+      "start": 15.6,
+      "end": 18.52,
+      "text": "e claro, se você indicaria o Innova para algum amigo conhecido."
+    },
+    {
+      "start": 18.52,
+      "end": 23.12,
+      "text": "Eu cheguei para o Dicação, um amigo meu comprou aqui,"
+    },
+    {
+      "start": 23.12,
+      "end": 26.8,
+      "text": "e eu já vim aqui várias vezes, já gostei do modelo das motos,"
+    },
+    {
+      "start": 27.0,
+      "end": 30.32,
+      "text": "e atendimento excelente, toco, entendeu?"
+    },
+    {
+      "start": 30.32,
+      "end": 37.48,
+      "text": "E indicaria para todo mundo, da Serra aqui, Serra, Vitola, Esprição, Vila Velha, entendeu?"
+    },
+    {
+      "start": 37.48,
+      "end": 38.84,
+      "text": "Legal, meu irmão, toco."
+    },
+    {
+      "start": 38.84,
+      "end": 39.64,
+      "text": "Tá satisfeito?"
+    },
+    {
+      "start": 39.64,
+      "end": 43.6,
+      "text": "Toco, cara, parabéns pela compra, muito sucesso,"
+    },
+    {
+      "start": 43.6,
+      "end": 48.8,
+      "text": "usa com cuidado, e é isso aí gente, vem para cá, vem garantir a sua também e corre para o Innova."
+    }
+  ]
+}

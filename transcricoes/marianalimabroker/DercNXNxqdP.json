@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DercNXNxqdP.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Todo mundo acha que Miami é sobre praia, é sobre imposto."
+    },
+    {
+      "start": 3.44,
+      "end": 7.82,
+      "text": "Se você deixa um imóvel de 5 milhões de herança no Brasil, seus filhos pagam até"
+    },
+    {
+      "start": 7.82,
+      "end": 9.6,
+      "text": "400 mil pro governo."
+    },
+    {
+      "start": 9.6,
+      "end": 11.44,
+      "text": "No México, 800 mil."
+    },
+    {
+      "start": 11.44,
+      "end": 13.26,
+      "text": "Em Nova Iorque, mais de 1 milhão."
+    },
+    {
+      "start": 13.26,
+      "end": 15.76,
+      "text": "Na Flórida, via holding recebem tudo."
+    },
+    {
+      "start": 15.76,
+      "end": 19.28,
+      "text": "Zero imposto estadual sobre herança ou renda."
+    },
+    {
+      "start": 19.28,
+      "end": 20.92,
+      "text": "Não é praia que atrae bilionário."
+    },
+    {
+      "start": 20.92,
+      "end": 25.18,
+      "text": "É saber que o patrimônio que você levou a vida pra construir vai chegar inteiro"
+    },
+    {
+      "start": 25.18,
+      "end": 26.18,
+      "text": "pros seus filhos."
+    }
+  ]
+}

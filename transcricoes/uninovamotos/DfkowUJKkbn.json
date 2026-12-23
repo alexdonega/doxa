@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DfkowUJKkbn.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Convida vocês para participar neste sábado de 14h do Café da Manhã aqui no grupo Ninova, oferecido pelo Banco Bradesco."
+    },
+    {
+      "start": 8.0,
+      "end": 17.0,
+      "text": "É isso aí galera, eu sou Pedro, gerente financiamento do Banco Bradesco, e sabadão estaremos aqui na Uninova trazendo um delicioso café da manhã e melhor que isso."
+    },
+    {
+      "start": 17.0,
+      "end": 24.5,
+      "text": "Paixas imbatíveis, condições exclusivas, zero de entrada, até 60 dias para você poder pagar sua moto, vem para cá pessoal, não perde tempo não."
+    },
+    {
+      "start": 24.5,
+      "end": 29.9,
+      "text": "Tem brinde também, tanque cheio, rastreador, primeira revisão e troca de óleo."
+    },
+    {
+      "start": 29.9,
+      "end": 31.9,
+      "text": "Vem aqui, vem para cá."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DHGjRnGize-.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Posso investir em Miami sem morar nos Estados Unidos?"
+    },
+    {
+      "start": 3.84,
+      "end": 10.34,
+      "text": "Muita gente me pergunta se é possível investir em Miami sem estar fisicamente aqui nos Estados Unidos."
+    },
+    {
+      "start": 10.34,
+      "end": 11.48,
+      "text": "E a resposta é sim."
+    },
+    {
+      "start": 11.48,
+      "end": 16.38,
+      "text": "Existe muita informação pública, um mercado extremamente organizado"
+    },
+    {
+      "start": 16.38,
+      "end": 21.48,
+      "text": "aonde você consegue escolher exatamente o que você busca."
+    },
+    {
+      "start": 21.48,
+      "end": 28.92,
+      "text": "Se você quer retorno de aluguel, se você quer um investimento aonde você e a família também podem aproveitar."
+    },
+    {
+      "start": 28.96,
+      "end": 31.2,
+      "text": "Então é muito, muito simples."
+    },
+    {
+      "start": 31.2,
+      "end": 35.92,
+      "text": "Se você quer mais informação sobre esse mercado, é só você me mandar um direct."
+    }
+  ]
+}

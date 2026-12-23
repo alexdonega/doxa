@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DZIfIS6hjFK.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.54,
+      "text": "Brasileiro tá comprando casa em Miami sem tirar dinheiro do Brasil."
+    },
+    {
+      "start": 3.54,
+      "end": 4.24,
+      "text": "Funciona assim."
+    },
+    {
+      "start": 4.24,
+      "end": 7.14,
+      "text": "Você dá seu imóvel quitado no Brasil como garantia,"
+    },
+    {
+      "start": 7.14,
+      "end": 10.74,
+      "text": "financia em real e usa esse dinheiro pra comprar em dólar na Flórida?"
+    },
+    {
+      "start": 10.74,
+      "end": 14.46,
+      "text": "Não precisa descapitalizar, não precisa mandar fortuna pro exterior."
+    },
+    {
+      "start": 14.46,
+      "end": 17.7,
+      "text": "E ainda começa a receber aluguel em dólar."
+    },
+    {
+      "start": 17.7,
+      "end": 20.3,
+      "text": "Quem espera juntar mil dólares por mês"
+    },
+    {
+      "start": 20.3,
+      "end": 24.54,
+      "text": "vai ver o mercado de Miami subir mais rápido do que o salário."
+    },
+    {
+      "start": 24.54,
+      "end": 27.64,
+      "text": "Quem usou o imóvel como garantia já tá ganhando em dólar."
+    }
+  ]
+}

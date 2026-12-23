@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhIY2_0KMeA.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Mais uma entrega aqui no Uninova, ó!"
+    },
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "Tô aqui com a Artua, de Pirinno, só a primeira mota aqui com a gente."
+    },
+    {
+      "start": 5.5,
+      "end": 9.0,
+      "text": "Queria saber de você, Artu, o que você achou do atendimento e se indicaria loja?"
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": "Excelente, indigo com certeza, foi ajo, tiraram as minhas duplas,"
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "vai ficar um moto muito bonito, muito conservado."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "É isso aí, eu recomendo ao Uninova."
+    },
+    {
+      "start": 18.0,
+      "end": 19.5,
+      "text": "Galera, já sabe, né?"
+    },
+    {
+      "start": 19.5,
+      "end": 22.0,
+      "text": "Quer adicorir só o moto novo? É só!"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Vem pro Uninova!"
+    }
+  ]
+}

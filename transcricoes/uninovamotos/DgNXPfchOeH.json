@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgNXPfchOeH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.32,
+      "text": "Fala motociclistas de todo o Brasil, novidade na área que na Uni Nova MOTS, olha que maravilha"
+    },
+    {
+      "start": 7.32,
+      "end": 17.32,
+      "text": "que chegou aqui pra gente, CB650R 2023, motocicleta com 4 cilindros, quase 100 cavalos, uma das"
+    },
+    {
+      "start": 17.32,
+      "end": 19.84,
+      "text": "leiquens mais potentes do mundo."
+    },
+    {
+      "start": 19.84,
+      "end": 23.84,
+      "text": "Convite que eu faço pra todos vocês em primeira mão, venho conhecer a moto, fazer um teste"
+    },
+    {
+      "start": 23.84,
+      "end": 28.4,
+      "text": "rádio, traga um sua moto que a gente paga o melhor valor do Espírito Santo."
+    },
+    {
+      "start": 28.4,
+      "end": 29.88,
+      "text": "Vem com tudo pra Uni Nova!"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DQZ5X6ukjjK.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.66,
+      "text": "Tem vários tipos de moto e cada uma delas serve para uma coisa diferente, inclusive para"
+    },
+    {
+      "start": 4.66,
+      "end": 6.64,
+      "text": "mostrar o tipo de pessoa que você é."
+    },
+    {
+      "start": 6.64,
+      "end": 11.48,
+      "text": "A naked é para quem gosta de aceleração e sente prazer em pilotar."
+    },
+    {
+      "start": 11.48,
+      "end": 15.08,
+      "text": "A custom é para quem curte estrada longa e conforto."
+    },
+    {
+      "start": 15.08,
+      "end": 18.92,
+      "text": "A trail é para quem gosta de aventura e não liga para o tipo de terreno."
+    },
+    {
+      "start": 18.92,
+      "end": 23.0,
+      "text": "E a esportiva é para quem quer velocidade e adrenalina de verdade."
+    }
+  ]
+}

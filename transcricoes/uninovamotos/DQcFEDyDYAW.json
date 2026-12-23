@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DQcFEDyDYAW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "A Kavazac Ninja H2R é a moto mais rápida que existe no mundo."
+    },
+    {
+      "start": 4.2,
+      "end": 8.8,
+      "text": "Ela chega a 400 km por hora, mais rápida que muitos carros de F1."
+    },
+    {
+      "start": 8.8,
+      "end": 14.08,
+      "text": "Tem 326 cavalos de potência, motor supercharged e um som que parece de avião."
+    },
+    {
+      "start": 14.08,
+      "end": 17.72,
+      "text": "Ela é tão potente que não é permitida nas ruas, só nas pistas."
+    },
+    {
+      "start": 17.72,
+      "end": 21.4,
+      "text": "Não é só uma moto, é uma máquina feita para quem quer desafiar o impossível."
+    }
+  ]
+}

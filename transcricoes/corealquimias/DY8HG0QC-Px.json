@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DY8HG0QC-Px.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.48,
+      "text": "Você sabia que dá para cortar energéticamente alguém que está te fazendo mal, sem precisar brigar, discutir ou se explicar?"
+    },
+    {
+      "start": 6.48,
+      "end": 11.16,
+      "text": "Vou te ensinar um ritual simples e muito poderoso para afastar essa pessoa da sua vida."
+    },
+    {
+      "start": 11.16,
+      "end": 14.84,
+      "text": "Em uma noite de lua minguante pega um papel e escreve o nome da pessoa."
+    },
+    {
+      "start": 14.84,
+      "end": 20.48,
+      "text": "Agora, acende uma vela preta e começa a pingar a ser em cima do nome, até cobrir completamente."
+    },
+    {
+      "start": 20.48,
+      "end": 26.72,
+      "text": "Enquanto você faz isso, mentaliza um muro alto e forte, se levantando entre você e essa pessoa."
+    },
+    {
+      "start": 26.72,
+      "end": 31.48,
+      "text": "Um muro que bloqueia, protege e separa completamente os caminhos de vocês."
+    },
+    {
+      "start": 31.48,
+      "end": 38.72,
+      "text": "Depois disso, queima o papel com a intenção de que toda energia negativa e toda a influência dessa pessoa sejam dissolvidas."
+    },
+    {
+      "start": 38.72,
+      "end": 42.56,
+      "text": "Mas atenção, isso não é para desejar o mal de ninguém, é para se libertar."
+    },
+    {
+      "start": 42.56,
+      "end": 48.28,
+      "text": "Depois que você faz isso, a energia entre vocês muda e a tendência é essa pessoa se afastar naturalmente de você."
+    }
+  ]
+}

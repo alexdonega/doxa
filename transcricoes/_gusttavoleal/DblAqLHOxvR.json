@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DblAqLHOxvR.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.54,
+      "text": "O maior erro dos empresários dos últimos 5 anos não foi a crise."
+    },
+    {
+      "start": 3.54,
+      "end": 7.0,
+      "text": "Foi ignorar as redes sociais achando que era coisa de adolescente."
+    },
+    {
+      "start": 7.0,
+      "end": 11.34,
+      "text": "Enquanto o médico experiente atendia no consultório vazio, um resenformado com o Instagram forte"
+    },
+    {
+      "start": 11.34,
+      "end": 13.66,
+      "text": "estava com a agenda lotada 3 meses à frente."
+    },
+    {
+      "start": 13.66,
+      "end": 17.12,
+      "text": "O cliente não escolhe mais o melhor, ele escolhe quem ele conhece e ele só conhece"
+    },
+    {
+      "start": 17.12,
+      "end": 18.84,
+      "text": "quem aparece no feed dele todo dia."
+    },
+    {
+      "start": 18.84,
+      "end": 22.5,
+      "text": "Quem ainda acha que a rede social é perda de tempo já perdeu, só não sabe ainda."
+    }
+  ]
+}

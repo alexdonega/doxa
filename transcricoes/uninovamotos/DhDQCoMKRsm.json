@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhDQCoMKRsm.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.76,
+      "text": "Ó pessoal, estou aqui com o Yuri e a gente está com uma excelente oportunidade pra você,"
+    },
+    {
+      "start": 5.76,
+      "end": 10.74,
+      "text": "ó! Estamos com essa tornado 300 ano de 2025!"
+    },
+    {
+      "start": 10.74,
+      "end": 13.9,
+      "text": "Yuri, é um ano de oportunidade pra passar o Natal!"
+    },
+    {
+      "start": 13.9,
+      "end": 18.72,
+      "text": "Galera, com toda a sinceridade do mundo, por apenas 34,990,"
+    },
+    {
+      "start": 18.72,
+      "end": 24.16,
+      "text": "0 km, aventura, versatilidade, 30 cavalos aproximadamente,"
+    },
+    {
+      "start": 24.16,
+      "end": 28.66,
+      "text": "moto que você vai usar no dia a dia e fazer aquele off-road final de semana e passar final de ano com ângulo."
+    },
+    {
+      "start": 30.0,
+      "end": 33.6,
+      "text": "E é isso aí galera, quer saber mais sobre essa moto?"
+    },
+    {
+      "start": 33.6,
+      "end": 37.6,
+      "text": "Quer realizar seu sonho? Vem pra unir nova!"
+    }
+  ]
+}

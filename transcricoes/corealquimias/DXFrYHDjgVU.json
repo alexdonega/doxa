@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/DXFrYHDjgVU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.52,
+      "text": "Você sabia que a fumaça do incenso pode responder as suas perguntas?"
+    },
+    {
+      "start": 3.52,
+      "end": 5.2,
+      "text": "Vou te ensinar como interpretar."
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Faz assim."
+    },
+    {
+      "start": 6.2,
+      "end": 10.8,
+      "text": "Acende o incenso em um ambiente sem vento e observa o movimento da fumaça com atenção."
+    },
+    {
+      "start": 10.8,
+      "end": 12.88,
+      "text": "Ela responde através da direção e da forma."
+    },
+    {
+      "start": 12.88,
+      "end": 16.8,
+      "text": "Quando essa fumaça se move para o lado direito, a resposta tende a ser positiva."
+    },
+    {
+      "start": 16.8,
+      "end": 19.96,
+      "text": "Indo para o lado esquerdo mostra negação ou bloqueio."
+    },
+    {
+      "start": 19.96,
+      "end": 24.12,
+      "text": "Um movimento instável ou tremido revela interferência ou dúvida na questão."
+    },
+    {
+      "start": 24.12,
+      "end": 28.56,
+      "text": "Já quando sobe reta e continua, indica que o pedido foi claro e bem recebido."
+    },
+    {
+      "start": 28.56,
+      "end": 33.92,
+      "text": "Se a fumaça volta na sua direção, é sinal de que a intenção está confusa e precisa ser ajustada."
+    },
+    {
+      "start": 33.92,
+      "end": 37.12,
+      "text": "Espirais mostram que o processo ainda vai levar um tempo."
+    },
+    {
+      "start": 37.12,
+      "end": 42.32,
+      "text": "Agora, quando aparece um desenho parecido com o infinito, pode esperar mudanças importantes chegando."
+    },
+    {
+      "start": 42.32,
+      "end": 45.84,
+      "text": "Depois que você aprende a observar, não tem mais como ignorar."
+    },
+    {
+      "start": 45.84,
+      "end": 47.72,
+      "text": "A fumaça sempre responde."
+    },
+    {
+      "start": 47.72,
+      "end": 50.96,
+      "text": "Testa isso hoje e depois volta aqui para me contar o que você viu."
+    }
+  ]
+}

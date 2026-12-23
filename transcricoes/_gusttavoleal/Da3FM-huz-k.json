@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/Da3FM-huz-k.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "empresário pobre, de mid para economizar."
+    },
+    {
+      "start": 2.24,
+      "end": 5.0,
+      "text": "Empresário rico contrata IA para vender mais."
+    },
+    {
+      "start": 5.0,
+      "end": 8.4,
+      "text": "Um olha para a folha de pagamento e corta a gente para sobrar caixa no fim do mês."
+    },
+    {
+      "start": 8.4,
+      "end": 11.76,
+      "text": "O outro olha para o processo, coloca IA para atender cliente,"
+    },
+    {
+      "start": 11.76,
+      "end": 14.0,
+      "text": "gerar orçamento, fechar venda de madrugada"
+    },
+    {
+      "start": 14.0,
+      "end": 17.12,
+      "text": "e mantém a equipe focada no que dá dinheiro de verdade."
+    },
+    {
+      "start": 17.12,
+      "end": 20.44,
+      "text": "Quem corta gente para sobreviver está administrando a falência."
+    },
+    {
+      "start": 20.44,
+      "end": 23.12,
+      "text": "Quem usa tecnologia para vender mais está construindo empresa."
+    }
+  ]
+}

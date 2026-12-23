@@ -1,0 +1,128 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dgp-omohlaX.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.88,
+      "text": "Como é viver em um condomínio de luxo em Miami?"
+    },
+    {
+      "start": 2.88,
+      "end": 5.84,
+      "text": "É muito mais do que um edifício residencial."
+    },
+    {
+      "start": 5.84,
+      "end": 9.04,
+      "text": "Para começar, a estrutura de bem-estar é de outro nível."
+    },
+    {
+      "start": 9.04,
+      "end": 11.76,
+      "text": "Aqui tem spa completo, sauna seca e vapor,"
+    },
+    {
+      "start": 11.76,
+      "end": 15.68,
+      "text": "salas de massagem privativas e até estações de cold plant."
+    },
+    {
+      "start": 15.68,
+      "end": 18.8,
+      "text": "Segundo, o serviço é de hotel de 5 estrelas,"
+    },
+    {
+      "start": 18.8,
+      "end": 22.84,
+      "text": "com CR de 24 horas que recebe em comenda, agenda motorista,"
+    },
+    {
+      "start": 22.84,
+      "end": 25.16,
+      "text": "reserva restaurante, manobrista e muito mais."
+    },
+    {
+      "start": 25.16,
+      "end": 26.36,
+      "text": "Terceiro, a tecnologia."
+    },
+    {
+      "start": 26.36,
+      "end": 29.84,
+      "text": "Em muitos desses edifícios, o elevador abre direto."
+    },
+    {
+      "start": 29.84,
+      "end": 30.84,
+      "text": "No seu apartamento."
+    },
+    {
+      "start": 30.84,
+      "end": 33.56,
+      "text": "Um acesso por biometria e algumas torres tem"
+    },
+    {
+      "start": 33.56,
+      "end": 37.4,
+      "text": "ele ponto privativo já preparado até para carros voadores."
+    },
+    {
+      "start": 37.4,
+      "end": 40.4,
+      "text": "Quarto, no apartamento as varandas funcionam como"
+    },
+    {
+      "start": 40.4,
+      "end": 43.24,
+      "text": "sala de estar, auar livre com cozinha gourmeche,"
+    },
+    {
+      "start": 43.24,
+      "end": 44.32,
+      "text": "rasqueira e jacuzzi."
+    },
+    {
+      "start": 44.32,
+      "end": 46.44,
+      "text": "A cozinha vem com armários planejados"
+    },
+    {
+      "start": 46.44,
+      "end": 49.56,
+      "text": "e eletrodométicos das melhores marcas do mundo."
+    },
+    {
+      "start": 49.56,
+      "end": 53.12,
+      "text": "E quinto, os espaços sociais fecham o pacote."
+    },
+    {
+      "start": 53.12,
+      "end": 56.76,
+      "text": "Wine cellar privativo, cigar lounge, cinema próprio"
+    },
+    {
+      "start": 56.76,
+      "end": 59.0,
+      "text": "e às vezes restaurante bar de piscina,"
+    },
+    {
+      "start": 59.04,
+      "end": 62.12,
+      "text": "operados por marcas como o Tipeani e Ritz-Kalten"
+    },
+    {
+      "start": 62.12,
+      "end": 64.12,
+      "text": "exclusivos para os moradores."
+    },
+    {
+      "start": 64.12,
+      "end": 66.12,
+      "text": "Você viveria bem num lugar assim?"
+    }
+  ]
+}

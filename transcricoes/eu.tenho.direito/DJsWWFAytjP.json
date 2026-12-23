@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DJsWWFAytjP.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "A conta de luz das pessoas foi cobrada de forma errada durante muito tempo e dá pra recuperar esse dinheiro."
+    },
+    {
+      "start": 4.8,
+      "end": 5.3,
+      "text": "Por quê?"
+    },
+    {
+      "start": 5.3,
+      "end": 9.9,
+      "text": "O ICMS é um imposto que ele julga de acordo com a essencialidade do produto."
+    },
+    {
+      "start": 9.9,
+      "end": 13.8,
+      "text": "Então se é um produto essencial, a líquota dele tem que ser mais baixa."
+    },
+    {
+      "start": 13.8,
+      "end": 21.3,
+      "text": "Então o STF, dando essa decisão pra gente, todo mundo tem um dinheirinho aí pra recuperar em cima do ICMS pago na sua conta de luz."
+    }
+  ]
+}

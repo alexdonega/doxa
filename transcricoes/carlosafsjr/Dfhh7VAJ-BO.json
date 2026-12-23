@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/Dfhh7VAJ-BO.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.76,
+      "text": "Luciano Ruck revelou publicamente que quase caiu na malha fina após declarar um imóvel."
+    },
+    {
+      "start": 5.76,
+      "end": 11.12,
+      "text": "O apresentador contou que confundir valores na declaração quase o levou a bloqueios e"
+    },
+    {
+      "start": 11.12,
+      "end": 16.48,
+      "text": "investigações, mas conseguiu corrigir a tempo após receber um alerta da receita federal."
+    },
+    {
+      "start": 16.48,
+      "end": 17.84,
+      "text": "E a situação ficou limpa."
+    }
+  ]
+}

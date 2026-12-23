@@ -1,0 +1,123 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/C71Wtu-sJBr.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Isso é o tamanho de um apartamento em Miami."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "Miami?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.6,
+      "text": "Isso é o tamanho de uma casa em Orlando."
+    },
+    {
+      "start": 7.5,
+      "end": 10.7,
+      "text": "Quanto você acha que custa para manter isso e quanto você acha que custa para manter isso?"
+    },
+    {
+      "start": 10.7,
+      "end": 16.5,
+      "text": "Tá, então é mais barato manter aqui do que manter aqui pela estrutura, pelo tamanho."
+    },
+    {
+      "start": 16.5,
+      "end": 18.4,
+      "text": "Sabe quanto isso custa por noite?"
+    },
+    {
+      "start": 19.3,
+      "end": 20.4,
+      "text": "R$ 250."
+    },
+    {
+      "start": 20.4,
+      "end": 21.9,
+      "text": "Sabe quanto isso custa por noite?"
+    },
+    {
+      "start": 21.9,
+      "end": 23.1,
+      "text": "R$ 250."
+    },
+    {
+      "start": 23.1,
+      "end": 23.8,
+      "text": "Acabou."
+    },
+    {
+      "start": 23.8,
+      "end": 24.7,
+      "text": "Tá explicado."
+    },
+    {
+      "start": 25.3,
+      "end": 26.8,
+      "text": "O que eu penso sobre Orlando."
+    },
+    {
+      "start": 27.5,
+      "end": 30.9,
+      "text": "Chega com 14 anos e fala, eu não quero ver, mixar em fila, pelo amor de Deus."
+    },
+    {
+      "start": 30.9,
+      "end": 38.0,
+      "text": "E aí você tem um ativo que era por uma razão e talvez você não consiga se desvencelar daquilo com tanta facilidade."
+    },
+    {
+      "start": 38.0,
+      "end": 46.1,
+      "text": "Tá, mas em relação a valorização, você tem uma maior valorização lá no Floreudano, no caso do Miami do que..."
+    },
+    {
+      "start": 46.1,
+      "end": 47.9,
+      "text": "O que que gera a valorização?"
+    },
+    {
+      "start": 48.6,
+      "end": 49.3,
+      "text": "Escaceis."
+    },
+    {
+      "start": 49.3,
+      "end": 50.1,
+      "text": "Escaceis."
+    },
+    {
+      "start": 50.1,
+      "end": 51.6,
+      "text": "Orlando ainda tem um monte de terreno."
+    },
+    {
+      "start": 51.6,
+      "end": 54.4,
+      "text": "Miami tem de molir o prédio para construir outro."
+    },
+    {
+      "start": 54.4,
+      "end": 55.4,
+      "text": "É tipo São Paulo."
+    },
+    {
+      "start": 55.9,
+      "end": 59.4,
+      "text": "Então assim, faz uma diferença enorme porque é o tipo da coisa."
+    },
+    {
+      "start": 59.4,
+      "end": 62.6,
+      "text": "Se você quer, você quer, você não quer. Tem outra pessoa que vai querer."
+    }
+  ]
+}

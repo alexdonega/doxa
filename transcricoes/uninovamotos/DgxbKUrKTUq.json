@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgxbKUrKTUq.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.22,
+      "text": "Fala pessoal, diretamente aqui da Uni Nova Motors, novidade na área, hoje mais cedo a gente vendeu a nossa CB 650R 2023"
+    },
+    {
+      "start": 8.22,
+      "end": 14.18,
+      "text": "Em menos de 6 horas como prometido a gente trouxe uma motocicleta de outra prateleira"
+    },
+    {
+      "start": 14.18,
+      "end": 22.5,
+      "text": "2027 com apenas 47 km de rodados, apresento pra vocês CB 600R 2027"
+    },
+    {
+      "start": 22.5,
+      "end": 27.0,
+      "text": "4 cilindros em linha, uma das nêike desmais cobiçadas no paleta"
+    },
+    {
+      "start": 27.0,
+      "end": 30.5,
+      "text": "São quase 100 cavalos e potência de primeira categoria"
+    },
+    {
+      "start": 30.5,
+      "end": 32.8,
+      "text": "Vem fazer um teste raide não, teste raide não"
+    },
+    {
+      "start": 32.8,
+      "end": 36.3,
+      "text": "Vem conhecer a moto e tragam a sua moto que a gente faz a melhor avaliação do mercado"
+    },
+    {
+      "start": 36.3,
+      "end": 38.3,
+      "text": "Bora com tudo que o show tá só começando"
+    }
+  ]
+}

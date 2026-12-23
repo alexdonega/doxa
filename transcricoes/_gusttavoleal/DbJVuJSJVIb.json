@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbJVuJSJVIb.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "pobre compra, imóvel para alugar, rico compra para vender."
+    },
+    {
+      "start": 2.76,
+      "end": 4.48,
+      "text": "Parece a mesma coisa, mas não é."
+    },
+    {
+      "start": 4.48,
+      "end": 7.92,
+      "text": "Quem vive de aluguel recebe mil, dois mil por mês e acha que está ganhando dinheiro."
+    },
+    {
+      "start": 7.92,
+      "end": 12.48,
+      "text": "Quem compra e vende, gira o capital, lucra 50, 100 mil em uma operação e reinveste."
+    },
+    {
+      "start": 12.48,
+      "end": 15.2,
+      "text": "Um trabalha para o imóvel, o outro faz o imóvel trabalhar."
+    },
+    {
+      "start": 15.2,
+      "end": 18.4,
+      "text": "Se você acha que ficar rico é juntar imóvel parado, você está jogando o jogo"
+    },
+    {
+      "start": 18.4,
+      "end": 19.88,
+      "text": "do pobre com a mentalidade errada."
+    }
+  ]
+}

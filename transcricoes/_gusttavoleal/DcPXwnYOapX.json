@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DcPXwnYOapX.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Uma poltrona virou lenha e valia R$ 380 mil."
+    },
+    {
+      "start": 3.44,
+      "end": 9.4,
+      "text": "Aconteceu em São Paulo, um cara achou uma poltrona velha, de imbuia, jogada num galpão e ia queimar no fim de semana."
+    },
+    {
+      "start": 9.4,
+      "end": 16.08,
+      "text": "Alguém reconheceu o desenho, levou para Leilão. Bateu o martelo em R$ 380 mil, imbuia é madeira nobre, hoje é proibido derrubar."
+    },
+    {
+      "start": 16.08,
+      "end": 19.68,
+      "text": "Cada peça antiga que sobrou virou item de colecionador no mundo inteiro."
+    },
+    {
+      "start": 19.68,
+      "end": 25.04,
+      "text": "Enquanto você troca o móvel da vovó por um MDF de shopping, tem gente ficando rica, catando o que você jogou fora."
+    }
+  ]
+}

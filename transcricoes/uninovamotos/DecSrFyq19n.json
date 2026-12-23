@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DecSrFyq19n.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Novidade quentinha para vocês, pessoal. Desta vez eu apresento para vocês aqui, é a famosa Ornett."
+    },
+    {
+      "start": 7.0,
+      "end": 11.52,
+      "text": "Essa daqui de ano de 2026 com apenas 1.900 km, tá?"
+    },
+    {
+      "start": 11.52,
+      "end": 16.08,
+      "text": "Chegando nesse exato momento de ficando disponível no nosso estoque."
+    },
+    {
+      "start": 16.08,
+      "end": 19.12,
+      "text": "É uma moto que você não encontra facilmente na rua, tá?"
+    },
+    {
+      "start": 19.12,
+      "end": 24.16,
+      "text": "Então, quer ser exclusivo no rolê? Corre que essa daqui não vai parar no estoque, hein?"
+    },
+    {
+      "start": 24.16,
+      "end": 26.16,
+      "text": "Bora? Só vem, galera! Tamos junto!"
+    }
+  ]
+}

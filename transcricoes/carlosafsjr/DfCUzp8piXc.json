@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DfCUzp8piXc.mp4",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.64,
+      "text": "Semana agitada após eleição, como alguns já imaginavam."
+    },
+    {
+      "start": 5.64,
+      "end": 11.62,
+      "text": "Nessa semana, um caso de grande repercussão nacional colocou em evidência um detalhe"
+    },
+    {
+      "start": 11.62,
+      "end": 14.46,
+      "text": "que costuma passar despercebido."
+    },
+    {
+      "start": 14.46,
+      "end": 21.4,
+      "text": "Ter acesso ao usuário master, da conta de uma empresa da qual não se é só se formal."
+    },
+    {
+      "start": 21.4,
+      "end": 28.12,
+      "text": "Evidentemente, não há condenação e a presunção de inocência vale para todos."
+    },
+    {
+      "start": 28.12,
+      "end": 34.72,
+      "text": "Mas o episódio é uma aula sobre riscos que atingem qualquer empresário."
+    },
+    {
+      "start": 34.72,
+      "end": 40.52,
+      "text": "Beneficiário final é quem controla, não quem assina."
+    },
+    {
+      "start": 40.52,
+      "end": 44.34,
+      "text": "Planejar é direito de todos."
+    },
+    {
+      "start": 44.34,
+      "end": 47.4,
+      "text": "Ocultar é sempre um risco."
+    },
+    {
+      "start": 47.4,
+      "end": 52.2,
+      "text": "Dinheiro que cruza a fronteira precisa de justificativo."
+    },
+    {
+      "start": 52.2,
+      "end": 56.44,
+      "text": "Inorar uma ordem custa mais do que contestá-la."
+    },
+    {
+      "start": 56.44,
+      "end": 63.06,
+      "text": "E quanto maior a visibilidade, maior o escrutínio."
+    },
+    {
+      "start": 63.06,
+      "end": 71.5,
+      "text": "Uma resposta não para qualquer um desses itens já merece a revisão."
+    },
+    {
+      "start": 71.5,
+      "end": 78.22,
+      "text": "Patrimônio protegido é patrimônio documentado."
+    },
+    {
+      "start": 78.22,
+      "end": 84.1,
+      "text": "Semana a gente vai discutir alguns itens."
+    },
+    {
+      "start": 84.1,
+      "end": 88.1,
+      "text": "Envia para o o só, seu gestor que precisa ler isso."
+    }
+  ]
+}

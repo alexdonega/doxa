@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/De60YUfJHN5.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.89,
+      "text": "aranjinha"
+    }
+  ]
+}

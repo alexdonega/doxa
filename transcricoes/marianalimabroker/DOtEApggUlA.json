@@ -1,0 +1,128 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DOtEApggUlA.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.88,
+      "text": "Eu sou Mariana, corretora de móveis de luxo em Miami"
+    },
+    {
+      "start": 3.88,
+      "end": 6.76,
+      "text": "e vou te mostrar os meus hotspots."
+    },
+    {
+      "start": 6.76,
+      "end": 9.16,
+      "text": "O primeiro, é claro, é a região da Bricol,"
+    },
+    {
+      "start": 9.16,
+      "end": 13.72,
+      "text": "onde tem os maiores investimentos, tanto em pessoas quanto em móveis."
+    },
+    {
+      "start": 13.72,
+      "end": 17.84,
+      "text": "Uma nova cidade se cria em torno de uma necessidade"
+    },
+    {
+      "start": 17.84,
+      "end": 21.04,
+      "text": "de tantas empresas se mudarem para a região."
+    },
+    {
+      "start": 21.04,
+      "end": 23.72,
+      "text": "Meu outro top spot é Edgewater."
+    },
+    {
+      "start": 23.72,
+      "end": 27.56,
+      "text": "Eu sempre brinco que o que nós sabemos de marketing"
+    },
+    {
+      "start": 27.56,
+      "end": 30.44,
+      "text": "é muito pouco perto do que o público."
+    },
+    {
+      "start": 30.44,
+      "end": 32.48,
+      "text": "Whole Foods e Trader Joe sabem."
+    },
+    {
+      "start": 32.48,
+      "end": 36.56,
+      "text": "Só nesse último mês, esses dois últimos supermercados"
+    },
+    {
+      "start": 36.56,
+      "end": 39.52,
+      "text": "abrirão nessa cidade que, além de tudo,"
+    },
+    {
+      "start": 39.52,
+      "end": 42.92,
+      "text": "tem uma vista espetacular da Bahia de Miami."
+    },
+    {
+      "start": 42.92,
+      "end": 45.8,
+      "text": "E por último, a gente não pode deixar de dizer"
+    },
+    {
+      "start": 45.8,
+      "end": 50.36,
+      "text": "Norte Miami aonde vários projetos estão acontecendo"
+    },
+    {
+      "start": 50.36,
+      "end": 53.72,
+      "text": "e trazendo para você um toque, um toque de férias,"
+    },
+    {
+      "start": 53.72,
+      "end": 56.92,
+      "text": "mas também um toque de investimento imobiliário."
+    },
+    {
+      "start": 56.96,
+      "end": 59.64,
+      "text": "Se você quer entender um pouquinho mais sobre essa cidade,"
+    },
+    {
+      "start": 59.64,
+      "end": 62.36,
+      "text": "me manda uma mensagem e eu vou ter um prazer enorme"
+    },
+    {
+      "start": 62.36,
+      "end": 66.72,
+      "text": "em dividir com você e encontrar o que para você faz mais sentido."
+    },
+    {
+      "start": 66.72,
+      "end": 69.0,
+      "text": "Então, se você está interessado em saber"
+    },
+    {
+      "start": 69.0,
+      "end": 71.32,
+      "text": "um pouquinho mais sobre a cidade de Miami"
+    },
+    {
+      "start": 71.32,
+      "end": 75.4,
+      "text": "ou se debruçar nas oportunidades que a gente tem hoje,"
+    },
+    {
+      "start": 75.4,
+      "end": 78.6,
+      "text": "me manda uma mensagem e eu vou ter um prazer enorme em te atender."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[00:00:00.430 – 00:00:02.830] Você já ouviu falar num golpe do falso advogado?
+[00:00:02.830 – 00:00:07.530] Geralmente nesses golpes criminosos acessam informações públicas nos sites dos tribunais,
+[00:00:07.530 – 00:00:12.430] principalmente de processos que envolvem liberação de valores para fingir ser um advogado de verdade.
+[00:00:13.430 – 00:00:18.430] Eles utilizam mecanismos de buscas por nomes, CPF ou dados específicos do seu processo,
+[00:00:18.430 – 00:00:21.430] e a partir daí, falsas ficam decisões do poder judicial.
+[00:00:21.430 – 00:00:28.030] Com essas informações, os golpistas se passam por advogados, entram em contato com as vítimas,
+[00:00:28.030 – 00:00:34.030] com as camadas de chamadas telefônicas com o TDD, do Estado de Mato Grosso ou outros estados,
+[00:00:34.030 – 00:00:40.030] mensagens via WhatsApp, utilizando fotos dos advogados, logos dos escritórios,
+[00:00:40.030 – 00:00:43.030] utilizando até mesmo a linguagem jurídica.
+[00:00:43.030 – 00:00:48.030] Alguns criminosos chegam a gravar vídeos se apresentando como advogados,
+[00:00:48.030 – 00:00:52.030] vestem roupas sociais, utilizam linguagem técnica.
+[00:00:52.030 – 00:00:58.030] E o objetivo é convencer às vítimas de que para receber valores decorrentes de processos e andamentos,
+[00:00:58.030 – 00:01:03.030] é necessário o pagamento de taxas, impostos e adiantamentos.
+[00:01:03.030 – 00:01:07.030] Os depósitos são exigidos com urgência, muitas vezes sob a ameaça de perda do valor devido
+[00:01:07.030 – 00:01:09.030] ou arquivamento imediado do processo.
+[00:01:09.030 – 00:01:13.030] Esses valores são destinados a contas de intermediários ou contas laranjas,
+[00:01:13.030 – 00:01:16.030] na maioria das vezes abertas com documentos falsos.
+[00:01:17.030 – 00:01:21.030] Após o contato com a vítima, geralmente os criminosos bloqueiam o número de telefone
+[00:01:21.030 – 00:01:23.030] ou o perfil do WhatsApp.
+[00:01:23.030 – 00:01:28.030] Em alguns casos entram em contato novamente, exigindo novos pagamentos sob outros pretestos.
+[00:01:28.030 – 00:01:31.030] Esses golpes vêm alcançando escala nacional,
+[00:01:31.030 – 00:01:34.030] com atuação de grupos criminosos espalhados em todo o país.
+[00:01:34.030 – 00:01:38.030] A Polícia Civil do Mato Grosso vem registrando vários boletes de ocorrência
+[00:01:38.030 – 00:01:41.030] e deflagrando várias operações para aprender esses criminosos.
+[00:01:41.030 – 00:01:43.030] No entanto, precisamos da sua colaboração.
+[00:01:43.030 – 00:01:45.030] Como se prevenir?
+[00:01:45.030 – 00:01:48.030] Primeiro de tudo, não realize qualquer pagamento de imediato,
+[00:01:48.030 – 00:01:52.030] não faça qualquer transferência, não repasse informações pessoais.
+[00:01:52.030 – 00:01:55.030] Entre em contato imediatamente com o seu advogado.
+[00:01:55.030 – 00:01:58.030] Se possível, vá até o escritório do advogado.
+[00:01:58.030 – 00:02:01.030] E se você já caiu no golpe, mantenha a calma.
+[00:02:01.030 – 00:02:04.030] Entre em contato com o seu banco e tente bloquear o valor destinado.
+[00:02:04.030 – 00:02:07.030] Além disso, procure uma delegacia da Polícia Civil.
+[00:02:07.030 – 00:02:12.030] Ou então, registra o bolete de ocorrência na delegacia digital do site da Polícia Civil.

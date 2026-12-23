@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbLccBMO3WG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": "Aí ó, tem que falar com o antecessor, você não se atualizar aqui ó."
+    },
+    {
+      "start": 6.5,
+      "end": 9.5,
+      "text": "Trabalha 24 horas, não é chussaco, não falta."
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "text": "É loucura, hein?"
+    },
+    {
+      "start": 10.5,
+      "end": 11.5,
+      "text": "Não tem que pagar salário."
+    },
+    {
+      "start": 11.5,
+      "end": 12.5,
+      "text": "Ah, é loucura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeSAVAIhIKd.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Tem um detalhe que quase ninguém te conta sobre imóvel de temporada em Miami."
+    },
+    {
+      "start": 4.8,
+      "end": 8.2,
+      "text": "A maioria dos prédios proíbe aluguel por menos de 30 dias."
+    },
+    {
+      "start": 8.2,
+      "end": 12.9,
+      "text": "Você compra achando que vai rentabilizar no Airbnb e descobre que o condomínio não deixa."
+    },
+    {
+      "start": 12.9,
+      "end": 17.1,
+      "text": "O Palma Residences, em Miami Beach, é um dos poucos sem essa restrição."
+    },
+    {
+      "start": 17.1,
+      "end": 22.3,
+      "text": "126 unidades entrega mobiliada a partir de 650 mil dólares."
+    },
+    {
+      "start": 22.3,
+      "end": 27.3,
+      "text": "Comprar imóvel em Miami sem checar a regra de aluguel do prédio é comprar um problema caro."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgXeP6LBNmk.mp4",
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 6.12,
+      "text": "Fala pessoal, Yuri falando da UNI Nova Moto, mês de dezembro começando, tem novidade na área,"
+    },
+    {
+      "start": 6.12,
+      "end": 11.16,
+      "text": "queria fazer um convite super especial para todos vocês, clientes, amigos e motociclistas,"
+    },
+    {
+      "start": 11.16,
+      "end": 13.52,
+      "text": "não só do Espírito Santo, mas de todo o Brasil."
+    },
+    {
+      "start": 13.52,
+      "end": 20.92,
+      "text": "Esse mês a gente está com condições únicas para terminar o ano de 2026 e começar o ano de 2027 com pé direito."
+    },
+    {
+      "start": 20.92,
+      "end": 26.32,
+      "text": "Venha para a UNI Nova conhecer nossas motos, fazer aquele Tech Ride e pegar as melhores condições de fome,"
+    },
+    {
+      "start": 26.32,
+      "end": 29.32,
+      "text": "para não só da grande vitória, mas de todo o estado. Vem comigo!"
+    }
+  ]
+}

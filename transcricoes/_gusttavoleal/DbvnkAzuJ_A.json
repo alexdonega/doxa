@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbvnkAzuJ_A.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "text": "O móvel velho de R$ 200 pode valer R$ 5 mil."
+    },
+    {
+      "start": 3.08,
+      "end": 7.08,
+      "text": "O truque é simples, lixa fina, primer branco e uma cor sólida."
+    },
+    {
+      "start": 7.08,
+      "end": 9.96,
+      "text": "Ninguém troca a peça inteira, troca só os puxadores."
+    },
+    {
+      "start": 9.96,
+      "end": 13.76,
+      "text": "Aquela cômoda da sua avó que está encostada no quarto com esse processo vira peça de"
+    },
+    {
+      "start": 13.76,
+      "end": 16.48,
+      "text": "decoração que designer cobra caro para vender pronta."
+    },
+    {
+      "start": 16.48,
+      "end": 20.72,
+      "text": "Quem joga móvel de madeira maciça no lixo hoje está literalmente queimando dinheiro,"
+    },
+    {
+      "start": 20.72,
+      "end": 23.0,
+      "text": "porque o mercado de móvel restaurado nunca vendeu tanto."
+    }
+  ]
+}

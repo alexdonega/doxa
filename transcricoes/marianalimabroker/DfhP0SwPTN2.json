@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfhP0SwPTN2.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "tem brasileiro deixando de lucrar em dólar com aluguel em Miami por medo do"
+    },
+    {
+      "start": 3.76,
+      "end": 8.72,
+      "text": "property tax. O imposto de 2% ao ano assusta quem olha de fora, mas o que"
+    },
+    {
+      "start": 8.72,
+      "end": 13.0,
+      "text": "ninguém te conta é a matemática do investidor. A Flórida tem imposto de"
+    },
+    {
+      "start": 13.0,
+      "end": 18.2,
+      "text": "renda estadual zero. Enquanto em Nova York, seu lucro de aluguel perde uma fatia"
+    },
+    {
+      "start": 18.2,
+      "end": 23.4,
+      "text": "enorme para o estado, em Miami o que você ganha com Airbnb é livre de taxa"
+    },
+    {
+      "start": 23.4,
+      "end": 28.72,
+      "text": "estadual. O property tax se paga sozinho com o fluxo de caixa."
+    }
+  ]
+}

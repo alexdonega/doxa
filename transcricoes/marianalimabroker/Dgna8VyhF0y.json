@@ -1,0 +1,93 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dgna8VyhF0y.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.16,
+      "text": "Muita gente olha para bairros como Star Island, Fisher Island, Indian Creek e pensa a mesma"
+    },
+    {
+      "start": 6.16,
+      "end": 7.16,
+      "text": "coisa."
+    },
+    {
+      "start": 7.16,
+      "end": 12.4,
+      "text": "Isso é bastante interessante mas não tem nada a ver comigo e eu acho isso absolutamente"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "o contrário."
+    },
+    {
+      "start": 13.4,
+      "end": 18.96,
+      "text": "Na verdade eu acho que esses bairros ensinam muito para quem quer entender Miami com mais"
+    },
+    {
+      "start": 18.96,
+      "end": 24.24,
+      "text": "inteligência, mesmo que essa pessoa nunca vá comprar nada nesses endereços."
+    },
+    {
+      "start": 24.24,
+      "end": 28.96,
+      "text": "Porque quando eu olho para esse toco do mercado eu não estou olhando para mansão,"
+    },
+    {
+      "start": 28.96,
+      "end": 30.56,
+      "text": "sobriedade ou tentação."
+    },
+    {
+      "start": 30.56,
+      "end": 37.24,
+      "text": "Eu estou olhando para um valor extremo que se organiza dentro de uma cidade e isso importa"
+    },
+    {
+      "start": 37.24,
+      "end": 38.24,
+      "text": "muito."
+    },
+    {
+      "start": 38.24,
+      "end": 42.64,
+      "text": "Então quando um brasileiro olha para esses bairros e pensa, ha, isso não serve para mim?"
+    },
+    {
+      "start": 42.64,
+      "end": 47.96,
+      "text": "Ele pode estar perdendo um aprendizado muito interessante porque você não precisa comprar"
+    },
+    {
+      "start": 47.96,
+      "end": 51.56,
+      "text": "no toco para se beneficiar da lógica do toco."
+    },
+    {
+      "start": 51.56,
+      "end": 55.44,
+      "text": "Essa para mim é a virada central desse assunto."
+    },
+    {
+      "start": 55.44,
+      "end": 61.68,
+      "text": "Se você gosta desse olhar comenta ou me escreve dizendo que quero uma série sobre"
+    },
+    {
+      "start": 61.68,
+      "end": 65.04,
+      "text": "os bairros de Miami analisados o jeito certo."
+    },
+    {
+      "start": 65.04,
+      "end": 70.84,
+      "text": "Não só pela estética, mas pela lógica patrimonial e o valor deles."
+    }
+  ]
+}

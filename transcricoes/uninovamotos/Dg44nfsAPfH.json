@@ -1,0 +1,18 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dg44nfsAPfH.mp4",
+  "segments": [
+    {
+      "start": 0.21,
+      "end": 11.37,
+      "text": "Ryan F. Tiger 900 2020 com 22.788 km disponível aqui na Uninóva Moldos, por apenas R$ 53.190."
+    },
+    {
+      "start": 11.37,
+      "end": 16.69,
+      "text": "Chame agora no WhatsApp 27996646733."
+    }
+  ]
+}

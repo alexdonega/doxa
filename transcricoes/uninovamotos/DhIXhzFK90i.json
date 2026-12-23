@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhIXhzFK90i.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.06,
+      "text": "Sabadou com entrega, tô aqui com o Gil, cliente da loja tá, vem lá de linhares pra levar essas R$ 9.00,"
+    },
+    {
+      "start": 8.06,
+      "end": 12.0,
+      "text": "queria saber de vocês Gil, o que você achou do atentimento e se indicaria a loja?"
+    },
+    {
+      "start": 12.0,
+      "end": 18.62,
+      "text": "Atentimento, excelente, já sou cliente e já tenho tempo, já é segunda morte na loja e super indico!"
+    },
+    {
+      "start": 18.62,
+      "end": 25.3,
+      "text": "Que é isso aí pessoal, quer realizar seu sonho? Vem pra Uninove!"
+    }
+  ]
+}

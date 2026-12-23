@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dg7yEVyxqy4.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Você acha que todo imóvel em Miami se comporta igual?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Não mais!"
+    },
+    {
+      "start": 4.0,
+      "end": 10.3,
+      "text": "Entre 2025 e 2026, o mercado de usados passou por ajustes de preços e taxas, enquanto os"
+    },
+    {
+      "start": 10.3,
+      "end": 13.26,
+      "text": "pré-lançamentos seguem atraindo o capital global."
+    },
+    {
+      "start": 13.26,
+      "end": 17.96,
+      "text": "Na planta, você entra com valores de tabela inicial, regras modernas de aluguel e ganha"
+    },
+    {
+      "start": 17.96,
+      "end": 19.26,
+      "text": "a valorização da obra."
+    },
+    {
+      "start": 19.26,
+      "end": 21.84,
+      "text": "Investir bem é escolher o momento certo."
+    },
+    {
+      "start": 21.84,
+      "end": 23.12,
+      "text": "Quer conhecer os projetos?"
+    },
+    {
+      "start": 23.12,
+      "end": 23.62,
+      "text": "Me chama!"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdZApK9OWeU.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.82,
+      "text": "Tem um setor da sua empresa com gente sobrando, tem outro aflogado e você não sabe qual é"
+    },
+    {
+      "start": 3.82,
+      "end": 4.82,
+      "text": "qual."
+    },
+    {
+      "start": 4.82,
+      "end": 8.1,
+      "text": "O Bosswear mostra no dashboard onde está a ociosidade e onde está o gargalo, quem"
+    },
+    {
+      "start": 8.1,
+      "end": 10.66,
+      "text": "precisa ser realocado e quem precisa ser demitido."
+    },
+    {
+      "start": 10.66,
+      "end": 14.12,
+      "text": "O interesse global por essa tecnologia cresceu 214%."
+    },
+    {
+      "start": 14.12,
+      "end": 15.36,
+      "text": "Seus concorrentes já descobriram."
+    },
+    {
+      "start": 15.36,
+      "end": 18.42,
+      "text": "Você ainda contrata mais gente para resolver problema que era de distribuição."
+    },
+    {
+      "start": 18.42,
+      "end": 20.02,
+      "text": "Contratar sem medir antes é a forma mais..."
+    }
+  ]
+}

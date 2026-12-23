@@ -1,0 +1,7 @@
+[00:00:00.000 – 00:00:06.560] O desconto indevido costuma aparecer como mensalidade de entidade associativa no seu contra-cheque.
+[00:00:06.560 – 00:00:11.400] O valor costuma ser baixo, tipo 40 por mês, mas ele repete e some no meio do extrato.
+[00:00:11.400 – 00:00:14.560] Abre o app meu INSS e entra com seu gov.br.
+[00:00:14.560 – 00:00:19.000] Procura consultar descontos de entidades associativas e confere se tem alguma entidade
+[00:00:19.000 – 00:00:20.640] descontando do seu benefício.
+[00:00:20.640 – 00:00:25.600] Se tivere e você não reconhece, marca Não Autorizei e pede a contestação pelos
+[00:00:25.600 – 00:00:28.480] canais oficiais, que são o app e o 135.

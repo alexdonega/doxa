@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DeEsbjmgNzi.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "exercício do voto, cumprido todos os candidatos escolhidos e agora rumo São Paulo"
+    },
+    {
+      "start": 5.2,
+      "end": 10.44,
+      "text": "para que o meu filho possa exercer a cidadania dele, o cumprimento do dever com a nossa pata"
+    },
+    {
+      "start": 10.44,
+      "end": 14.2,
+      "text": "e aí estamos saindo agora do Rio de Janeiro para São Paulo"
+    },
+    {
+      "start": 14.2,
+      "end": 17.4,
+      "text": "para o caso Eduardo poder cumprir com as escolhas dele"
+    },
+    {
+      "start": 17.4,
+      "end": 20.8,
+      "text": "e aí Ricardo, o que você vai fazer hoje meu filho? pra onde estamos indo?"
+    },
+    {
+      "start": 20.8,
+      "end": 23.24,
+      "text": "estamos saindo do Rio de Janeiro, indo lá pra interior de São Paulo"
+    },
+    {
+      "start": 23.24,
+      "end": 24.8,
+      "text": "e aí eu descanso só pra poder votar"
+    },
+    {
+      "start": 24.8,
+      "end": 27.0,
+      "text": "cumprido seu papel de cidadão brasileiro"
+    },
+    {
+      "start": 27.0,
+      "end": 28.8,
+      "text": "exercício de cidadania"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "é isso, bota e ir na pessoa corrente aí galera"
+    }
+  ]
+}

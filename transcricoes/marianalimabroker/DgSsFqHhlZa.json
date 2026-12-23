@@ -1,0 +1,103 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgSsFqHhlZa.mp4",
+  "segments": [
+    {
+      "start": 0.21,
+      "end": 4.87,
+      "text": "O dia de ação de graças é um dia que eu realmente abriu de amar."
+    },
+    {
+      "start": 4.87,
+      "end": 12.89,
+      "text": "Ele é um feriado que não contempla religião, raça, cultura ou linguagem."
+    },
+    {
+      "start": 12.89,
+      "end": 17.97,
+      "text": "Ele é um feriado onde as pessoas contemplam agradecer."
+    },
+    {
+      "start": 17.97,
+      "end": 21.17,
+      "text": "O que é agradecer? O que é a gratidão?"
+    },
+    {
+      "start": 21.17,
+      "end": 27.65,
+      "text": "Para mim a gratidão é a forma mais poderosa de receber."
+    },
+    {
+      "start": 28.05,
+      "end": 31.65,
+      "text": "Porque a partir do momento em que você consegue de fato agradecer por alguma coisa"
+    },
+    {
+      "start": 31.65,
+      "end": 33.45,
+      "text": "é porque você já tem."
+    },
+    {
+      "start": 33.45,
+      "end": 39.29,
+      "text": "Então hoje é no dia de ação de graças eu quero agradecer por me ensinar"
+    },
+    {
+      "start": 39.29,
+      "end": 45.65,
+      "text": "o que de fato a gratidão faz com as pessoas e pelas pessoas."
+    },
+    {
+      "start": 45.65,
+      "end": 50.25,
+      "text": "É um dia que a gente se preocupa aonde o nosso vizinho vai passar o feriado."
+    },
+    {
+      "start": 50.25,
+      "end": 54.61,
+      "text": "Aonde os amigos dos nossos filhos vão passar o feriado."
+    },
+    {
+      "start": 54.61,
+      "end": 60.61,
+      "text": "Aonde até uma pessoa que não é super sua amiga vai estar."
+    },
+    {
+      "start": 60.61,
+      "end": 67.13,
+      "text": "Porque até para essas coisas a gente tem que ter um olhar e um olhar de gratidão."
+    },
+    {
+      "start": 67.13,
+      "end": 72.13,
+      "text": "Eu obviamente sou muito grata primeiramente a minha família."
+    },
+    {
+      "start": 72.13,
+      "end": 78.21,
+      "text": "E especialmente é o meu trabalho para me proporcionar estar presente"
+    },
+    {
+      "start": 78.21,
+      "end": 83.45,
+      "text": "nesses momentos especiais da minha família tanto nos Estados Unidos quanto no Brasil."
+    },
+    {
+      "start": 83.45,
+      "end": 89.73,
+      "text": "Aos meus amigos que são muito queridos de um país e de outro."
+    },
+    {
+      "start": 89.73,
+      "end": 98.53,
+      "text": "E claro a tudo que a gente é abençoado por e às vezes esquece de agradecer por."
+    },
+    {
+      "start": 98.53,
+      "end": 106.53,
+      "text": "Eu desejo um dia de ação de graças maravilhoso e repleto de agradecimentos por aí."
+    }
+  ]
+}

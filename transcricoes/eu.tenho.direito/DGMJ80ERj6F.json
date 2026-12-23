@@ -1,0 +1,73 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DGMJ80ERj6F.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.16,
+      "text": "o golpe circulando no whatsapp que vai roubar todas as suas contas bancárias, edições sociais"
+    },
+    {
+      "start": 5.16,
+      "end": 8.56,
+      "text": "e cartões de crédito. Já salva que eu vou explicar tudo pra vocês."
+    },
+    {
+      "start": 8.56,
+      "end": 14.0,
+      "text": "O golpe é extremamente perigoso e tem muitas pessoas caindo porque os golpistas mandam um"
+    },
+    {
+      "start": 14.0,
+      "end": 21.28,
+      "text": "suposto comprovante transferência bancária. Fica curiosa e acaba clicando nesse link malicioso."
+    },
+    {
+      "start": 21.28,
+      "end": 25.72,
+      "text": "Pode ver que vem no formato zip. Ao clicar no link, automaticamente vai"
+    },
+    {
+      "start": 25.72,
+      "end": 31.24,
+      "text": "baixar um vírus no seu celular ou no teu computador, vai acessar as suas contas bancárias,"
+    },
+    {
+      "start": 31.24,
+      "end": 36.52,
+      "text": "cartões de crédito, redes sociais e outros aplicativos. Antes de eu falar de como se"
+    },
+    {
+      "start": 36.52,
+      "end": 41.12,
+      "text": "prevenir desse golpe, já compartilha e repubblica porque tem muitas pessoas caindo,"
+    },
+    {
+      "start": 41.12,
+      "end": 45.88,
+      "text": "principalmente pessoas idosas. A única forma de não cair nesse link é não"
+    },
+    {
+      "start": 45.88,
+      "end": 51.8,
+      "text": "clicando nesses tipos de arquivo, principalmente se for uma pessoa estranha ou até mesmo conhecido"
+    },
+    {
+      "start": 51.8,
+      "end": 56.68,
+      "text": "porque hoje é muito fácil hackear um whatsapp. Então grava bem essa informação,"
+    },
+    {
+      "start": 56.68,
+      "end": 62.84,
+      "text": "não abrir comprovantes em zip. E a segunda coisa que você vai fazer é seguir o perfil"
+    },
+    {
+      "start": 62.84,
+      "end": 66.92,
+      "text": "porque eu vou manter vocês atualizados sobre esse golpe e outros também."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DanXZb0OmHY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "Você pode perder a empresa inteira sem vender um cliente a menos."
+    },
+    {
+      "start": 2.76,
+      "end": 6.32,
+      "text": "Tem empresário faturando 800 mil por mês com 40 funcionários,"
+    },
+    {
+      "start": 6.32,
+      "end": 10.32,
+      "text": "que vai descobrir em janeiro de 2026 que a margem dele evaporou,"
+    },
+    {
+      "start": 10.32,
+      "end": 14.8,
+      "text": "não porque vendeu menos, porque o imposto que era 2% virou 26,1%."
+    },
+    {
+      "start": 14.8,
+      "end": 18.52,
+      "text": "A folha dele continua igual, o cliente continua pagando o mesmo preço, mas o lucro sumiu."
+    },
+    {
+      "start": 18.52,
+      "end": 21.08,
+      "text": "Quem acha que reforma tributária é assunto de contador"
+    },
+    {
+      "start": 21.08,
+      "end": 24.08,
+      "text": "vai entregar 6 anos de trabalho para o governo sem perceber."
+    }
+  ]
+}

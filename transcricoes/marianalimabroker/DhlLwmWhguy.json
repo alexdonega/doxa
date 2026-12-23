@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhlLwmWhguy.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "Brickhill foi eleito o número 1 lugar para morar em Miami em 2026."
+    },
+    {
+      "start": 4.6,
+      "end": 7.36,
+      "text": "Nota 4,36 de 5."
+    },
+    {
+      "start": 7.36,
+      "end": 9.44,
+      "text": "Avaliação a mais pela Niche."
+    },
+    {
+      "start": 9.44,
+      "end": 14.36,
+      "text": "Só que tem uma coisa curiosa nas 28 avaliações que moradores deixaram sobre o bairro."
+    },
+    {
+      "start": 14.36,
+      "end": 17.36,
+      "text": "A reclamação número 1 é o custo de vida."
+    },
+    {
+      "start": 17.36,
+      "end": 18.48,
+      "text": "É caro morar lá."
+    },
+    {
+      "start": 18.48,
+      "end": 22.2,
+      "text": "E é exatamente isso que faz o investidor brasileiro ganhar dinheiro."
+    },
+    {
+      "start": 22.2,
+      "end": 26.64,
+      "text": "Porque custo alto para o morador significa aluguel alto para o dono do imóvel."
+    },
+    {
+      "start": 26.64,
+      "end": 28.4,
+      "text": "Quem reclama do preço mora."
+    },
+    {
+      "start": 28.4,
+      "end": 29.88,
+      "text": "Quem entende do preço?"
+    },
+    {
+      "start": 29.88,
+      "end": 30.52,
+      "text": "Invest."
+    }
+  ]
+}

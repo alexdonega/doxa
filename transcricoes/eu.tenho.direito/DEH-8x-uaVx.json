@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DEH-8x-uaVx.mp4",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 5.05,
+      "text": "Apache, apache, apache, apache, apache, apache, uh"
+    }
+  ]
+}

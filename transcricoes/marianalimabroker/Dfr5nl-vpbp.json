@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dfr5nl-vpbp.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.06,
+      "text": "Miami vira uma galeria inteira por uma semana."
+    },
+    {
+      "start": 3.06,
+      "end": 10.56,
+      "text": "De 30 de novembro a 6 de dezembro de 2026, mais de 20 feiras de arte acontecem ao mesmo tempo na cidade."
+    },
+    {
+      "start": 10.56,
+      "end": 17.4,
+      "text": "A Art Basel em Miami Beach, a Art Miami, a Nada com galerias de 63 cidades diferentes."
+    },
+    {
+      "start": 17.4,
+      "end": 23.64,
+      "text": "Hotel lotado, restaurante lotado, aluguel de temporada em Miami Beach batendo preço de alta temporada."
+    },
+    {
+      "start": 23.64,
+      "end": 26.64,
+      "text": "Quem tem imóvel próprio nessa semana, não paga o hotel."
+    },
+    {
+      "start": 26.64,
+      "end": 27.28,
+      "text": "Recebe!"
+    }
+  ]
+}

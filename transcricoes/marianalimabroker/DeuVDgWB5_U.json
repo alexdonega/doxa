@@ -1,0 +1,158 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeuVDgWB5_U.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Se o Lula ganhar, vão dizer que o dólar dispara."
+    },
+    {
+      "start": 4.0,
+      "end": 8.3,
+      "text": "Se o Flávio Bolsonaro ganhar, vão dizer que o dólar despenca."
+    },
+    {
+      "start": 8.3,
+      "end": 12.3,
+      "text": "Agora, olha essa cozinha, olha essa sala, olha essa vista."
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Esse apartamento não vota."
+    },
+    {
+      "start": 14.3,
+      "end": 17.6,
+      "text": "Ele fica em Miami, o aluguel dele é em dólar"
+    },
+    {
+      "start": 17.6,
+      "end": 21.3,
+      "text": "e o contrato dele é o mesmo no dia 24 ou no dia 26."
+    },
+    {
+      "start": 21.3,
+      "end": 24.6,
+      "text": "Eu não sei quanto dólar vai estar depois da eleição."
+    },
+    {
+      "start": 24.6,
+      "end": 25.6,
+      "text": "Ninguém sabe."
+    },
+    {
+      "start": 25.6,
+      "end": 28.0,
+      "text": "E quem diz que sabe está chotando."
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "text": "O que eu sei é que eu escuto a mesma frase a mais de seis anos."
+    },
+    {
+      "start": 32.0,
+      "end": 34.7,
+      "text": "Mariana, eu vou esperar o dólar baixar."
+    },
+    {
+      "start": 34.7,
+      "end": 39.4,
+      "text": "Eu ouvi isso com o dólar a 4 reais, ouvi com o dólar a 5"
+    },
+    {
+      "start": 39.4,
+      "end": 41.3,
+      "text": "e ouvi também com o dólar a 6."
+    },
+    {
+      "start": 41.3,
+      "end": 42.3,
+      "text": "Sabe por quê?"
+    },
+    {
+      "start": 42.3,
+      "end": 45.0,
+      "text": "Porque essa pergunta está errada."
+    },
+    {
+      "start": 45.0,
+      "end": 49.8,
+      "text": "A pergunta não é quanto dólar vai estar e nem quem ganha a eleição."
+    },
+    {
+      "start": 49.8,
+      "end": 54.2,
+      "text": "É quanto do que você construiu fica dependendo de um só país."
+    },
+    {
+      "start": 54.2,
+      "end": 56.7,
+      "text": "E isso não é torcer contra o Brasil."
+    },
+    {
+      "start": 56.7,
+      "end": 59.4,
+      "text": "Eu sou brasileira, vivo entre Miami e o Brasil"
+    },
+    {
+      "start": 59.4,
+      "end": 62.1,
+      "text": "e continuo achando que tem muito bom negócio aí."
+    },
+    {
+      "start": 62.1,
+      "end": 65.5,
+      "text": "Só que quem tem acima de 500 mil dólares pra investir"
+    },
+    {
+      "start": 65.5,
+      "end": 68.0,
+      "text": "não deixa tudo na mão da eleição."
+    },
+    {
+      "start": 68.0,
+      "end": 73.0,
+      "text": "Deixe uma parte num lugar em que a regra é a mesma com qualquer resultado."
+    },
+    {
+      "start": 73.0,
+      "end": 75.8,
+      "text": "E essa parte começa pela estratégia."
+    },
+    {
+      "start": 75.8,
+      "end": 77.6,
+      "text": "O imóvel vem depois."
+    },
+    {
+      "start": 77.6,
+      "end": 80.4,
+      "text": "Se fez sentido, faz três coisas."
+    },
+    {
+      "start": 80.4,
+      "end": 82.6,
+      "text": "Primeiro, toque em sábado mais"
+    },
+    {
+      "start": 82.6,
+      "end": 85.1,
+      "text": "e conta o seu cenário pra minha equipe."
+    },
+    {
+      "start": 85.1,
+      "end": 89.6,
+      "text": "Segundo, manda esse vídeo pra aquele amigo que só fala de eleição."
+    },
+    {
+      "start": 89.6,
+      "end": 94.3,
+      "text": "Terceiro, me segue aqui que eu falo de Miami sem torcida."
+    }
+  ]
+}

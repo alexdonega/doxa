@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgsOJPdqWGE.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.78,
+      "text": "Que hoje é dia de entregue. Estou aqui com o Pedro, eu queria saber de você,"
+    },
+    {
+      "start": 3.78,
+      "end": 6.26,
+      "text": "para que você gostou do atendimento e se indicaria loja."
+    },
+    {
+      "start": 6.26,
+      "end": 11.82,
+      "text": "Com certeza o atendimento foi excelente, presunto, agiu em tudo que eu precisava e"
+    },
+    {
+      "start": 11.82,
+      "end": 13.18,
+      "text": "me dicarei a consertiva."
+    },
+    {
+      "start": 13.18,
+      "end": 18.18,
+      "text": "Tem isso aí ó, lugar certo de negociação é na Uni Nova, hein?"
+    },
+    {
+      "start": 18.18,
+      "end": 20.98,
+      "text": "Se você quer adquirir só moto nova já sabe, né?"
+    },
+    {
+      "start": 20.98,
+      "end": 22.74,
+      "text": "Vem pra Uni Nova!"
+    }
+  ]
+}

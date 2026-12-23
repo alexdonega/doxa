@@ -1,0 +1,263 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DdratMRBKFi.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Tem gente que acha que Miami é feita de moda."
+    },
+    {
+      "start": 3.1,
+      "end": 6.9,
+      "text": "E não é. Ela é feita de quem não foi embora."
+    },
+    {
+      "start": 6.9,
+      "end": 8.88,
+      "text": "Coral Gables completou 100 anos,"
+    },
+    {
+      "start": 8.88,
+      "end": 11.6,
+      "text": "nasceu de um pomar de laranja da família Merrick,"
+    },
+    {
+      "start": 11.6,
+      "end": 15.3,
+      "text": "virou a comunidade planejada mais copiada dos Estados Unidos."
+    },
+    {
+      "start": 15.3,
+      "end": 18.14,
+      "text": "E o motivo do centenário não parar por aí."
+    },
+    {
+      "start": 18.14,
+      "end": 19.04,
+      "text": "Agora mesmo."
+    },
+    {
+      "start": 19.04,
+      "end": 22.24,
+      "text": "Tem dois projetos novos rodando dentro do mesmo bairro."
+    },
+    {
+      "start": 22.24,
+      "end": 25.44,
+      "text": "O Cassie, no Merrick Park, já com metade das unidades vendidas,"
+    },
+    {
+      "start": 25.44,
+      "end": 27.24,
+      "text": "antes mesmo de entregar."
+    },
+    {
+      "start": 27.24,
+      "end": 29.28,
+      "text": "E os Seven Teen Gables na Douglas Gold,"
+    },
+    {
+      "start": 29.28,
+      "end": 31.28,
+      "text": "que acabou de iniciar as obras."
+    },
+    {
+      "start": 31.28,
+      "end": 33.92,
+      "text": "100 anos depois, o plano original,"
+    },
+    {
+      "start": 33.92,
+      "end": 37.64,
+      "text": "o bairro continua puxando um capital novo."
+    },
+    {
+      "start": 37.64,
+      "end": 39.04,
+      "text": "E isso não é nostalgia."
+    },
+    {
+      "start": 39.04,
+      "end": 42.72,
+      "text": "É a tese se provando de novo a cada ciclo."
+    },
+    {
+      "start": 42.72,
+      "end": 47.28,
+      "text": "O Delano reabriu as portas depois de anos de reforma."
+    },
+    {
+      "start": 47.28,
+      "end": 50.38,
+      "text": "Mas o que importa aqui é quem entrou dentro dele."
+    },
+    {
+      "start": 50.38,
+      "end": 54.48,
+      "text": "A Paris Sussaire, mais de 70 endereços no mundo de Paris a Dubai,"
+    },
+    {
+      "start": 54.48,
+      "end": 57.18,
+      "text": "trouxe o Gigi Rigolato para a estreia americana,"
+    },
+    {
+      "start": 57.18,
+      "end": 59.68,
+      "text": "linguine e com 24 amejos."
+    },
+    {
+      "start": 59.68,
+      "end": 62.38,
+      "text": "Uma torre de sorvete de pistáceo de 30 centímetros"
+    },
+    {
+      "start": 62.38,
+      "end": 64.48,
+      "text": "e o grupo escolheu pousar nos Estados Unidos"
+    },
+    {
+      "start": 64.48,
+      "end": 66.08,
+      "text": "dentro de um hotel de 30 anos."
+    },
+    {
+      "start": 66.08,
+      "end": 67.18,
+      "text": "Não num prédio novo."
+    },
+    {
+      "start": 67.18,
+      "end": 70.68,
+      "text": "Quando o operador certo aposta no endereço com história"
+    },
+    {
+      "start": 70.68,
+      "end": 73.38,
+      "text": "em vez de construir do zero, ele está dizendo"
+    },
+    {
+      "start": 73.38,
+      "end": 76.18,
+      "text": "esse endereço já vale muito mais"
+    },
+    {
+      "start": 76.18,
+      "end": 78.78,
+      "text": "do que qualquer coisa que eu egaria do nada."
+    },
+    {
+      "start": 78.78,
+      "end": 80.08,
+      "text": "O Mr. Shaw fechou."
+    },
+    {
+      "start": 80.08,
+      "end": 83.58,
+      "text": "Depois de 16 anos dentro do W. South Beach."
+    },
+    {
+      "start": 83.58,
+      "end": 86.18,
+      "text": "O Seed Queen de Sunset Harbor também fechou."
+    },
+    {
+      "start": 86.18,
+      "end": 89.28,
+      "text": "O Chicho, um dos lançamentos mais esperados em 25,"
+    },
+    {
+      "start": 89.28,
+      "end": 91.68,
+      "text": "fechou depois de um ano em Wengwood."
+    },
+    {
+      "start": 91.68,
+      "end": 93.18,
+      "text": "Do outro lado da cidade,"
+    },
+    {
+      "start": 93.18,
+      "end": 96.68,
+      "text": "a Elliott Management comprou o Mayor Fairhouse no Grove"
+    },
+    {
+      "start": 96.68,
+      "end": 100.18,
+      "text": "e colocou um operador que só faz uma coisa,"
+    },
+    {
+      "start": 100.18,
+      "end": 103.28,
+      "text": "hotel pensado para o bairro onde ele está."
+    },
+    {
+      "start": 103.28,
+      "end": 106.28,
+      "text": "Com gente que tem nome dentro do próprio negócio."
+    },
+    {
+      "start": 106.28,
+      "end": 108.88,
+      "text": "Marca famosa, não segura restaurante."
+    },
+    {
+      "start": 108.88,
+      "end": 110.98,
+      "text": "Dono presente, segura."
+    },
+    {
+      "start": 110.98,
+      "end": 114.68,
+      "text": "100 anos de Coral Gables com capital novo entrando agora."
+    },
+    {
+      "start": 114.68,
+      "end": 116.28,
+      "text": "Uma estreia americana,"
+    },
+    {
+      "start": 116.28,
+      "end": 119.88,
+      "text": "escolhendo um endereço antigo em vez de um edifício novo."
+    },
+    {
+      "start": 119.88,
+      "end": 122.98,
+      "text": "Três fechamentos por falta de dono presente,"
+    },
+    {
+      "start": 122.98,
+      "end": 123.98,
+      "text": "a mesma lição."
+    },
+    {
+      "start": 123.98,
+      "end": 126.08,
+      "text": "Três escalas de tipos diferentes."
+    },
+    {
+      "start": 126.08,
+      "end": 129.08,
+      "text": "Miami nunca recompensou quem passou rápido."
+    },
+    {
+      "start": 129.08,
+      "end": 132.38,
+      "text": "Recompensa quem fica com o nome próprio na porta."
+    },
+    {
+      "start": 132.38,
+      "end": 135.38,
+      "text": "Esse é o quinto episódio de Miami Unit Minuto"
+    },
+    {
+      "start": 135.38,
+      "end": 136.98,
+      "text": "e me segue para o próximo."
+    }
+  ]
+}

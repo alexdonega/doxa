@@ -1,0 +1,103 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DagAvOvRciN.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.44,
+      "text": "Olha só, que louco isso que eu vou falar."
+    },
+    {
+      "start": 1.44,
+      "end": 4.14,
+      "text": "Durante muito tempo eu era bloqueado nessas lojas assim, de alto nível."
+    },
+    {
+      "start": 4.14,
+      "end": 7.6,
+      "text": "Porque eu vim da família humilde, cara, cresci na periferia."
+    },
+    {
+      "start": 7.6,
+      "end": 8.9,
+      "text": "Então não tinha muita condição."
+    },
+    {
+      "start": 8.9,
+      "end": 10.14,
+      "text": "Entendeu? Então tudo era muito difícil."
+    },
+    {
+      "start": 10.14,
+      "end": 12.84,
+      "text": "Então quando eu comecei a ter uma condição, mesmo tendo um condição de pagar as aulas"
+    },
+    {
+      "start": 12.84,
+      "end": 15.56,
+      "text": "no sapato, não tens uma bolsa, seja lá o que for, eu não conseguia entrar para"
+    },
+    {
+      "start": 15.56,
+      "end": 16.56,
+      "text": "entrar na loja não."
+    },
+    {
+      "start": 16.56,
+      "end": 19.68,
+      "text": "Porque tinha uma resistência, como se não fosse um merecimento, não tinha um merecimento."
+    },
+    {
+      "start": 19.68,
+      "end": 22.44,
+      "text": "Em um treinamento de um cara, ele falou assim, você tem que sentar no restaurante"
+    },
+    {
+      "start": 22.44,
+      "end": 24.92,
+      "text": "de carro e pedir nem que seja uma água para você desbloquear."
+    },
+    {
+      "start": 24.92,
+      "end": 26.32,
+      "text": "E eu falei, cara, eu comecei fazendo isso."
+    },
+    {
+      "start": 26.32,
+      "end": 28.56,
+      "text": "Aí eu comecei, a primeira coisa que eu fiz foi viajar sozinho."
+    },
+    {
+      "start": 28.56,
+      "end": 29.56,
+      "text": "Eu nunca tinha viajado sozinho."
+    },
+    {
+      "start": 29.56,
+      "end": 30.92,
+      "text": "E aí eu fiz a primeira via e sozinho."
+    },
+    {
+      "start": 30.92,
+      "end": 34.2,
+      "text": "Cara, depois daquilo as coisas foram desbloqueando, eu comecei a ganhar asas, pô."
+    },
+    {
+      "start": 34.2,
+      "end": 35.64,
+      "text": "E aí você vai se sentindo merecedor."
+    },
+    {
+      "start": 35.64,
+      "end": 38.44,
+      "text": "Porque não é sobre o seu passado, é o que você está fazendo para chegar no"
+    },
+    {
+      "start": 38.44,
+      "end": 39.04,
+      "text": "seu futuro, mano."
+    }
+  ]
+}

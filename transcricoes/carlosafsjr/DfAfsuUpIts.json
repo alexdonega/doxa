@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DfAfsuUpIts.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.34,
+      "text": "Todo mundo fala que só rico paga muito imposto, mas o maior mito é que pobre escapa dessa conta."
+    },
+    {
+      "start": 5.34,
+      "end": 11.22,
+      "text": "No Brasil, qualquer pessoa que compra arroz, luz ou até uma panela paga imposto escondido no preço."
+    },
+    {
+      "start": 11.22,
+      "end": 15.84,
+      "text": "Mas ninguém vê que metade do ano você só trabalha pra devolver dinheiro pro governo."
+    },
+    {
+      "start": 15.84,
+      "end": 16.84,
+      "text": "E nem percebe."
+    }
+  ]
+}

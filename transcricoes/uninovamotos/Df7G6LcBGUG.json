@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Df7G6LcBGUG.mp4",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 6.08,
+      "text": "Fala meu sonhadores, estou aqui com mais uma entrega com a nossa amiga Liza, eu queria saber de você Liza,"
+    },
+    {
+      "start": 6.08,
+      "end": 8.88,
+      "text": "quem que você achou do atendimento e se você indicaria loja?"
+    },
+    {
+      "start": 8.88,
+      "end": 13.08,
+      "text": "Eu achei nota 10, indicaria 10 mil vezes, salvem gente!"
+    },
+    {
+      "start": 13.08,
+      "end": 18.08,
+      "text": "E é isso, se você quer realizar seu sonho, vem pra Uninova!"
+    }
+  ]
+}

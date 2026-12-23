@@ -1,0 +1,153 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/C-D-OYxtSV7.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "Miami é hoje o terceiro turismo médico do mundo."
+    },
+    {
+      "start": 3.76,
+      "end": 8.08,
+      "text": "Por quê? Porque eles foram trazendo médicos especialistas pra ficarem ali."
+    },
+    {
+      "start": 8.08,
+      "end": 12.24,
+      "text": "Então assim, a pessoa que opera um câncer dentro do cérebro era em Miami."
+    },
+    {
+      "start": 12.24,
+      "end": 17.52,
+      "text": "A pessoa que faz uma cirurgia ótica, que é supera ultra especial em Miami."
+    },
+    {
+      "start": 17.52,
+      "end": 20.36,
+      "text": "A gente tem ótimos hospitais, a gente tem uma qualidade de vida"
+    },
+    {
+      "start": 20.36,
+      "end": 22.32,
+      "text": "pra recuperação de doente maravilhoso."
+    },
+    {
+      "start": 22.32,
+      "end": 25.4,
+      "text": "Então assim, são várias coisas que eles foram fazendo ao longo dos anos"
+    },
+    {
+      "start": 25.4,
+      "end": 29.24,
+      "text": "pra que realmente o crescimento tivesse um basamento, né?"
+    },
+    {
+      "start": 29.24,
+      "end": 32.12,
+      "text": "Não fosse uma cidade simplesmente de Oba Oba,"
+    },
+    {
+      "start": 32.12,
+      "end": 35.72,
+      "text": "que hoje culminou, por exemplo, do Jeff Bezos e Morai Miami."
+    },
+    {
+      "start": 35.72,
+      "end": 39.44,
+      "text": "O citadel mudar o headquarters deles inteiro pra Miami."
+    },
+    {
+      "start": 39.44,
+      "end": 42.24,
+      "text": "Então após a pandemia, o que aconteceu na pandemia?"
+    },
+    {
+      "start": 42.24,
+      "end": 45.12,
+      "text": "Todo mundo veio porque era o único lugar que as pessoas não estavam"
+    },
+    {
+      "start": 45.12,
+      "end": 46.72,
+      "text": "literalmente morrendo em cima do outro."
+    },
+    {
+      "start": 46.72,
+      "end": 50.52,
+      "text": "Por quê? Porque tem espaço, porque as coisas são mais abertas,"
+    },
+    {
+      "start": 50.52,
+      "end": 54.48,
+      "text": "porque a gente tem muito mais hospital do que gente que usa hospital"
+    },
+    {
+      "start": 54.48,
+      "end": 56.16,
+      "text": "por conta do turismo médico."
+    },
+    {
+      "start": 56.2,
+      "end": 58.92,
+      "text": "E aí quando ele se viu, é uma cidade incrível,"
+    },
+    {
+      "start": 58.92,
+      "end": 62.56,
+      "text": "que tem tudo isso de coisa pra fazer, ainda pago 40% menos de imposto,"
+    },
+    {
+      "start": 62.56,
+      "end": 66.04,
+      "text": "porque na Florida não existem state income tax."
+    },
+    {
+      "start": 66.04,
+      "end": 69.04,
+      "text": "Então é um imposto do Estado que não se cobra na Florida."
+    },
+    {
+      "start": 69.04,
+      "end": 71.12,
+      "text": "Então por exemplo, uma pessoa que mora em Nova Iorque,"
+    },
+    {
+      "start": 71.12,
+      "end": 73.96,
+      "text": "ele vai pagar algo em torno de 30, 40% a menos."
+    },
+    {
+      "start": 73.96,
+      "end": 75.76,
+      "text": "Isso é a prestação da casa dele."
+    },
+    {
+      "start": 75.76,
+      "end": 77.6,
+      "text": "Ele fala, eu tô lá acordando 5 horas da manhã,"
+    },
+    {
+      "start": 77.6,
+      "end": 79.76,
+      "text": "dando na neve com a pessoa passando uma mala em cima de mim."
+    },
+    {
+      "start": 79.76,
+      "end": 82.8,
+      "text": "E eu tô aqui, todo mundo sorrindo, o céu azul,"
+    },
+    {
+      "start": 82.8,
+      "end": 85.08,
+      "text": "tipo, a noite se eu quiser ir num restaurante Michelin,"
+    },
+    {
+      "start": 85.08,
+      "end": 87.52,
+      "text": "se eu quiser que eu não jogue um chinelo pra praia também vou."
+    }
+  ]
+}

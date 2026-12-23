@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/De9kgW1RVP-.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.2,
+      "text": "A Cervera Real Estate já vendeu 16 bilhões de dólares em condomínios no sul da Flórida."
+    },
+    {
+      "start": 7.2,
+      "end": 11.64,
+      "text": "E quase todo o dono de short term rental ignora a maior regra de Miami,"
+    },
+    {
+      "start": 11.64,
+      "end": 13.84,
+      "text": "o zoniamento restrito para a temporada."
+    },
+    {
+      "start": 13.84,
+      "end": 17.52,
+      "text": "Se você calcula a ROI com a diária de hoje, errou a conta."
+    },
+    {
+      "start": 17.52,
+      "end": 22.04,
+      "text": "Nos picos de Art Basel, Boat Show e F1, a ocupação é máxima."
+    },
+    {
+      "start": 22.04,
+      "end": 26.72,
+      "text": "Como o estoque de imóveis permitidos é fixo, o preço vira um leilão, a diária é explode."
+    },
+    {
+      "start": 26.72,
+      "end": 30.32,
+      "text": "Vale entender esse ciclo e a localização certa antes de comprar."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfsG_GuBqgl.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "Nem Mar posta Miami como sua segunda casa."
+    },
+    {
+      "start": 3.5,
+      "end": 6.84,
+      "text": "Mas o sonho brasileiro quase nunca é sua praia."
+    },
+    {
+      "start": 6.84,
+      "end": 11.22,
+      "text": "Miami virou uma mistura perfeita de vitrine e estratégia."
+    },
+    {
+      "start": 11.22,
+      "end": 16.98,
+      "text": "Você chega como turista e encontra uma cidade com uma comunidade brasileira grande,"
+    },
+    {
+      "start": 16.98,
+      "end": 19.44,
+      "text": "rede latina forte e vida em dólar."
+    },
+    {
+      "start": 19.44,
+      "end": 23.6,
+      "text": "Só que por trás do lifestyle tem uma decisão bem prática."
+    },
+    {
+      "start": 23.6,
+      "end": 29.2,
+      "text": "Muita gente saiu do voo passar férias e foi pra voo ancorar meu patrimônio."
+    },
+    {
+      "start": 29.2,
+      "end": 31.84,
+      "text": "E a Florida ainda tem um detalhe que pesa no bolso."
+    },
+    {
+      "start": 31.84,
+      "end": 34.32,
+      "text": "Não cobra em posto estadual sobre renda."
+    },
+    {
+      "start": 34.32,
+      "end": 36.24,
+      "text": "Aí o sonho muda de formato."
+    },
+    {
+      "start": 36.24,
+      "end": 38.04,
+      "text": "Não é mais morar perto do mar."
+    },
+    {
+      "start": 38.04,
+      "end": 41.18,
+      "text": "É a proteção cambial, diversificação,"
+    },
+    {
+      "start": 41.18,
+      "end": 44.76,
+      "text": "emprezendo junto o family, oficio, olhando o endereço"
+    },
+    {
+      "start": 44.76,
+      "end": 46.88,
+      "text": "e imóvel virando peça de um plano."
+    },
+    {
+      "start": 46.88,
+      "end": 47.76,
+      "text": "Não um capricho."
+    },
+    {
+      "start": 47.76,
+      "end": 50.02,
+      "text": "Só que tem um filtro silencioso."
+    },
+    {
+      "start": 50.02,
+      "end": 52.48,
+      "text": "Miami não perdoa desorganização."
+    },
+    {
+      "start": 52.48,
+      "end": 56.02,
+      "text": "Porque custo de vida e contas em dólar não negociam."
+    },
+    {
+      "start": 56.02,
+      "end": 59.48,
+      "text": "Você quer Miami como cenário ou como estratégia?"
+    }
+  ]
+}

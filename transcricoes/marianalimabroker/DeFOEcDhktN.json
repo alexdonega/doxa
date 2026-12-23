@@ -1,0 +1,103 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeFOEcDhktN.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.74,
+      "text": "Se tem uma coisa que eu vejo muito no mercado de Miami e principalmente quando eu tenho do cliente brasileiro"
+    },
+    {
+      "start": 7.74,
+      "end": 12.56,
+      "text": "é gente achando que prejuízo acontece na hora da compra."
+    },
+    {
+      "start": 12.56,
+      "end": 17.66,
+      "text": "E sinceramente, na maior parte das vezes, não é aí que o problema começa."
+    },
+    {
+      "start": 17.66,
+      "end": 19.42,
+      "text": "O problema começa antes."
+    },
+    {
+      "start": 19.42,
+      "end": 28.22,
+      "text": "Começa na forma como a pessoa chega nesse mercado, no que ela está enxergando e nas perguntas que ela não faz."
+    },
+    {
+      "start": 28.24,
+      "end": 31.58,
+      "text": "Espectativa com que ela entra."
+    },
+    {
+      "start": 31.58,
+      "end": 38.8,
+      "text": "Eu insisto nisso porque o mercado internacional tem muita gente sofisticada comprando errado."
+    },
+    {
+      "start": 38.8,
+      "end": 43.7,
+      "text": "Isso não impede um erro patrimonial, mas às vezes mascarou eu."
+    },
+    {
+      "start": 43.7,
+      "end": 53.86,
+      "text": "Então quando o brasileiro entra nesse mercado confiante demais e preparado de menos, ele tende a perceber tarde coisas que deveriam ser filtradas cedo."
+    },
+    {
+      "start": 53.86,
+      "end": 57.66,
+      "text": "E por isso, depois vem aquelas frases clássicas."
+    },
+    {
+      "start": 57.66,
+      "end": 61.94,
+      "text": "Eu não sabia que isso ia pesar tanto. Eu achei que seria mais simples."
+    },
+    {
+      "start": 61.94,
+      "end": 65.02,
+      "text": "Se eu soubesse disso antes, eu teria analisado de um outro jeito."
+    },
+    {
+      "start": 65.02,
+      "end": 67.26,
+      "text": "E eu sempre penso a mesma coisa."
+    },
+    {
+      "start": 67.26,
+      "end": 68.94,
+      "text": "O problema não foi Miami."
+    },
+    {
+      "start": 68.94,
+      "end": 73.94,
+      "text": "O problema foi você entrar em Miami sem a tradução correta."
+    },
+    {
+      "start": 73.94,
+      "end": 83.94,
+      "text": "Então se eu pudesse resumir esse vídeo em uma frase, seria o brasileiro não perde dinheiro em Miami na hora da assinatura."
+    },
+    {
+      "start": 83.94,
+      "end": 91.3,
+      "text": "Ele perde quando ele entra com pressa, sem tese e encantado com a pergunta errada."
+    },
+    {
+      "start": 91.3,
+      "end": 96.18,
+      "text": "E se esse tema fizer sentido pra você, comenta aqui embaixo a palavra mapa."
+    },
+    {
+      "start": 96.18,
+      "end": 107.78,
+      "text": "Porque no próximo vídeo eu posso mostrar exatamente como eu filtro oportunidades para um brasileiro que quer entrar em Miami de forma inteligente e com muito menos risco."
+    }
+  ]
+}

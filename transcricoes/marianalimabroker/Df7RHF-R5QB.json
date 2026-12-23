@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Df7RHF-R5QB.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "A North Development lançou um conceito chamado Domus Flats."
+    },
+    {
+      "start": 3.84,
+      "end": 6.68,
+      "text": "É o primeiro prédio pronto desse formato em Brickle."
+    },
+    {
+      "start": 6.68,
+      "end": 12.8,
+      "text": "171 residências que já saem mobiliadas, com áudio, chaves digitais no celular e a unidade"
+    },
+    {
+      "start": 12.8,
+      "end": 18.16,
+      "text": "distribuída em mais 85 plataformas, como Marriott Bonvoy e World of Hyatt."
+    },
+    {
+      "start": 18.16,
+      "end": 19.28,
+      "text": "Compare com o tradicional."
+    },
+    {
+      "start": 19.28,
+      "end": 24.48,
+      "text": "Você compra o estúdio, paga decorador, fotógrafo, cadastra nos sites e torce para"
+    },
+    {
+      "start": 24.48,
+      "end": 25.48,
+      "text": "lugar."
+    },
+    {
+      "start": 25.48,
+      "end": 30.2,
+      "text": "O force management faz tudo com pressificação dinâmica e recepção 24 horas."
+    },
+    {
+      "start": 30.2,
+      "end": 31.48,
+      "text": "O UGGER da hotelaria."
+    },
+    {
+      "start": 31.48,
+      "end": 35.48,
+      "text": "É esse acesso que eu estruturo para o investidor brasileiro no Domus Brickle Park."
+    }
+  ]
+}

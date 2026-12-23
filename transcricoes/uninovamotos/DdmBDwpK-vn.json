@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DdmBDwpK-vn.mp4",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.62,
+      "text": "Aposta e pro céu, nas ferras do dia chega"
+    },
+    {
+      "start": 5.62,
+      "end": 9.56,
+      "text": "Me estreve no papel, que a minha estrela um dia"
+    },
+    {
+      "start": 9.56,
+      "end": 12.58,
+      "text": "Vai brilhar, vi minha mãe chorar"
+    },
+    {
+      "start": 12.58,
+      "end": 15.58,
+      "text": "Por não ter uma condição melhor"
+    },
+    {
+      "start": 15.58,
+      "end": 20.32,
+      "text": "Meu pai se esforçar, com a determinação e sua"
+    },
+    {
+      "start": 20.32,
+      "end": 23.6,
+      "text": "Você capilar, você gostar pro mundo"
+    },
+    {
+      "start": 23.6,
+      "end": 26.92,
+      "text": "Alguém que sou eu, sou motivação"
+    },
+    {
+      "start": 26.92,
+      "end": 27.52,
+      "text": "E a sua..."
+    }
+  ]
+}

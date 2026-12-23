@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dd9qVttNyk7.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "dia primeiro também é dia de entregue, tô aqui com o Igor"
+    },
+    {
+      "start": 3.6,
+      "end": 6.8,
+      "text": "e eu queria saber de você Igor, o que você achou da experiência?"
+    },
+    {
+      "start": 6.8,
+      "end": 10.0,
+      "text": "cara, então a loja foi a indicação de um amigo meu"
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "eu gostei muito da atendimento, da atendimento do Jefferson"
+    },
+    {
+      "start": 13.0,
+      "end": 17.0,
+      "text": "principalmente as notas e opções tem aqui"
+    },
+    {
+      "start": 17.0,
+      "end": 19.6,
+      "text": "muita variedade de opção, muito bom, entendeu?"
+    },
+    {
+      "start": 19.6,
+      "end": 24.4,
+      "text": "com certeza indicaria para outra pessoa a loja é nota 10"
+    },
+    {
+      "start": 24.4,
+      "end": 28.6,
+      "text": "e é isso aí pessoal, o mês começou e as oportunidades também"
+    },
+    {
+      "start": 28.6,
+      "end": 32.2,
+      "text": "então não perca tempo e vem para onde nova?"
+    }
+  ]
+}

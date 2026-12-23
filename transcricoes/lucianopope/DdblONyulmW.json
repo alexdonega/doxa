@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/lucianopope/DdblONyulmW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "text": "Tem uma coisa que dono de empresa não quer que outro dono descubra."
+    },
+    {
+      "start": 2.9,
+      "end": 6.44,
+      "text": "Existe um relatório que chega no WhatsApp do dono mostrando com nome e sobrenome"
+    },
+    {
+      "start": 6.44,
+      "end": 9.08,
+      "text": "quem do time produz duas horas por dia e recebe por oito."
+    },
+    {
+      "start": 9.08,
+      "end": 11.88,
+      "text": "Mostra em qual setor está sobrando gente, em qual está faltando"
+    },
+    {
+      "start": 11.88,
+      "end": 14.24,
+      "text": "e o valor em reais que aquele mês custou de prejuízo."
+    },
+    {
+      "start": 14.24,
+      "end": 14.98,
+      "text": "Chama-se Bosswear."
+    },
+    {
+      "start": 14.98,
+      "end": 16.24,
+      "text": "Nos Estados Unidos já é padrão."
+    },
+    {
+      "start": 16.24,
+      "end": 17.98,
+      "text": "Aqui quem descobri primeiro sai na frente."
+    },
+    {
+      "start": 17.98,
+      "end": 19.28,
+      "text": "Quem descobri por último quebra."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhONYOuSX2E.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.6,
+      "text": "Fala galera, a novidade é que na UNI Nova Mox, CD300 Twister 2024 desempenha o economia"
+    },
+    {
+      "start": 7.6,
+      "end": 9.32,
+      "text": "e ver satilidade."
+    },
+    {
+      "start": 9.32,
+      "end": 15.04,
+      "text": "O Vitpeito para todos vocês virem aqui conhecer essa maravilha que chegou pronta entrega,"
+    },
+    {
+      "start": 15.04,
+      "end": 20.88,
+      "text": "lembrando sempre, melhores taxas do financiamento do Brasil e o melhor preço na sua seminova."
+    },
+    {
+      "start": 20.88,
+      "end": 21.88,
+      "text": "Vem comigo!"
+    }
+  ]
+}

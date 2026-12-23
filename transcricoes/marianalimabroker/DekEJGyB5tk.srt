@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:03,400
+Todo mundo acha que comprar em Miami Beach exige milhões.
+
+2
+00:00:03,400 --> 00:00:07,100
+Palma Residences começa em 650 mil dólares.
+
+3
+00:00:07,100 --> 00:00:10,400
+É o mesmo valor de uma cobertura em bairro médio de São Paulo,
+
+4
+00:00:10,400 --> 00:00:12,500
+só que num prédio de 14 andares,
+
+5
+00:00:12,500 --> 00:00:16,000
+há duas quadras do Baal Harbor com 126 unidades
+
+6
+00:00:16,000 --> 00:00:18,100
+e sem restrição de aluguel de temporada.
+
+7
+00:00:18,100 --> 00:00:21,300
+Ou seja, você usa quando quiser e aluga o resto do ano.
+
+8
+00:00:21,300 --> 00:00:23,100
+Miami Beach nunca foi para milionário,
+
+9
+00:00:23,100 --> 00:00:24,700
+foi para quem soube chegar primeiro.

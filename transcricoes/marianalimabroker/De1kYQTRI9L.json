@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/De1kYQTRI9L.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.74,
+      "text": "Comprar em pré-construção em Miami significa comprar um imóvel direto da incorporadora antes de ele ficar pronto."
+    },
+    {
+      "start": 7.74,
+      "end": 13.28,
+      "text": "Funciona assim. Você trava o preço de tabela hoje, paga parcelado sem juros ao longo da obra"
+    },
+    {
+      "start": 13.28,
+      "end": 16.0,
+      "text": "e só quita o restante na entrega das chaves."
+    },
+    {
+      "start": 16.0,
+      "end": 22.68,
+      "text": "O grande segredo é que você compra por um valor muito abaixo do que o prédio vai valer quando estiver pronto."
+    },
+    {
+      "start": 22.68,
+      "end": 27.2,
+      "text": "Quem entra no início ganha a valorização inteira da obra no bolso."
+    },
+    {
+      "start": 27.2,
+      "end": 31.52,
+      "text": "É a forma mais inteligente de dolarizar patrimônio com desconto."
+    }
+  ]
+}

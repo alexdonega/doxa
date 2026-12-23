@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DhBHftihoeP.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "A Orquestra Miami faz conceito de reveião de graça na praia."
+    },
+    {
+      "start": 3.84,
+      "end": 9.64,
+      "text": "42 músicos, uma banda afro-cubana indicada ao Grammy, fogos a meia-noite em Collins Park."
+    },
+    {
+      "start": 9.64,
+      "end": 12.56,
+      "text": "Você pode levar uma cadeira e assistir sem pagar nada."
+    },
+    {
+      "start": 12.56,
+      "end": 16.36,
+      "text": "Quem quiser conforto, paga 150 dólares por um lugar VIP."
+    },
+    {
+      "start": 16.36,
+      "end": 20.72,
+      "text": "E ainda tem uma segunda queima de fogos em Ocean Drive, às 11.59."
+    },
+    {
+      "start": 20.72,
+      "end": 23.36,
+      "text": "Patrimônio em Miami não é só valorização."
+    },
+    {
+      "start": 23.36,
+      "end": 26.4,
+      "text": "É viver numa cidade que trata o morador como cliente."
+    }
+  ]
+}

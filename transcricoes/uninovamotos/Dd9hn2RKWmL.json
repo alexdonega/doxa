@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dd9hn2RKWmL.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.92,
+      "text": "Essa é pra você que gosta de esportividade de verdade, não é sabor esportivo!"
+    },
+    {
+      "start": 5.92,
+      "end": 13.56,
+      "text": "CB1000R ano 2022 na versão Black Edition com apenas 23 mil quilômetros rodados."
+    },
+    {
+      "start": 13.56,
+      "end": 17.6,
+      "text": "Essa moto aqui é onde o filho chora e a mãe não vê."
+    },
+    {
+      "start": 17.6,
+      "end": 20.4,
+      "text": "Se você gostou, corre pra cá e vem conferir de perto!"
+    }
+  ]
+}

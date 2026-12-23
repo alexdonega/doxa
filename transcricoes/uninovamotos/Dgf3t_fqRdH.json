@@ -1,0 +1,28 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/Dgf3t_fqRdH.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Paseada, dá uma olhada nessa novidade que acaba de desembarcar quem é Stock, Twister"
+    },
+    {
+      "start": 5.5,
+      "end": 14.64,
+      "text": "CB300F, ano de 2024 com apenas 11 mil quilômetros rodados, uma moto boa e super potente."
+    },
+    {
+      "start": 14.64,
+      "end": 16.3,
+      "text": "Quer saber mais informações?"
+    },
+    {
+      "start": 16.3,
+      "end": 17.76,
+      "text": "Clica no link abaixo!"
+    }
+  ]
+}

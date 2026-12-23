@@ -1,0 +1,63 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfU_PBUBYAj.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Comprar uma casa nos Estados Unidos não te dá o direito de morar lá."
+    },
+    {
+      "start": 3.84,
+      "end": 6.96,
+      "text": "Muita gente acha que é só assinar a escritura e mudar a mala."
+    },
+    {
+      "start": 6.96,
+      "end": 10.2,
+      "text": "Não é. Como brasileiro, você pode comprar quantos imóveis quiser"
+    },
+    {
+      "start": 10.2,
+      "end": 11.8,
+      "text": "e eles serão seus para sempre."
+    },
+    {
+      "start": 11.8,
+      "end": 14.92,
+      "text": "A permanência depende do visto que você tem no passaporte."
+    },
+    {
+      "start": 14.92,
+      "end": 17.04,
+      "text": "Se você entrar com um visto de turista,"
+    },
+    {
+      "start": 17.04,
+      "end": 20.36,
+      "text": "o limite máximo costuma ser de seis meses por entrada"
+    },
+    {
+      "start": 20.36,
+      "end": 24.08,
+      "text": "e ultrapassar esse prazo pode gerar deportação e perda do visto."
+    },
+    {
+      "start": 24.08,
+      "end": 26.48,
+      "text": "Confundir patrimônio com direito de residência"
+    },
+    {
+      "start": 26.48,
+      "end": 28.64,
+      "text": "faz muita gente perder rios de dinheiro e tempo."
+    },
+    {
+      "start": 28.64,
+      "end": 32.0,
+      "text": "Quer investir de forma inteligente? Comente consultoria. Eu te ajudo."
+    }
+  ]
+}

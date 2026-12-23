@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/Df550T_pkbY.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.44,
+      "text": "O caso Neymar. Neymar foi acusado de dever R$ 200 milhões em tributos na transferência para o PSG, mas recorreu."
+    },
+    {
+      "start": 7.44,
+      "end": 11.72,
+      "text": "No fim, a justiça reduziu o valor para R$ 8 milhões após revisão do processo."
+    },
+    {
+      "start": 11.72,
+      "end": 17.52,
+      "text": "O caso revelou como grandes movimentações financeiras quando mal declaradas viram alvo imediato da receita."
+    }
+  ]
+}

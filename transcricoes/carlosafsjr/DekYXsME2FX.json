@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DekYXsME2FX.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.74,
+      "text": "Em 2023, mais de 1 milhão e 300 mil brasileiros pediram auxílio doença ao INSS, muitos por"
+    },
+    {
+      "start": 7.74,
+      "end": 9.68,
+      "text": "doenças emocionais ligadas ao trabalho."
+    },
+    {
+      "start": 9.68,
+      "end": 14.9,
+      "text": "O aumento dos pedidos revela o quanto esgotamento, ansiedade e depressão viraram rotina nos"
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "ambientes profissionais."
+    },
+    {
+      "start": 15.9,
+      "end": 18.54,
+      "text": "Estatística não mente, saúde mental virou urgência."
+    }
+  ]
+}

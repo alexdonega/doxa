@@ -1,0 +1,83 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DehghEzBzpg.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Hoje investir em Miami exige inteligência de dados."
+    },
+    {
+      "start": 4.8,
+      "end": 7.8,
+      "text": "Não basta escolher um bairro porque o nome é bonito."
+    },
+    {
+      "start": 7.8,
+      "end": 12.7,
+      "text": "Você precisa cruzar o plano diretor da cidade, as novas rotas de trem,"
+    },
+    {
+      "start": 12.7,
+      "end": 17.0,
+      "text": "o fluxo da migração de empresas e a idade do edifício."
+    },
+    {
+      "start": 17.0,
+      "end": 21.6,
+      "text": "O lucro milionário de 2026 está escondido em micro-regiões"
+    },
+    {
+      "start": 21.6,
+      "end": 24.6,
+      "text": "que o seu amigo nem sabe que existe."
+    },
+    {
+      "start": 24.6,
+      "end": 27.8,
+      "text": "As oportunidades continuam imensas."
+    },
+    {
+      "start": 27.8,
+      "end": 29.4,
+      "text": "Elas só mudaram de endereço."
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "Você não precisa adivinhar nada."
+    },
+    {
+      "start": 31.4,
+      "end": 36.7,
+      "text": "Você precisa de uma boa assessoria que lê e entende esses dados"
+    },
+    {
+      "start": 36.7,
+      "end": 38.6,
+      "text": "antes que todo mundo o faça."
+    },
+    {
+      "start": 38.6,
+      "end": 39.9,
+      "text": "Eu quero te convidar."
+    },
+    {
+      "start": 39.9,
+      "end": 42.4,
+      "text": "Comenta aqui consultoria que a minha equipe"
+    },
+    {
+      "start": 42.4,
+      "end": 45.8,
+      "text": "vai agendar uma reunião estratégica com você"
+    },
+    {
+      "start": 45.8,
+      "end": 49.6,
+      "text": "para entender e te explicar esse novo mercado."
+    }
+  ]
+}

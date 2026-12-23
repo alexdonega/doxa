@@ -1,0 +1,93 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DYka1hSJa16.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.32,
+      "text": "Onde os bilionários estão colocando dinheiro em Miami agora?"
+    },
+    {
+      "start": 5.32,
+      "end": 8.2,
+      "text": "Esqueça a agitação de South Beach."
+    },
+    {
+      "start": 8.2,
+      "end": 13.2,
+      "text": "O dinheiro de verdade está buscando estratégia e exclusividade."
+    },
+    {
+      "start": 13.2,
+      "end": 17.52,
+      "text": "Ronaldo o fenômeno acabou de pagar quase 8 milhões de dólares"
+    },
+    {
+      "start": 17.52,
+      "end": 21.6,
+      "text": "por uma cobertura exclusiva no Balharbor, em Miami."
+    },
+    {
+      "start": 21.6,
+      "end": 23.16,
+      "text": "E ele não está sozinho."
+    },
+    {
+      "start": 23.16,
+      "end": 29.2,
+      "text": "As famílias mais ricas da América Latina estão comprando em enclave ultra-seguros."
+    },
+    {
+      "start": 29.2,
+      "end": 30.2,
+      "text": "Por quê?"
+    },
+    {
+      "start": 30.2,
+      "end": 35.76,
+      "text": "Segurança de cidade pequena, escola de elite e acesso direto ao mar"
+    },
+    {
+      "start": 35.76,
+      "end": 39.28,
+      "text": "e poucos minutos dos grandes centros de luxo."
+    },
+    {
+      "start": 39.28,
+      "end": 42.24,
+      "text": "Eles não compram apenas os métodos quadrados."
+    },
+    {
+      "start": 42.24,
+      "end": 46.28,
+      "text": "Eles compram privacidade absoluta, convívio social."
+    },
+    {
+      "start": 46.28,
+      "end": 48.2,
+      "text": "Eles compram acesso."
+    },
+    {
+      "start": 48.2,
+      "end": 50.08,
+      "text": "E onde os bilionários vão?"
+    },
+    {
+      "start": 50.08,
+      "end": 53.0,
+      "text": "A supervalorização acompanha."
+    },
+    {
+      "start": 53.0,
+      "end": 55.32,
+      "text": "Comenta a mapa que eu te envio."
+    },
+    {
+      "start": 55.32,
+      "end": 60.52,
+      "text": "Os bairros mais exclusivos no radar dos ultra-ricos de hoje."
+    }
+  ]
+}

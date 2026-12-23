@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhOXoqnS7F9.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.4,
+      "text": "Fala motociclista capixaba, olha que maravilha que acaba de chegar aqui na uninova Moto Z900 2022"
+    },
+    {
+      "start": 9.4,
+      "end": 16.72,
+      "text": "Burt Edition, edição de aniversário, a modo com quatro modos de pilotagem, quatro cilindros de linha,"
+    },
+    {
+      "start": 16.72,
+      "end": 25.84,
+      "text": "950 cilindrada, embreagem assistida, digitalizante, panel TFT, é espetacular, traga sua moto que"
+    },
+    {
+      "start": 25.84,
+      "end": 32.68,
+      "text": "tem a melhor avaliação do Espírito Santo, moto com garantia toda revisada com a qualidade e eficiência"
+    },
+    {
+      "start": 32.68,
+      "end": 34.68,
+      "text": "que você só encontra aqui, vem comigo!"
+    }
+  ]
+}

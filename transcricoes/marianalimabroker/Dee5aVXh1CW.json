@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dee5aVXh1CW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.68,
+      "text": "Brickle tem a maior concentração de bancos internacionais dos Estados Unidos fora de Nova"
+    },
+    {
+      "start": 4.68,
+      "end": 5.68,
+      "text": "York."
+    },
+    {
+      "start": 5.68,
+      "end": 9.44,
+      "text": "Esse bairro em Miami virou a nova Wall Street dos Estados Unidos."
+    },
+    {
+      "start": 9.44,
+      "end": 16.0,
+      "text": "Ken Griffin mudou a Citadel para lá, Joe P. Morgan escondiu, Goldman Sachs também."
+    },
+    {
+      "start": 16.0,
+      "end": 21.52,
+      "text": "Só nos últimos anos, dois bilhões de dólares em investimentos privados e infraestrutura"
+    },
+    {
+      "start": 21.52,
+      "end": 24.44,
+      "text": "corporativa foram injetados na região."
+    },
+    {
+      "start": 24.44,
+      "end": 29.2,
+      "text": "E a Flórida cobra zero de imposto de renda estadual, zero sobre herança."
+    },
+    {
+      "start": 29.2,
+      "end": 33.04,
+      "text": "Quem acha que o dinheiro grande só se move em Nova York ficou parado no tempo."
+    }
+  ]
+}

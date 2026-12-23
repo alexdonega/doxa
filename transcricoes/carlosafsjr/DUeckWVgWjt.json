@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DUeckWVgWjt.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.56,
+      "text": "O desconto indevido costuma aparecer como mensalidade de entidade associativa no seu contra-cheque."
+    },
+    {
+      "start": 6.56,
+      "end": 11.4,
+      "text": "O valor costuma ser baixo, tipo 40 por mês, mas ele repete e some no meio do extrato."
+    },
+    {
+      "start": 11.4,
+      "end": 14.56,
+      "text": "Abre o app meu INSS e entra com seu gov.br."
+    },
+    {
+      "start": 14.56,
+      "end": 19.0,
+      "text": "Procura consultar descontos de entidades associativas e confere se tem alguma entidade"
+    },
+    {
+      "start": 19.0,
+      "end": 20.64,
+      "text": "descontando do seu benefício."
+    },
+    {
+      "start": 20.64,
+      "end": 25.6,
+      "text": "Se tivere e você não reconhece, marca Não Autorizei e pede a contestação pelos"
+    },
+    {
+      "start": 25.6,
+      "end": 28.48,
+      "text": "canais oficiais, que são o app e o 135."
+    }
+  ]
+}

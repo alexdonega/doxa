@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Df-L7lnhI-V.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "Em dezembro de 2026, Miami vira a capital da arte do mundo."
+    },
+    {
+      "start": 4.64,
+      "end": 13.12,
+      "text": "De 4 a 6 de dezembro, 272 galerias de mais de 40 países se instalam no Miami Beach Convention Center para Art Basel."
+    },
+    {
+      "start": 13.12,
+      "end": 18.76,
+      "text": "Em 2025 foram 80 mil visitantes, representantes de 240 museus."
+    },
+    {
+      "start": 18.76,
+      "end": 27.12,
+      "text": "Luguenheim, MoMA, Tate, Sontocompidou, uma galeria vendeu um retrato do Mohamed Ali por 18 milhões de dólares em 3 dias."
+    },
+    {
+      "start": 27.12,
+      "end": 32.12,
+      "text": "Billionário não escolhe cidade por acaso, onde a arte do mundo se encontra, o capital já mora."
+    }
+  ]
+}

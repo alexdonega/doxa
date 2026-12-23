@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbBPnVxOqsW.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.02,
+      "text": "Silvio Santos morreu com peças de imobiliário que valiam mais que muita empresa média no Brasil."
+    },
+    {
+      "start": 5.02,
+      "end": 6.16,
+      "text": "E não era luxo, era visão."
+    },
+    {
+      "start": 6.16,
+      "end": 11.36,
+      "text": "Rico de verdade entende que móvel, antigo, obra, relógio, tudo isso é reserva de valor"
+    },
+    {
+      "start": 11.36,
+      "end": 15.4,
+      "text": "que atravessa crise, atravessa inflação, atravessa reforma tributária, enquanto o"
+    },
+    {
+      "start": 15.4,
+      "end": 19.52,
+      "text": "empresário comum vende a mesa da avó por R$ 200 no bazar, o cara que entende de"
+    },
+    {
+      "start": 19.52,
+      "end": 21.96,
+      "text": "patrimônio compra por R$ 200 e revende por R$ 20 mil."
+    },
+    {
+      "start": 21.96,
+      "end": 24.0,
+      "text": "Pobre vende barato o que Rico compra para guardar."
+    }
+  ]
+}

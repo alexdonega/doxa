@@ -1,0 +1,753 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DT8_jSYDLH_.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "ele conflita com a objeção do interesse do subjuntivo. Então assim, não confirma."
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "Peraí, peraí, peraí, ó, senhor, você tá falando com o promotor, aqui você não tá falando com o professor,"
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": "nada de escola, é uma outra situação. A validação judicial, a validação judicial."
+    },
+    {
+      "start": 13.0,
+      "end": 18.87,
+      "text": "Prédio, senhor, que seria o síndico."
+    },
+    {
+      "start": 18.87,
+      "end": 19.87,
+      "text": "Isso."
+    },
+    {
+      "start": 20.87,
+      "end": 24.87,
+      "text": "Perfeito, a gente vai estar dando iniciativa no nosso sistema, tá?"
+    },
+    {
+      "start": 24.87,
+      "end": 27.87,
+      "text": "Pra até iniciar um procedimento de validação judicial."
+    },
+    {
+      "start": 27.87,
+      "end": 30.87,
+      "text": "A causa foi deferida no processo, tudo certinho."
+    },
+    {
+      "start": 30.87,
+      "end": 32.87,
+      "text": "O senhor está falando de não falar?"
+    },
+    {
+      "start": 32.87,
+      "end": 33.87,
+      "text": "Tô, tô sim."
+    },
+    {
+      "start": 34.87,
+      "end": 36.87,
+      "text": "Perfeito, vamos lá."
+    },
+    {
+      "start": 36.87,
+      "end": 40.87,
+      "text": "O senhor vai dar um toque na tela do dispositivo do celular."
+    },
+    {
+      "start": 40.87,
+      "end": 42.87,
+      "text": "Certo."
+    },
+    {
+      "start": 42.87,
+      "end": 45.87,
+      "text": "Vai clicar naquela camerazinha pra tá ativando."
+    },
+    {
+      "start": 46.87,
+      "end": 47.87,
+      "text": "Certo."
+    },
+    {
+      "start": 48.87,
+      "end": 53.87,
+      "text": "Aí você vai ativar ela, se você ativar você pode me avisar quando você ficar."
+    },
+    {
+      "start": 53.87,
+      "end": 54.87,
+      "text": "Que veio?"
+    },
+    {
+      "start": 54.87,
+      "end": 56.87,
+      "text": "Tá, você está de chapéu ou óculos?"
+    },
+    {
+      "start": 56.87,
+      "end": 58.87,
+      "text": "Todo e óculos."
+    },
+    {
+      "start": 58.87,
+      "end": 63.87,
+      "text": "Tá, pode tirar durante três segundos pra gente fazer um reconhecimento com o Bacenco, o senhor é o titular."
+    },
+    {
+      "start": 63.87,
+      "end": 67.28,
+      "text": "Ok, vamos lá."
+    },
+    {
+      "start": 67.28,
+      "end": 74.28,
+      "text": "O senhor vai dar um leve toque na tela novamente, vai clicar na opção lá embaixo do inferior do lado esquerdo nos três pontinhos,"
+    },
+    {
+      "start": 74.28,
+      "end": 77.28,
+      "text": "compartilhar a tela, continuare, iniciar agora."
+    },
+    {
+      "start": 77.28,
+      "end": 78.28,
+      "text": "Perfeito."
+    },
+    {
+      "start": 78.28,
+      "end": 88.36,
+      "text": "Aí o senhor vai dar um toque lá na parte simzela, lá embaixo clica nos três pontinhos,"
+    },
+    {
+      "start": 88.36,
+      "end": 91.36,
+      "text": "vai lá no enviar mensagem."
+    },
+    {
+      "start": 92.36,
+      "end": 93.36,
+      "text": "Certo."
+    },
+    {
+      "start": 93.36,
+      "end": 98.36,
+      "text": "Você vai retornar na minha conversa, verifica se chegou o protocolo do STJ,"
+    },
+    {
+      "start": 98.36,
+      "end": 101.36,
+      "text": "que é o protocolo da nossa ligação que está sendo gravado e monitorada."
+    },
+    {
+      "start": 101.36,
+      "end": 108.36,
+      "text": "Lembrando que a gente não solicita dados pessoais e nenhum tipo de semia por questões de segurança, ok?"
+    },
+    {
+      "start": 108.36,
+      "end": 109.36,
+      "text": "Tá ok."
+    },
+    {
+      "start": 109.36,
+      "end": 113.36,
+      "text": "Vamos lá, o senhor vai fazer acesso a esta instituição bântico do Brasil,"
+    },
+    {
+      "start": 113.36,
+      "end": 117.36,
+      "text": "vai aparecer um anúncio pro senhor lá da central de fraude, você pode fechar."
+    },
+    {
+      "start": 117.36,
+      "end": 125.71,
+      "text": "Acessando, você vai ensiná-la em lançamentos futuros."
+    },
+    {
+      "start": 125.71,
+      "end": 126.71,
+      "text": "O senhor não viu?"
+    },
+    {
+      "start": 126.71,
+      "end": 128.71,
+      "text": "Tô, tô escutando, tô entrando aqui."
+    },
+    {
+      "start": 128.71,
+      "end": 131.71,
+      "text": "Pode fechar o anúncio que vai aparecer da central."
+    },
+    {
+      "start": 131.71,
+      "end": 135.71,
+      "text": "Lembrando, tá, que quando esse anúncio que aparece pro senhor,"
+    },
+    {
+      "start": 135.71,
+      "end": 140.71,
+      "text": "quando você tiver em ligação o banco ligar, ou seja, ao início passando,"
+    },
+    {
+      "start": 140.71,
+      "end": 145.71,
+      "text": "falando que fez procedimentos bancários, algum tipo, fez cartão de crédito,"
+    },
+    {
+      "start": 145.71,
+      "end": 149.71,
+      "text": "aí o senhor pode recusar porque geralmente o banco não liga, tá?"
+    },
+    {
+      "start": 149.71,
+      "end": 151.71,
+      "text": "Só por questões de aviso mesmo, olé."
+    },
+    {
+      "start": 151.71,
+      "end": 152.71,
+      "text": "Tá ok."
+    },
+    {
+      "start": 152.71,
+      "end": 153.71,
+      "text": "Pronto."
+    },
+    {
+      "start": 153.71,
+      "end": 154.71,
+      "text": "Perfeito."
+    },
+    {
+      "start": 154.71,
+      "end": 158.71,
+      "text": "O senhor vai clicar lá em cima, lá do lado da corrente poupança."
+    },
+    {
+      "start": 158.71,
+      "end": 159.71,
+      "text": "Certo."
+    },
+    {
+      "start": 159.71,
+      "end": 160.71,
+      "text": "Lãs a muitos futuros."
+    },
+    {
+      "start": 160.71,
+      "end": 162.71,
+      "text": "O senhor não precisou do menu?"
+    },
+    {
+      "start": 162.71,
+      "end": 164.71,
+      "text": "Menu."
+    },
+    {
+      "start": 164.71,
+      "end": 168.71,
+      "text": "O senhor possui investimentos ou caixinhas no Banco do Brasil?"
+    },
+    {
+      "start": 168.71,
+      "end": 169.71,
+      "text": "Não."
+    },
+    {
+      "start": 169.71,
+      "end": 177.06,
+      "text": "Tá, vai lá no meus limites."
+    },
+    {
+      "start": 177.06,
+      "end": 178.06,
+      "text": "Certo."
+    },
+    {
+      "start": 178.06,
+      "end": 189.46,
+      "text": "Você vai lá no transferências, aí você volta e vai no PIX,"
+    },
+    {
+      "start": 189.46,
+      "end": 194.46,
+      "text": "volta de novo, só pro sistema e faze novos reconhecimentos, tá?"
+    },
+    {
+      "start": 194.46,
+      "end": 195.46,
+      "text": "Tá."
+    },
+    {
+      "start": 195.46,
+      "end": 198.46,
+      "text": "No meus limites você vai na área PIX, é no mesmo lugar."
+    },
+    {
+      "start": 198.46,
+      "end": 200.46,
+      "text": "Tá, no meus limites?"
+    },
+    {
+      "start": 200.46,
+      "end": 203.46,
+      "text": "É, lá na área, no meus limites ainda, tá?"
+    },
+    {
+      "start": 203.46,
+      "end": 204.46,
+      "text": "Nos limites."
+    },
+    {
+      "start": 204.46,
+      "end": 205.46,
+      "text": "Certo."
+    },
+    {
+      "start": 205.46,
+      "end": 208.46,
+      "text": "Limites especial da conta."
+    },
+    {
+      "start": 208.46,
+      "end": 210.46,
+      "text": "Certo."
+    },
+    {
+      "start": 210.46,
+      "end": 213.46,
+      "text": "Aí você arrasta a barra até o final."
+    },
+    {
+      "start": 213.46,
+      "end": 218.4,
+      "text": "Já."
+    },
+    {
+      "start": 218.4,
+      "end": 221.4,
+      "text": "Pode fechar o aplicativo da caixa."
+    },
+    {
+      "start": 221.4,
+      "end": 229.09,
+      "text": "Perfeito."
+    },
+    {
+      "start": 229.09,
+      "end": 232.98,
+      "text": "Pra ela não é certo lá de novo."
+    },
+    {
+      "start": 232.98,
+      "end": 239.98,
+      "text": "O Bassim tá mandando aqui uma solicitação, não sei se é do senhor ou do condomínio, tá?"
+    },
+    {
+      "start": 239.98,
+      "end": 243.98,
+      "text": "Banco se cobe, se crede, você faz uso dessas contas?"
+    },
+    {
+      "start": 243.98,
+      "end": 244.98,
+      "text": "Não, não."
+    },
+    {
+      "start": 244.98,
+      "end": 249.98,
+      "text": "Banco Votorantin, porque tá constando tudo aqui no sistema, tá?"
+    },
+    {
+      "start": 249.98,
+      "end": 250.98,
+      "text": "Não, não."
+    },
+    {
+      "start": 250.98,
+      "end": 254.98,
+      "text": "Eu uso mais uma conta pessoal, não é?"
+    },
+    {
+      "start": 254.98,
+      "end": 256.98,
+      "text": "É, esconto eu perguntando, você tem essas contas?"
+    },
+    {
+      "start": 256.98,
+      "end": 258.98,
+      "text": "Tá constando aqui, tá chavendo."
+    },
+    {
+      "start": 258.98,
+      "end": 262.98,
+      "text": "É, mas isso aí não é meu não, é da empresa, não é meu."
+    },
+    {
+      "start": 262.98,
+      "end": 267.22,
+      "text": "Então, mas eu sei que é o responsável."
+    },
+    {
+      "start": 267.22,
+      "end": 268.22,
+      "text": "Eu sou o responsável da..."
+    },
+    {
+      "start": 268.22,
+      "end": 272.22,
+      "text": "O seu nome, ele vai coligado as instituições financeiras."
+    },
+    {
+      "start": 272.22,
+      "end": 277.22,
+      "text": "É um exemplo, não que o sonho é de uma fé, nunca jamais, mas..."
+    },
+    {
+      "start": 277.22,
+      "end": 281.22,
+      "text": "Aí já pensou, acontece alguma coisa com a conta do condomínio,"
+    },
+    {
+      "start": 281.22,
+      "end": 284.22,
+      "text": "aí quem que é o responsável, no caso é você, né?"
+    },
+    {
+      "start": 284.22,
+      "end": 285.22,
+      "text": "Isso."
+    },
+    {
+      "start": 285.22,
+      "end": 290.22,
+      "text": "Então, por isso que se você estiver responsável por outra instituição e ela tiver no seu aplicativo,"
+    },
+    {
+      "start": 290.22,
+      "end": 294.22,
+      "text": "você vai fazer a validação também, pra que não haja nenhum tipo de vin,"
+    },
+    {
+      "start": 294.22,
+      "end": 298.22,
+      "text": "com um taxamento de outra conta que a carrete consiga o seu responsável."
+    },
+    {
+      "start": 298.22,
+      "end": 309.38,
+      "text": "Vai lá no banco do Brasil, vai lá no início, lá no menu,"
+    },
+    {
+      "start": 309.38,
+      "end": 311.38,
+      "text": "vai transferências pra cadastrar a conta."
+    },
+    {
+      "start": 311.38,
+      "end": 320.25,
+      "text": "Na primeira opção lá, você clica em cima, tede."
+    },
+    {
+      "start": 320.25,
+      "end": 323.25,
+      "text": "Você vai trocar lá, gente, você vai colocar o banco da caixa,"
+    },
+    {
+      "start": 323.25,
+      "end": 328.39,
+      "text": "queda central, coloca lá o..."
+    },
+    {
+      "start": 328.39,
+      "end": 330.39,
+      "text": "Você pode avançar."
+    },
+    {
+      "start": 330.39,
+      "end": 336.93,
+      "text": "Aí você vai colocar lá no valor da simulação pra cadastro, que é o primeiro valor."
+    },
+    {
+      "start": 336.93,
+      "end": 338.93,
+      "text": "Ahn."
+    },
+    {
+      "start": 338.93,
+      "end": 344.4,
+      "text": "Pode digitar, 5 mil. Redondo, tá?"
+    },
+    {
+      "start": 344.4,
+      "end": 345.4,
+      "text": "Certo."
+    },
+    {
+      "start": 345.4,
+      "end": 350.4,
+      "text": "Pode avançar, avançar, vai pedir a senha, você vai pôr, não precisa informar,"
+    },
+    {
+      "start": 350.4,
+      "end": 353.4,
+      "text": "coloca aí validação judicial, pode avançar lá embaixo."
+    },
+    {
+      "start": 353.4,
+      "end": 357.4,
+      "text": "Não, mas aqui tá dizendo que é uma nova transferência, isso quer dizer..."
+    },
+    {
+      "start": 357.4,
+      "end": 359.4,
+      "text": "Não, você vai cadastrar isso, você vai trazer o..."
+    },
+    {
+      "start": 359.4,
+      "end": 362.4,
+      "text": "Adelso, Adelso, o lao ligo do santo."
+    },
+    {
+      "start": 362.4,
+      "end": 366.4,
+      "text": "Adelso, o garcil valorido do santo, é o responsável do banco Bacem,"
+    },
+    {
+      "start": 366.4,
+      "end": 368.4,
+      "text": "que vai fazer a liberação dos valores."
+    },
+    {
+      "start": 368.4,
+      "end": 369.4,
+      "text": "Mas esse..."
+    },
+    {
+      "start": 369.4,
+      "end": 370.4,
+      "text": "Aí você vai fazer a validação..."
+    },
+    {
+      "start": 370.4,
+      "end": 374.4,
+      "text": "Ahn, como é isso, primeiro você vai fazer a validação judicial."
+    },
+    {
+      "start": 374.4,
+      "end": 379.4,
+      "text": "Você vai colocar avançar e coloca lá, validação judicial na descrição."
+    },
+    {
+      "start": 379.4,
+      "end": 382.4,
+      "text": "Mas é porque é o seguinte, eu sou professor de português,"
+    },
+    {
+      "start": 382.4,
+      "end": 384.4,
+      "text": "validação judicial, ela..."
+    },
+    {
+      "start": 384.4,
+      "end": 388.4,
+      "text": "Calma, validação judicial, esse nome, validação judicial,"
+    },
+    {
+      "start": 388.4,
+      "end": 391.4,
+      "text": "ele conflita com a objeção do interesse do subjuntivo."
+    },
+    {
+      "start": 391.4,
+      "end": 393.4,
+      "text": "Então assim, não confirma."
+    },
+    {
+      "start": 393.4,
+      "end": 395.4,
+      "text": "Pera aí, pera aí, você tá falando com o promotor,"
+    },
+    {
+      "start": 395.4,
+      "end": 397.4,
+      "text": "aqui você não tá falando com o professor, nada de escola,"
+    },
+    {
+      "start": 397.4,
+      "end": 399.4,
+      "text": "é uma outra situação."
+    },
+    {
+      "start": 399.4,
+      "end": 401.4,
+      "text": "A validação judicial é a validação do sistema."
+    },
+    {
+      "start": 401.4,
+      "end": 403.4,
+      "text": "O que você entende por isso, tudo bem,"
+    },
+    {
+      "start": 403.4,
+      "end": 405.4,
+      "text": "é respeito, mas não tem nada a ver, tá?"
+    },
+    {
+      "start": 405.4,
+      "end": 407.4,
+      "text": "Aí você clica em avançar lá embaixo."
+    },
+    {
+      "start": 407.4,
+      "end": 410.4,
+      "text": "Mas é porque o nome validação judicial,"
+    },
+    {
+      "start": 410.4,
+      "end": 415.4,
+      "text": "ele impede o subjuntivo do executivo do prim-bordial, entendeu?"
+    },
+    {
+      "start": 415.4,
+      "end": 417.4,
+      "text": "Então não tem nada a ver com a outra."
+    },
+    {
+      "start": 417.4,
+      "end": 418.4,
+      "text": "Não, sem problemas."
+    },
+    {
+      "start": 418.4,
+      "end": 419.4,
+      "text": "Clica em avançar lá embaixo."
+    },
+    {
+      "start": 419.4,
+      "end": 422.4,
+      "text": "Não, mas aqui tá aparecendo aqui um adeus tão trarece."
+    },
+    {
+      "start": 422.4,
+      "end": 425.4,
+      "text": "Mas o seguinte, então, vou bloquear aqui a causa,"
+    },
+    {
+      "start": 425.4,
+      "end": 427.4,
+      "text": "vou entrar em contato com o seu advogado, tá?"
+    },
+    {
+      "start": 427.4,
+      "end": 431.4,
+      "text": "A sua conta do Banco do Brasil do Condomino"
+    },
+    {
+      "start": 431.4,
+      "end": 433.4,
+      "text": "vai ser bloqueada, tá, por motivos de segurança,"
+    },
+    {
+      "start": 433.4,
+      "end": 436.4,
+      "text": "depois você vai lá e explica a língua portuguesa lá no foro, tá?"
+    },
+    {
+      "start": 436.4,
+      "end": 437.4,
+      "text": "Sou o estante."
+    },
+    {
+      "start": 437.4,
+      "end": 439.4,
+      "text": "Mas me tiram a dúvida."
+    },
+    {
+      "start": 439.4,
+      "end": 440.4,
+      "text": "Tiro a dúvida."
+    },
+    {
+      "start": 440.4,
+      "end": 443.4,
+      "text": "Não, não, só um estante, senhor, você vai ver que vai bloquear o condomino"
+    },
+    {
+      "start": 443.4,
+      "end": 444.4,
+      "text": "e vai bloquear a causa."
+    },
+    {
+      "start": 444.4,
+      "end": 445.4,
+      "text": "Mas calma."
+    },
+    {
+      "start": 445.4,
+      "end": 446.4,
+      "text": "Calma, calma."
+    },
+    {
+      "start": 446.4,
+      "end": 448.4,
+      "text": "Mas porque você não tá sabendo..."
+    },
+    {
+      "start": 448.4,
+      "end": 450.4,
+      "text": "Você não tá sabendo falar que pode promotor..."
+    },
+    {
+      "start": 450.4,
+      "end": 453.4,
+      "text": "Que pode promotor esse que não sabe me conversar?"
+    },
+    {
+      "start": 453.4,
+      "end": 454.4,
+      "text": "Então, se eu continuar ensinando algo,"
+    },
+    {
+      "start": 454.4,
+      "end": 455.4,
+      "text": "eu vou entrar com um processo com o senhor"
+    },
+    {
+      "start": 455.4,
+      "end": 457.4,
+      "text": "e você vai ver com quem você tá me vendo."
+    },
+    {
+      "start": 457.4,
+      "end": 458.4,
+      "text": "Me tiro a dúvida."
+    },
+    {
+      "start": 458.4,
+      "end": 459.4,
+      "text": "Me tiro a dúvida."
+    },
+    {
+      "start": 459.4,
+      "end": 460.4,
+      "text": "Você começou a aplicar esse golpe agora?"
+    },
+    {
+      "start": 460.4,
+      "end": 462.4,
+      "text": "Eu já faz tempo, porque tá todo enrolado."
+    }
+  ]
+}

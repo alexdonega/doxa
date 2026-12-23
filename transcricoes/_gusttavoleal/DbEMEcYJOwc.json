@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/_gusttavoleal/DbEMEcYJOwc.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Três imóveis podem te deixar rico pra sempre."
+    },
+    {
+      "start": 2.6,
+      "end": 5.2,
+      "text": "O primeiro é galpão logístico perto de Rodovia,"
+    },
+    {
+      "start": 5.2,
+      "end": 7.3,
+      "text": "aluguel garantido por contrato de 10 anos."
+    },
+    {
+      "start": 7.3,
+      "end": 10.4,
+      "text": "O segundo é sala comercial, em bairro que tá crescendo,"
+    },
+    {
+      "start": 10.4,
+      "end": 11.7,
+      "text": "antes de todo mundo perceber."
+    },
+    {
+      "start": 11.7,
+      "end": 14.5,
+      "text": "O terceiro é terreno em zona de expansão urbana."
+    },
+    {
+      "start": 14.5,
+      "end": 17.1,
+      "text": "Você compra barato e a prefeitura valoriza pra você."
+    },
+    {
+      "start": 17.1,
+      "end": 20.4,
+      "text": "Quem compra apartamento pra alugar por temporada acha que tá investindo,"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "mas tá só trabalhando de graça pro banco."
+    }
+  ]
+}

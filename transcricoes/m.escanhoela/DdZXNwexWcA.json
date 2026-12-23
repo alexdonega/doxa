@@ -1,0 +1,13 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/m.escanhoela/DdZXNwexWcA.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Oi, Boeno. Eu achei a casa com cara de casa, aquela casa de campo dentro da cidade."
+    }
+  ]
+}

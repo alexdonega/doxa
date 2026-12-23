@@ -1,0 +1,23 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Cr9JVPYOB5C.mp4",
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 7.62,
+      "text": "Você sabia que com a sua licença de corretor do Brasil e a sua indicação, você pode ganhar dinheiro aqui nos Estados Unidos?"
+    },
+    {
+      "start": 7.62,
+      "end": 12.62,
+      "text": "É uma fórmula simples que, de novo, começa com a sua indicação."
+    },
+    {
+      "start": 12.62,
+      "end": 15.12,
+      "text": "Para mais informação, me manda uma mensagem."
+    }
+  ]
+}

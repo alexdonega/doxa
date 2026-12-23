@@ -1,0 +1,58 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DgAbKKWBexT.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Salvador com entrega!"
+    },
+    {
+      "start": 2.3,
+      "end": 4.86,
+      "text": "Tô aqui com Elisandro, eu queria saber de você Elisandro,"
+    },
+    {
+      "start": 4.86,
+      "end": 7.6,
+      "text": "o que você achou do atendimento e se você indicaria loja?"
+    },
+    {
+      "start": 7.6,
+      "end": 10.7,
+      "text": "Eu tenho metrópia muito bom, bem, atensora,"
+    },
+    {
+      "start": 11.6,
+      "end": 14.8,
+      "text": "tirou minhas dúvidas aí e sim eu indicaria loja assim."
+    },
+    {
+      "start": 14.8,
+      "end": 15.6,
+      "text": "Muito bom!"
+    },
+    {
+      "start": 15.6,
+      "end": 17.7,
+      "text": "Olha Elisandro, o manual tá aqui na sua mão."
+    },
+    {
+      "start": 17.7,
+      "end": 18.3,
+      "text": "Perfeito."
+    },
+    {
+      "start": 18.3,
+      "end": 21.3,
+      "text": "Agradeço pela preferência e vocês sabem"
+    },
+    {
+      "start": 21.3,
+      "end": 25.0,
+      "text": "que as realizações vêm pra Uninova!"
+    }
+  ]
+}

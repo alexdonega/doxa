@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DhEQYoZzAzM.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Fala rapaziada, estamos aqui diretamente da 1 e nova moto,"
+    },
+    {
+      "start": 4.0,
+      "end": 5.5,
+      "text": "façam uma tema e dão pra escutar."
+    },
+    {
+      "start": 5.5,
+      "end": 9.5,
+      "text": "Entregando a nossa elendice, uma CB500X para o meu amigo Lucas,"
+    },
+    {
+      "start": 9.5,
+      "end": 14.5,
+      "text": "depois de uma semana de negociação ele tá tirando uma das motos mais fortes da loja."
+    },
+    {
+      "start": 14.5,
+      "end": 17.0,
+      "text": "Lucas, fala um pouco dessa experiência pra galera aí."
+    },
+    {
+      "start": 17.0,
+      "end": 21.0,
+      "text": "A experiência é muito boa, a G9 nova foi muito bem atendida,"
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "text": "priori desde o primeiro contato, a gente já tirou todas as dúvidas em relação ao moto,"
+    },
+    {
+      "start": 25.0,
+      "end": 28.5,
+      "text": "em relação ao clonos e à meta, e graças a Deus, que esse vídeo foi chato."
+    },
+    {
+      "start": 28.5,
+      "end": 32.5,
+      "text": "Eu tô muito feliz, muito satisfeito aí, muito obrigado a você."
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Valeu, mano, é isso, galera."
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "text": "Espero todos vocês aqui, vamos que vá, mano."
+    },
+    {
+      "start": 36.5,
+      "end": 38.5,
+      "text": "Ha, ha, feliz Natal."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DfW9ThlqOKw.mp4",
+  "segments": [
+    {
+      "start": 0.11,
+      "end": 5.79,
+      "text": "Atenção, Vilavelha e Região! A operação Zero Stock da Uninova já começou!"
+    },
+    {
+      "start": 5.79,
+      "end": 10.91,
+      "text": "Se você quer sair de moto nova nesse mês de novembro, essa é a sua oportunidade!"
+    },
+    {
+      "start": 10.91,
+      "end": 16.35,
+      "text": "Preparamos condições especiais para você que quer sair de moto nova com zero de entrada,"
+    },
+    {
+      "start": 16.35,
+      "end": 21.79,
+      "text": "começar a pagar daqui a 60 dias, ou 30% de entrada e começar a pagar daqui a 90 dias."
+    },
+    {
+      "start": 21.79,
+      "end": 24.79,
+      "text": "E além dessas condições, temos brindos interdíveis!"
+    },
+    {
+      "start": 24.79,
+      "end": 29.83,
+      "text": "Primeira revisão com troca de óleo, tanque cheio ou rastreador, você escolhe!"
+    },
+    {
+      "start": 29.83,
+      "end": 33.35,
+      "text": "Mas atenção, as oportunidades são por tempo limitado!"
+    },
+    {
+      "start": 33.35,
+      "end": 39.23,
+      "text": "Operação Zero Stock Uninova Mote! Aqui seu destino começa sobre duas rodas!"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Dgf8mRhBwgL.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.76,
+      "text": "Estrangeiros compraram 4,4 bilhões de dólares em imóveis no sul da Flórida em 2025."
+    },
+    {
+      "start": 6.76,
+      "end": 9.72,
+      "text": "No ano anterior, foram 3,1 bilhões."
+    },
+    {
+      "start": 9.72,
+      "end": 13.44,
+      "text": "Em 12 meses, o volume saltou 42%."
+    },
+    {
+      "start": 13.44,
+      "end": 20.16,
+      "text": "E 73% desse dinheiro foi parar em Miami-Dade, um só condado puxando quase 3 quartos de"
+    },
+    {
+      "start": 20.16,
+      "end": 22.28,
+      "text": "tudo o que o estrangeiro comprou na região."
+    },
+    {
+      "start": 22.28,
+      "end": 26.64,
+      "text": "Quem ainda está esperando o momento certo para entrar em Miami não entendeu."
+    },
+    {
+      "start": 26.64,
+      "end": 31.44,
+      "text": "O momento certo foi ano passado e o preço de hoje já não é o preço de amanhã."
+    }
+  ]
+}

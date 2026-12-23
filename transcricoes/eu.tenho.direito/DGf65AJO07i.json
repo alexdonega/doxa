@@ -1,0 +1,123 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/eu.tenho.direito/DGf65AJO07i.mp4",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.7,
+      "text": "Olha aqui, amigo, que gracinha minha filha."
+    },
+    {
+      "start": 2.7,
+      "end": 4.5,
+      "text": "Já vai fazer dois aninhos, acredita?"
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Dois aninhos?"
+    },
+    {
+      "start": 5.5,
+      "end": 9.66,
+      "text": "Então você já vai até fazer a fechinha dele dela com salário maternidade, você recebe, né?"
+    },
+    {
+      "start": 9.66,
+      "end": 12.0,
+      "text": "Que salário, seu louco, não recebe nada, não."
+    },
+    {
+      "start": 12.0,
+      "end": 13.34,
+      "text": "Como assim, Minha?"
+    },
+    {
+      "start": 13.34,
+      "end": 15.0,
+      "text": "Estás fazendo de louca, por cima de mim?"
+    },
+    {
+      "start": 15.0,
+      "end": 19.34,
+      "text": "Você tem direto de receber o salário maternidade?"
+    },
+    {
+      "start": 19.34,
+      "end": 20.64,
+      "text": "Que salário é esse?"
+    },
+    {
+      "start": 20.64,
+      "end": 26.14,
+      "text": "Inclusive, o salário maternidade é para mamães que contribuíram para o NSS."
+    },
+    {
+      "start": 26.36,
+      "end": 31.24,
+      "text": "Ou seja, você pode requerer até quando a sua filha tiver cinco anos de idade."
+    },
+    {
+      "start": 31.24,
+      "end": 36.88,
+      "text": "Inclusive, as mamães que estão grávidas podem requerer o benefício fazendo uma contribuição"
+    },
+    {
+      "start": 36.88,
+      "end": 41.0,
+      "text": "antes do parto, podendo ganhar mais de R$ 6 mil no mês."
+    },
+    {
+      "start": 41.0,
+      "end": 43.24,
+      "text": "Você tem certeza disso, amigo?"
+    },
+    {
+      "start": 43.24,
+      "end": 45.92,
+      "text": "Então, Minha, mas você sabe que não é ele que está falando isso, né?"
+    },
+    {
+      "start": 45.92,
+      "end": 47.92,
+      "text": "Tá quem então?"
+    },
+    {
+      "start": 47.92,
+      "end": 49.24,
+      "text": "Não, você sabe quem é."
+    },
+    {
+      "start": 49.24,
+      "end": 50.24,
+      "text": "Eu vou falar quem é."
+    },
+    {
+      "start": 50.24,
+      "end": 51.24,
+      "text": "Ela pode ficar tranquila."
+    },
+    {
+      "start": 51.24,
+      "end": 53.24,
+      "text": "No caso, é..."
+    },
+    {
+      "start": 53.24,
+      "end": 58.91,
+      "text": "Ah, você tem o direto de receber!"
+    },
+    {
+      "start": 59.41,
+      "end": 62.37,
+      "text": "Nossa, então já vou correr atrás do meu benefício agora, que ainda está tempo."
+    },
+    {
+      "start": 62.37,
+      "end": 63.17,
+      "text": "Vamos lá agora!"
+    }
+  ]
+}

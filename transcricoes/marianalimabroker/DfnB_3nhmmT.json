@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DfnB_3nhmmT.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.48,
+      "text": "Quem compra imóvel para investir em Orlando achando que é a mesma estratégia de Miami"
+    },
+    {
+      "start": 4.48,
+      "end": 6.64,
+      "text": "está olhando o mercado do jeito errado."
+    },
+    {
+      "start": 6.64,
+      "end": 12.0,
+      "text": "Orlando custa metade de Miami, o que é ótimo se o seu foco for apenas comprar mais espaço."
+    },
+    {
+      "start": 12.0,
+      "end": 16.24,
+      "text": "Mas se o seu objetivo principal de investimento é rentabilidade consistente,"
+    },
+    {
+      "start": 16.24,
+      "end": 17.24,
+      "text": "tamanho não é tudo."
+    },
+    {
+      "start": 17.24,
+      "end": 21.48,
+      "text": "Em Brickle, o coração financeiro de Miami, o metro quadrado pode custar mais caro,"
+    },
+    {
+      "start": 21.48,
+      "end": 26.0,
+      "text": "mas você compra liquidez global, valorização acelerada de um mercado que não depende"
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "apenas de turismo e o inquilino corporativo de alta renda."
+    },
+    {
+      "start": 29.0,
+      "end": 34.0,
+      "text": "O investidor profissional não busca apenas o menor preço, busca blindagem de patrimônio."
+    }
+  ]
+}

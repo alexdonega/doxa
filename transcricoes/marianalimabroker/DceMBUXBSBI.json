@@ -1,0 +1,53 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DceMBUXBSBI.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Disney fica há três horas de Miami, não em outro planeta."
+    },
+    {
+      "start": 3.1,
+      "end": 5.66,
+      "text": "Todo mundo planeja Orlando como se fosse a viagem da vida."
+    },
+    {
+      "start": 5.66,
+      "end": 8.78,
+      "text": "Mas quem entende de verdade compra um imóvel em Miami,"
+    },
+    {
+      "start": 8.78,
+      "end": 11.28,
+      "text": "passa o ano recebendo aluguel em dólar e vai de trem,"
+    },
+    {
+      "start": 11.28,
+      "end": 12.84,
+      "text": "Bright Line pra Disney quando quer."
+    },
+    {
+      "start": 12.84,
+      "end": 16.18,
+      "text": "A mesma família que gasta 50 mil por ano em férias"
+    },
+    {
+      "start": 16.18,
+      "end": 19.18,
+      "text": "podia estar construindo patrimônio nos Estados Unidos."
+    },
+    {
+      "start": 19.18,
+      "end": 20.44,
+      "text": "Orlando é passeio."
+    },
+    {
+      "start": 20.44,
+      "end": 23.04,
+      "text": "Miami é o investimento que paga o passeio."
+    }
+  ]
+}

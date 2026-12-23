@@ -1,0 +1,88 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/corealquimias/Da1KuUOCXD8.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Se você deseja ter uma energia mais magnética, atrair oportunidades com mais facilidade"
+    },
+    {
+      "start": 4.2,
+      "end": 8.1,
+      "text": "e se tornar uma pessoa que naturalmente desperta boas conexões ao seu redor,"
+    },
+    {
+      "start": 8.1,
+      "end": 12.0,
+      "text": "hoje eu vou te ensinar um ritual simples que trabalha exatamente essa intenção."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "Pegue um papel branco e escreva três vezes o seu nome completo."
+    },
+    {
+      "start": 15.0,
+      "end": 16.8,
+      "text": "Depois coloque esse papel dentro de um copo."
+    },
+    {
+      "start": 16.8,
+      "end": 20.6,
+      "text": "Acrescente cinco colheres bem cheias de açúcar e cubra completamente o papel."
+    },
+    {
+      "start": 20.6,
+      "end": 22.8,
+      "text": "Em seguida, coloque água até cobrir o açúcar."
+    },
+    {
+      "start": 22.8,
+      "end": 23.6,
+      "text": "Agora declare."
+    },
+    {
+      "start": 23.6,
+      "end": 25.8,
+      "text": "Assim como esse açúcar adoça meu nome,"
+    },
+    {
+      "start": 25.8,
+      "end": 28.2,
+      "text": "que minha vida seja adoçada com boas oportunidades,"
+    },
+    {
+      "start": 28.2,
+      "end": 30.4,
+      "text": "prosperidade, harmonia e caminhos abertos."
+    },
+    {
+      "start": 30.4,
+      "end": 34.6,
+      "text": "Coloque esse copo em um local alto da casa e deixe por sete dias."
+    },
+    {
+      "start": 34.6,
+      "end": 37.2,
+      "text": "O açúcar carrega a energia da doçura e da atração."
+    },
+    {
+      "start": 37.2,
+      "end": 41.0,
+      "text": "Já o nome funciona como um direcionador, levando essa intenção para a sua vida."
+    },
+    {
+      "start": 41.0,
+      "end": 44.3,
+      "text": "Após sete dias, enterre o conteúdo aos pés de uma planta saudável,"
+    },
+    {
+      "start": 44.3,
+      "end": 46.4,
+      "text": "agradecendo pelas oportunidades recebidas."
+    }
+  ]
+}

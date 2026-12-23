@@ -1,0 +1,68 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/uninovamotos/DfkCcuOqeLG.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.38,
+      "text": "Eu vou contratar vocês."
+    },
+    {
+      "start": 1.38,
+      "end": 4.0,
+      "text": "Também contratem a Junaresque Pilota para ele não desconfiar."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Quando a gente começa?"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Agora mesmo."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "O que é que a gente pilota?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Ah, ah, ah."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "É de chuva, bela, era um porco de quaco."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Eu não sei o que que está acontecendo."
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "É de chuva, chuva, pera."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Nem pensem ficar com o conversível."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "É dispente até o cabelinho de anjo."
+    },
+    {
+      "start": 20.0,
+      "end": 23.0,
+      "text": "Tudo bem, tem cromado demais pelo meu gosto."
+    }
+  ]
+}

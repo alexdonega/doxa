@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/Daf9l5yB5qr.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "text": "Neymar não escolheu Miami Beach, por acaso."
+    },
+    {
+      "start": 3.08,
+      "end": 7.04,
+      "text": "Os jogadores brasileiros que moram em Miami estão todos no mesmo pedaço."
+    },
+    {
+      "start": 7.04,
+      "end": 9.44,
+      "text": "Sunny Isles, Bal Harbor e Brickle."
+    },
+    {
+      "start": 9.44,
+      "end": 10.44,
+      "text": "Não é coincidência."
+    },
+    {
+      "start": 10.44,
+      "end": 15.08,
+      "text": "É onde tem segurança máxima, vizinho que fala português, restaurante brasileiro na esquina"
+    },
+    {
+      "start": 15.08,
+      "end": 19.64,
+      "text": "e prédio com serviço de hotel 5 estrelas."
+    },
+    {
+      "start": 19.64,
+      "end": 24.48,
+      "text": "O metro quadrado nesses bairros valoriza mais rápido que em qualquer outro lugar."
+    },
+    {
+      "start": 24.48,
+      "end": 29.72,
+      "text": "Se o jogador de seleção escolhe esses 3 bairros, o investidor inteligente presta atenção."
+    }
+  ]
+}

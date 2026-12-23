@@ -1,0 +1,218 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/De7VCo0hsS1.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.6,
+      "text": "Miami passou 30 anos importando um nobe de fora pra provar que valia a pena."
+    },
+    {
+      "start": 6.6,
+      "end": 9.08,
+      "text": "Essa conta acaba de virar."
+    },
+    {
+      "start": 9.08,
+      "end": 14.72,
+      "text": "Toda vez que um restaurante trazido de fora, de outra cidade, fecha as portas por aqui,"
+    },
+    {
+      "start": 14.72,
+      "end": 17.04,
+      "text": "alguém chama isso de fracasso de Miami."
+    },
+    {
+      "start": 17.04,
+      "end": 22.6,
+      "text": "O ranking de 2025 do Infatuation foi atrás dos melhores lançamentos do ano e não"
+    },
+    {
+      "start": 22.6,
+      "end": 28.32,
+      "text": "achou nenhum vencedor em Wingwood South Beach ou Design Industry."
+    },
+    {
+      "start": 28.32,
+      "end": 32.64,
+      "text": "Os bairros que todo operador de fora escolhe primeiro."
+    },
+    {
+      "start": 32.64,
+      "end": 38.0,
+      "text": "Os vencedores vieram de Little River, North Miami e West Kendall."
+    },
+    {
+      "start": 38.0,
+      "end": 44.56,
+      "text": "Nomes que já moram por aqui, como Michael Schwartz, o Grootman, Papi Steak e o Barlab."
+    },
+    {
+      "start": 44.56,
+      "end": 50.88,
+      "text": "Miami não é mais um mercado que espera Nova York aprovar antes de gostar de alguma"
+    },
+    {
+      "start": 50.88,
+      "end": 51.88,
+      "text": "coisa."
+    },
+    {
+      "start": 51.88,
+      "end": 53.68,
+      "text": "A cidade virou fonte."
+    },
+    {
+      "start": 53.68,
+      "end": 58.24,
+      "text": "Quem sai daqui é que está levando a ideia embora."
+    },
+    {
+      "start": 58.24,
+      "end": 64.84,
+      "text": "O segundo sinal tem um corretor que andou os 10 quaterões da Lincoln Road a pé sozinho,"
+    },
+    {
+      "start": 64.84,
+      "end": 69.68,
+      "text": "mapeando loja por loja a mão porque não existia mapa pronto."
+    },
+    {
+      "start": 69.68,
+      "end": 71.56,
+      "text": "Foi Michael Conrasse."
+    },
+    {
+      "start": 71.56,
+      "end": 78.0,
+      "text": "Quem trouxe a Gap pra Miami Beach nos anos 90, quando a rua ainda era cadeira de alumínio"
+    },
+    {
+      "start": 78.0,
+      "end": 81.36,
+      "text": "e clínica médica de 16 dólares do pé quadrado."
+    },
+    {
+      "start": 81.36,
+      "end": 89.28,
+      "text": "Agora ele está criando nolly, um beco esquecido, virando paisagem coberta, ligando a Lincoln"
+    },
+    {
+      "start": 89.28,
+      "end": 91.24,
+      "text": "Road direto a Lincoln Lane."
+    },
+    {
+      "start": 91.24,
+      "end": 94.72,
+      "text": "30 anos de repertório na unscopia."
+    },
+    {
+      "start": 94.72,
+      "end": 97.88,
+      "text": "Conrasse não é guio, prédio novo."
+    },
+    {
+      "start": 97.88,
+      "end": 104.96,
+      "text": "Ele reorganizou o que já existia porque é o único que sabe exatamente onde cada"
+    },
+    {
+      "start": 104.96,
+      "end": 106.12,
+      "text": "peça se encaixa."
+    },
+    {
+      "start": 106.12,
+      "end": 107.12,
+      "text": "Terceiro sinal."
+    },
+    {
+      "start": 107.12,
+      "end": 112.96,
+      "text": "O homem que desenhou os salões que você esqueceu."
+    },
+    {
+      "start": 112.96,
+      "end": 119.0,
+      "text": "Republic Cafeteria Bond Street, os hotéis W, acabou de abrir um estúdio pequeno em Little"
+    },
+    {
+      "start": 119.0,
+      "end": 120.0,
+      "text": "River."
+    },
+    {
+      "start": 120.0,
+      "end": 126.76,
+      "text": "Ian Waspwood passou 30 anos em Nova York, administrando 8 hotéis na plancheta ao mesmo"
+    },
+    {
+      "start": 126.76,
+      "end": 127.76,
+      "text": "tempo."
+    },
+    {
+      "start": 127.76,
+      "end": 131.76,
+      "text": "Agora desenha a mão sozinho, há 5 minutos de casa."
+    },
+    {
+      "start": 131.76,
+      "end": 137.64,
+      "text": "Um restaurante que ele desenhou em Nova York ficou aberto 22 anos."
+    },
+    {
+      "start": 137.64,
+      "end": 145.12,
+      "text": "Pouco antes de fechar, uma garçonete de 19 anos disse que era um dos lugares mais modernos"
+    },
+    {
+      "start": 145.12,
+      "end": 146.72,
+      "text": "onde ela já tinha trabalhado."
+    },
+    {
+      "start": 146.72,
+      "end": 150.84,
+      "text": "Ele tinha desenhado aquele salão 3 anos antes dela nascer."
+    },
+    {
+      "start": 150.84,
+      "end": 156.32,
+      "text": "O bairro que ninguém escolhe primeiro produz o restaurante do ano."
+    },
+    {
+      "start": 156.32,
+      "end": 161.84,
+      "text": "O corretor que mapeou a rua sozinho é quem está reescrevendo ela agora."
+    },
+    {
+      "start": 161.84,
+      "end": 168.72,
+      "text": "O designer que já tinha tudo escolhe recomeçar aqui do zero por conta própria."
+    },
+    {
+      "start": 168.72,
+      "end": 175.04,
+      "text": "Miami parou de precisar do nome de fora para pôr que vale a pena virou um lugar de onde"
+    },
+    {
+      "start": 175.04,
+      "end": 176.04,
+      "text": "o nome sai."
+    },
+    {
+      "start": 176.04,
+      "end": 179.88,
+      "text": "Esse é o sexto episódio de Miami em um minuto."
+    },
+    {
+      "start": 179.88,
+      "end": 181.0,
+      "text": "Me segue aqui para o próximo."
+    }
+  ]
+}

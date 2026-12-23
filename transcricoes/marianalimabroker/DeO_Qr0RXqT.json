@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DeO_Qr0RXqT.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.6,
+      "text": "Brasileiro em Boston, Nova York ou ConnectCut, gasta 5 invernos de Airbnb em Miami."
+    },
+    {
+      "start": 7.6,
+      "end": 10.32,
+      "text": "E no fim desses 5 anos, você não tem nada."
+    },
+    {
+      "start": 10.32,
+      "end": 13.6,
+      "text": "Nem apartamento, nem renda, nem patrimônio em dólar."
+    },
+    {
+      "start": 13.6,
+      "end": 17.84,
+      "text": "Quem tem é o dono do imóvel que você alugou, você pagou o financiamento dele."
+    },
+    {
+      "start": 17.84,
+      "end": 22.64,
+      "text": "Enquanto isso, seu dinheiro rende menos que a inflação americana na conta corrente."
+    },
+    {
+      "start": 22.64,
+      "end": 26.88,
+      "text": "Fugir do frio sem construir patrimônio é presente que você dá pro outro."
+    }
+  ]
+}

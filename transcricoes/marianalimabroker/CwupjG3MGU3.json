@@ -1,0 +1,33 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/CwupjG3MGU3.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.54,
+      "text": "Você sabia que com a sua licença de corretor no Brasil e uma indicação, você tem como"
+    },
+    {
+      "start": 5.54,
+      "end": 8.0,
+      "text": "ganhar comissão aqui nos Estados Unidos?"
+    },
+    {
+      "start": 8.0,
+      "end": 11.6,
+      "text": "É um método simples que começa pela sua indicação."
+    },
+    {
+      "start": 11.6,
+      "end": 16.16,
+      "text": "Um processo que se chama AQUI, Atraia Qualifique Indique."
+    },
+    {
+      "start": 16.16,
+      "end": 18.16,
+      "text": "Para mais informação, me manda uma mensagem."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/carlosafsjr/DRVnWXgiRqM.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.68,
+      "text": "A Crox foi multada só porque a receita entendeu que o seu famoso chinelo era impermeável."
+    },
+    {
+      "start": 5.68,
+      "end": 10.08,
+      "text": "A Crox precisou recorrer na justiça para provar que seu produto era só uma sandália,"
+    },
+    {
+      "start": 10.08,
+      "end": 11.56,
+      "text": "não um sapato impermeável."
+    },
+    {
+      "start": 11.56,
+      "end": 15.68,
+      "text": "Bastou uma classificação diferente do produto para o imposto quase dobrar."
+    },
+    {
+      "start": 15.68,
+      "end": 19.6,
+      "text": "Parece detalhe, mas esse tipo de erro é o que faz muitas empresas quebrarem."
+    },
+    {
+      "start": 19.6,
+      "end": 25.12,
+      "text": "No final, a Crox até venceu, mas muitas empresas menores sequer descobrem o porquê da multa."
+    }
+  ]
+}

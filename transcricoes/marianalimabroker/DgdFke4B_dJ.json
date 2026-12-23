@@ -1,0 +1,48 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DgdFke4B_dJ.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.68,
+      "text": "E por isso a Florida. Porque tem muita gente, é muito simples a pessoa entender o que está escrito ali."
+    },
+    {
+      "start": 5.68,
+      "end": 11.04,
+      "text": "É muito simples você encontrar advogados que falam português. Tem muitos."
+    },
+    {
+      "start": 11.04,
+      "end": 17.2,
+      "text": "Então, e além do quê, é o Estado mais feliz dos Estados Unidos."
+    },
+    {
+      "start": 17.2,
+      "end": 23.68,
+      "text": "É completamente diferente você descer no aeroporto em JFK do que você descer em Miami."
+    },
+    {
+      "start": 23.68,
+      "end": 25.64,
+      "text": "JFK é a pessoa que passa com a mala em cima de você."
+    },
+    {
+      "start": 25.68,
+      "end": 28.68,
+      "text": "Mas ele me fala, hola, minha amor, que linda."
+    },
+    {
+      "start": 28.68,
+      "end": 30.68,
+      "text": "Eu amo a Florida."
+    },
+    {
+      "start": 30.68,
+      "end": 32.68,
+      "text": "É, é, é a tipo assim."
+    }
+  ]
+}

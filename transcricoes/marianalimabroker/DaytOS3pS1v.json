@@ -1,0 +1,43 @@
+{
+  "status": "transcrito",
+  "modelo": "faster-whisper-small",
+  "idioma": "pt",
+  "video": "videos/marianalimabroker/DaytOS3pS1v.mp4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.44,
+      "text": "Beckham comprou meio mapa da cidade em Miami antes de trazer o Messi."
+    },
+    {
+      "start": 4.44,
+      "end": 11.64,
+      "text": "Ele escolheu Star Island, uma ilha com só 40 casas, vizinho do Diddy e do Shaquille O'Neal."
+    },
+    {
+      "start": 11.64,
+      "end": 16.16,
+      "text": "Depois trouxe o Messi para Bay Harbor, os Suares para Coral Gables."
+    },
+    {
+      "start": 16.16,
+      "end": 23.48,
+      "text": "Beckham não é só dono do time, ele é dono do mapa imobiliário de Miami e sabe exatamente onde o dinheiro vai parar."
+    },
+    {
+      "start": 23.48,
+      "end": 26.64,
+      "text": "O forcedor compra a camisa, o investidor compra a vizinhança."
+    },
+    {
+      "start": 26.64,
+      "end": 32.12,
+      "text": "Beckham não acerta a moda, ele acerta o mapa e já sabe onde vai o próximo dinheiro em Miami."
+    },
+    {
+      "start": 32.12,
+      "end": 37.8,
+      "text": "Quer saber onde é a próxima Star Island antes de todo mundo? Comenta a mapa aqui embaixo que eu te mando o meu."
+    }
+  ]
+}
